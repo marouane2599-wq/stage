@@ -887,6 +887,10 @@
    "sig": "deutsche borse group|intern - it touchpoint (f/m/d)",
    "t": "2026-11-26T16:40:39+00:00"
   },
+  "li:4487327328": {
+   "sig": "richemont|stagiaire hr data analyst",
+   "t": "2026-11-28T22:40:50+00:00"
+  },
   "li:4487394443": {
    "sig": "club med|stage - assistant(e) chef de projets crm (h/f)",
    "t": "2026-11-28T12:40:40+00:00"
@@ -2801,7 +2805,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
