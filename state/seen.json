@@ -235,6 +235,10 @@
    "sig": "richemont|stage - assistant rh et talent acquisition campus h/f",
    "t": "2026-11-23T12:40:39+00:00"
   },
+  "li:4459986459": {
+   "sig": "ares management|associate, administrative (uci) oversight",
+   "t": "2026-11-28T20:01:04+00:00"
+  },
   "li:4459996176": {
    "sig": "natixis corporate & investment banking|stage - 6 mois - expert en finance durable f/h",
    "t": "2026-11-28T17:50:40+00:00"
@@ -2793,7 +2797,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
