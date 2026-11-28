@@ -315,6 +315,14 @@
    "sig": "aew|stage - 6 mois - fund controller junior f/h",
    "t": "2026-11-28T12:20:42+00:00"
   },
+  "li:4470033769": {
+   "sig": "hermes|stage - assistant charge de projets supply chain (h/f)",
+   "t": "2026-11-28T17:30:54+00:00"
+  },
+  "li:4470149572": {
+   "sig": "caceis|stage - fund accountant h/f",
+   "t": "2026-11-28T17:30:54+00:00"
+  },
   "li:4470150497": {
    "sig": "caceis|stage - fund dealing officer / transfer - static data – account opening h/f",
    "t": "2026-11-28T15:40:41+00:00"
@@ -1607,6 +1615,14 @@
    "sig": "thales|stage - continuous risk assessment & ai for cyber – h/f",
    "t": "2026-11-24T19:10:43+00:00"
   },
+  "li:4494211513": {
+   "sig": "saint laurent|saint laurent stage assistant collection merchandiser bijoux",
+   "t": "2026-11-28T17:30:54+00:00"
+  },
+  "li:4494216250": {
+   "sig": "caceis|business coordinator - support metiers fund administration h/f",
+   "t": "2026-11-28T17:30:54+00:00"
+  },
   "li:4494301104": {
    "sig": "fundsight|risk officer – ucits (m/f)",
    "t": "2026-11-24T02:01:10+00:00"
@@ -2701,7 +2717,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
