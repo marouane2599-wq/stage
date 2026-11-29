@@ -475,6 +475,10 @@
    "sig": "natixis corporate & investment banking|stage - 6 mois - it quant equity f/h",
    "t": "2026-11-28T16:20:41+00:00"
   },
+  "li:4477390650": {
+   "sig": "natixis corporate & investment banking|stage - 6 mois - developpeur quantitatif - f/h",
+   "t": "2026-11-29T09:50:40+00:00"
+  },
   "li:4477578677": {
    "sig": "deloitte|stage conseil : cyber risk services f/h",
    "t": "2026-11-24T10:01:02+00:00"
@@ -2857,7 +2861,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
