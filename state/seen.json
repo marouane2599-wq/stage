@@ -2879,6 +2879,10 @@
    "sig": "allianz luxembourg|stagiaire compliance - 6 mois temps plein",
    "t": "2026-11-30T18:01:09+00:00"
   },
+  "li:4496219300": {
+   "sig": "losch luxembourg|product & digital assistant - befristet 1 jahr [m/w/d]",
+   "t": "2026-11-30T19:31:12+00:00"
+  },
   "li:4496302660": {
    "sig": "dz privatbank ag|sachbearbeiter kreditorenbuchhaltung (m|w|d)",
    "t": "2026-11-30T05:30:58+00:00"
@@ -3445,7 +3449,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
