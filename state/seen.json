@@ -2655,6 +2655,10 @@
    "sig": "able|stage business analyst private equity · fintech saas (h/f) · juillet 2027",
    "t": "2026-11-30T10:20:44+00:00"
   },
+  "li:4495933355": {
+   "sig": "qonto|financial risk intern/apprentice",
+   "t": "2026-11-30T11:20:43+00:00"
+  },
   "li:4496001928": {
    "sig": "edf|calage et detection de biais dans les modeles de simulation, application a des modeles de surete f/h",
    "t": "2026-11-28T19:01:06+00:00"
@@ -3193,7 +3197,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
