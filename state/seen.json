@@ -3007,6 +3007,14 @@
    "sig": "amazon|financial analyst ii, emea rtc",
    "t": "2026-11-30T21:20:45+00:00"
   },
+  "li:4496512811": {
+   "sig": "lcl|stage – assistant ingenieur d'etudes statistiques et actuarielles h/f",
+   "t": "2026-11-30T22:01:05+00:00"
+  },
+  "li:4496524529": {
+   "sig": "lcl|stage - charge de validations des modeles h/f",
+   "t": "2026-11-30T22:01:05+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -3465,7 +3473,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
