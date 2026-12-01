@@ -3131,9 +3131,17 @@
    "sig": "bnp paribas|internship mission project management and oversight m/f",
    "t": "2026-12-01T10:30:52+00:00"
   },
+  "li:4496711531": {
+   "sig": "axa|internship - p&c & reinsurance capital management",
+   "t": "2026-12-01T11:10:52+00:00"
+  },
   "li:4496712071": {
    "sig": "ansm agence nationale de securite du medicament et des produits de sante|stage de master en materiovigilance (h/f)",
    "t": "2026-12-01T09:40:45+00:00"
+  },
+  "li:4496716447": {
+   "sig": "axa|internship - p&c capital management - cat man made",
+   "t": "2026-12-01T11:10:52+00:00"
   },
   "li:4496720012": {
    "sig": "bnp paribas|internship mission management support and performance management m/f",
@@ -3609,7 +3617,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
