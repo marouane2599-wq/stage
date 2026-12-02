@@ -1395,6 +1395,10 @@
    "sig": "ami paris|stage - assistant.e chef de produit pap chaine et trame h/f",
    "t": "2026-12-01T22:40:38+00:00"
   },
+  "li:4488396319": {
+   "sig": "deloitte|stagiaire risk advisory – investment management f/h",
+   "t": "2026-12-02T10:20:42+00:00"
+  },
   "li:4488412308": {
    "sig": "ferrero|internship finance: kinder controlling (starting from march)",
    "t": "2026-11-28T17:01:06+00:00"
@@ -3407,6 +3411,10 @@
    "sig": "arkea procapital services|middle office titres h/f - stage (6 mois)",
    "t": "2026-12-02T09:30:56+00:00"
   },
+  "li:4497615736": {
+   "sig": "dz privatbank ag|praktikant bewertung von vermogenswerten (m|w|d)",
+   "t": "2026-12-02T10:20:42+00:00"
+  },
   "li:4497616482": {
    "sig": "malt|revenue operations ) intern (january 2027)",
    "t": "2026-12-02T09:30:56+00:00"
@@ -3893,7 +3901,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
