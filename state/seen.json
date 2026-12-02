@@ -431,6 +431,10 @@
    "sig": "lvmh|stage- charge(e) de communication financiere a compter (h/f)- janvier 2027",
    "t": "2026-11-29T17:50:50+00:00"
   },
+  "li:4464332449": {
+   "sig": "dassault systemes|stage – analyste en gestion des risques - grc (f/h)",
+   "t": "2026-12-02T19:01:11+00:00"
+  },
   "li:4466915649": {
    "sig": "atos|charge de missions immobilieres-stage f/h",
    "t": "2026-11-23T12:34:35+00:00"
@@ -878,6 +882,10 @@
   "li:4480669006": {
    "sig": "iad group|stage m&a et strategy h/f",
    "t": "2026-11-30T08:50:44+00:00"
+  },
+  "li:4480907980": {
+   "sig": "kpmg luxembourg|english speaking trainee auditor - starting date: october 2027 (m/f/d)",
+   "t": "2026-12-02T19:01:11+00:00"
   },
   "li:4480926308": {
    "sig": "kpmg luxembourg|deutschsprachige audit-praktikanten (m/w/d) - starttermin: januar 2028",
@@ -4105,7 +4113,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
