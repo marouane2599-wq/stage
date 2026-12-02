@@ -2671,6 +2671,10 @@
    "sig": "utmost group|private markets structuring intern",
    "t": "2026-12-02T00:20:42+00:00"
   },
+  "li:4495155955": {
+   "sig": "zadig&voltaire|stage – assistant distribution planning (h/f) - 6 mois",
+   "t": "2026-12-02T09:30:56+00:00"
+  },
   "li:4495156772": {
    "sig": "banque de luxembourg|stagiaire reconciliation & controls (operations)",
    "t": "2026-12-02T08:30:59+00:00"
@@ -2678,6 +2682,10 @@
   "li:4495162543": {
    "sig": "banque de luxembourg|stagiaire compliance regulatory & ethics",
    "t": "2026-12-02T09:01:10+00:00"
+  },
+  "li:4495163597": {
+   "sig": "banque de luxembourg|stagiaire corporate actions (operations)",
+   "t": "2026-12-02T09:30:56+00:00"
   },
   "li:4495264694": {
    "sig": "mr agency real estate|stagiaire - assistant(e) agent(e) immobilier",
@@ -3371,6 +3379,14 @@
    "sig": "alter domus|fund services intern",
    "t": "2026-12-01T23:30:52+00:00"
   },
+  "li:4497602986": {
+   "sig": "arkea procapital services|middle office titres h/f - stage (6 mois)",
+   "t": "2026-12-02T09:30:56+00:00"
+  },
+  "li:4497616482": {
+   "sig": "malt|revenue operations ) intern (january 2027)",
+   "t": "2026-12-02T09:30:56+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -3611,6 +3627,10 @@
    "sig": "amundi|stage - chef de projet (metiers et ia) h/f",
    "t": "2026-12-01T15:50:41+00:00"
   },
+  "ts:jobs.amundi.com:117930": {
+   "sig": "amundi|stagiaire quantitative specialist - etf h/f",
+   "t": "2026-12-02T09:30:56+00:00"
+  },
   "ts:jobs.amundi.com:99916": {
    "sig": "amundi|senior project manager m/f",
    "t": "2026-11-23T10:06:22+00:00"
@@ -3849,7 +3869,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
