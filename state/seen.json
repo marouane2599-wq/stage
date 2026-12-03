@@ -1575,6 +1575,10 @@
    "sig": "abeille assurances|charge(e) de mission conformite & securite financiere (h/f) - stage",
    "t": "2026-12-01T15:01:10+00:00"
   },
+  "li:4489211104": {
+   "sig": "credit mutuel|inspectrice/inspecteur (f/h) - stage",
+   "t": "2026-12-03T13:01:19+00:00"
+  },
   "li:4489442232": {
    "sig": "lacoste|stage – tresorerie groupe / gestion des risques de change et de credit (f/h)",
    "t": "2026-12-01T10:01:02+00:00"
@@ -3807,6 +3811,10 @@
    "sig": "jetfly|camo engineering intern - start april 2027",
    "t": "2026-12-03T12:01:10+00:00"
   },
+  "li:4498158274": {
+   "sig": "ferrero|internship agri competence center (starting from march)",
+   "t": "2026-12-03T13:01:19+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -4313,7 +4321,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
