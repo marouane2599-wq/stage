@@ -3999,6 +3999,10 @@
    "sig": "ferrero|internship junior hrbp global marketing (starting from march)",
    "t": "2026-12-03T20:40:46+00:00"
   },
+  "li:4498237966": {
+   "sig": "bnp paribas|passive currency overlay assistant (m/f)",
+   "t": "2026-12-03T22:10:47+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -4509,7 +4513,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
