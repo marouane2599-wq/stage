@@ -547,6 +547,10 @@
    "sig": "murex|internship 2027 – functional engineer capital market",
    "t": "2026-11-28T18:20:39+00:00"
   },
+  "li:4471500396": {
+   "sig": "deloitte|stagiaire dans les metiers de la tresorerie f/h",
+   "t": "2026-12-03T10:10:40+00:00"
+  },
   "li:4471507277": {
    "sig": "the ritz-carlton yacht collection|junior procurement buyer – fuel & lubricants",
    "t": "2026-12-02T15:31:11+00:00"
@@ -3751,6 +3755,10 @@
    "sig": "hello watt|finance operationnelle : performance, ca & facturation (h/f)",
    "t": "2026-12-03T01:30:57+00:00"
   },
+  "li:4498129751": {
+   "sig": "lcl|stage - controle et conformite a la gestion de fortune h/f",
+   "t": "2026-12-03T10:10:40+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -4245,7 +4253,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
