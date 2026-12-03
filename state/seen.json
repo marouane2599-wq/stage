@@ -3895,6 +3895,10 @@
    "sig": "amundi|(senior) consultant / business analyst - product development (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
   },
+  "ts:jobs.amundi.com:113902": {
+   "sig": "amundi|stage – assistant coordination de projets marque & publicite (h/f)",
+   "t": "2026-12-03T16:01:12+00:00"
+  },
   "ts:jobs.amundi.com:114438": {
    "sig": "amundi|credit analyst-risk manager (arm) h/f",
    "t": "2026-11-23T10:06:22+00:00"
@@ -4377,7 +4381,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 0,
+  "linkedin": 1,
   "talentsoft": 0
  }
 }
