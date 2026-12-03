@@ -143,6 +143,10 @@
    "sig": "forvis mazars en france|stagiaire forensic & compliance services - 2026 - h/f",
    "t": "2026-11-27T10:10:37+00:00"
   },
+  "li:4427708344": {
+   "sig": "ey|consulting - intern - financial services risk management",
+   "t": "2026-12-03T16:10:42+00:00"
+  },
   "li:4428952538": {
    "sig": "speexx|stagiaire - recouvrement & optimisation des processus",
    "t": "2026-11-26T11:30:57+00:00"
@@ -910,6 +914,10 @@
   "li:4480669006": {
    "sig": "iad group|stage m&a et strategy h/f",
    "t": "2026-11-30T08:50:44+00:00"
+  },
+  "li:4480797714": {
+   "sig": "hermes|stage - assistant charge de gouvernance (h/f)",
+   "t": "2026-12-03T16:10:42+00:00"
   },
   "li:4480907980": {
    "sig": "kpmg luxembourg|english speaking trainee auditor - starting date: october 2027 (m/f/d)",
@@ -3871,6 +3879,14 @@
    "sig": "ferrero|internship agri competence center (starting from march)",
    "t": "2026-12-03T13:01:19+00:00"
   },
+  "li:4498173868": {
+   "sig": "dz privatbank ag|praktikant onboarding/projekte (m/w/d)",
+   "t": "2026-12-03T16:10:42+00:00"
+  },
+  "li:4498180596": {
+   "sig": "bnp paribas|operations management support intern (m/f) fund administration",
+   "t": "2026-12-03T16:10:42+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -4381,7 +4397,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
