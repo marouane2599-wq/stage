@@ -3199,6 +3199,10 @@
    "sig": "pericles group|stage - consultant strategie & organisation services financiers h/f",
    "t": "2026-12-03T18:01:09+00:00"
   },
+  "li:4495718501": {
+   "sig": "societe generale|stage kyc officer - h/f",
+   "t": "2026-12-03T18:20:41+00:00"
+  },
   "li:4495803365": {
    "sig": "vinci construction en france|assistant.e conducteur.trice de travaux f/h",
    "t": "2026-11-27T11:20:40+00:00"
@@ -4453,7 +4457,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
