@@ -2999,6 +2999,10 @@
    "sig": "caceis|cdd - client project coordinator - private equity & real estate solutions m/f",
    "t": "2026-12-03T01:20:41+00:00"
   },
+  "li:4495475216": {
+   "sig": "intrinsec|stage : consultant cybersecurite - ia trust program - h/f",
+   "t": "2026-12-03T09:10:44+00:00"
+  },
   "li:4495505227": {
    "sig": "aether|agency analyst intern capital markets/m&a- 6 mois - stage de fin d’etudes",
    "t": "2026-11-26T13:31:04+00:00"
@@ -4233,7 +4237,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
