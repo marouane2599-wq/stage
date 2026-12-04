@@ -1727,6 +1727,10 @@
    "sig": "kpmg luxembourg|tax compliance trainee - indirect tax (m/f/d)",
    "t": "2026-12-02T10:31:08+00:00"
   },
+  "li:4489591680": {
+   "sig": "credit mutuel alliance federale|analyste quantitatif (f/h) - risque de credit - stagiaire ecole",
+   "t": "2026-12-04T18:01:20+00:00"
+  },
   "li:4489614016": {
    "sig": "axa|internship - investor relations - march 2027",
    "t": "2026-12-01T17:50:41+00:00"
@@ -4051,6 +4055,10 @@
    "sig": "moet & chandon|stage – assistant(e) crm & marketing digital – moet & chandon (f/h)",
    "t": "2026-12-04T17:40:41+00:00"
   },
+  "li:4497557126": {
+   "sig": "banque nationale du canada|risk management intern",
+   "t": "2026-12-04T18:01:20+00:00"
+  },
   "li:4497602986": {
    "sig": "arkea procapital services|middle office titres h/f - stage (6 mois)",
    "t": "2026-12-02T09:30:56+00:00"
@@ -4805,7 +4813,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
