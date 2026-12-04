@@ -671,6 +671,10 @@
    "sig": "lincoln international|debt advisory internship (march 2027)",
    "t": "2026-12-02T10:50:40+00:00"
   },
+  "li:4475235946": {
+   "sig": "societe generale|analyste quantitatif risque de credit irb retail",
+   "t": "2026-12-04T10:01:18+00:00"
+  },
   "li:4475395661": {
    "sig": "pwc france|consultant manager non financial risk f/h",
    "t": "2026-11-23T10:06:22+00:00"
@@ -1066,6 +1070,10 @@
   "li:4484375341": {
    "sig": "pwc luxembourg|risk asset management associate",
    "t": "2026-11-24T09:50:40+00:00"
+  },
+  "li:4484375986": {
+   "sig": "societe generale|charge de modelisation du risque de credit : exposition ifrs 9 - retail construction d’un modele d’ecoulement de l’exposition ifrs9",
+   "t": "2026-12-04T10:01:18+00:00"
   },
   "li:4484399081": {
    "sig": "natixis corporate & investment banking|stage - 6 mois - assistant banquier conseil f/h",
@@ -4577,7 +4585,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
