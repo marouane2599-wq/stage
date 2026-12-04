@@ -4111,6 +4111,10 @@
    "sig": "ofi invest|analyste risques stage 6 mois (f/h)",
    "t": "2026-12-04T12:01:19+00:00"
   },
+  "li:4498523609": {
+   "sig": "afim monaco real estate|executive assistant",
+   "t": "2026-12-04T12:30:55+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -4629,7 +4633,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
