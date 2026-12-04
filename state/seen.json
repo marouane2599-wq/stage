@@ -4191,6 +4191,10 @@
    "sig": "forvis mazars in luxembourg|aml/kyc compliance trainee - january 2027",
    "t": "2026-12-04T14:01:10+00:00"
   },
+  "li:4498557198": {
+   "sig": "foyer group|stagiaire compliance vie (h/f/x)",
+   "t": "2026-12-04T16:20:42+00:00"
+  },
   "li:4498558036": {
    "sig": "bricksquare|stage investment analyst",
    "t": "2026-12-04T15:40:41+00:00"
@@ -4713,7 +4717,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
