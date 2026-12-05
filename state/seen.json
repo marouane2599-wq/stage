@@ -671,9 +671,17 @@
    "sig": "houlihan lokey|6-month off-cycle intern - capital solutions, secondary advisory (january 2027)",
    "t": "2026-12-02T11:50:41+00:00"
   },
+  "li:4472824495": {
+   "sig": "stifel europe|investment banking – analyst intern march 2027 (growth fundraising & secondaries)",
+   "t": "2026-12-05T16:50:38+00:00"
+  },
   "li:4473035736": {
    "sig": "amazon|program manager intern 6m- 2027",
    "t": "2026-12-03T15:31:00+00:00"
+  },
+  "li:4473145303": {
+   "sig": "natixis corporate & investment banking|stage - 6 mois - analyste sponsor coverage f/h",
+   "t": "2026-12-05T16:50:38+00:00"
   },
   "li:4473220316": {
    "sig": "knowllence|stage - ingenieur assistant chef de projets qhse (f/h)",
@@ -4467,6 +4475,10 @@
    "sig": "societe generale|stage - assistant(e) banquier prive - kcs",
    "t": "2026-12-04T16:40:48+00:00"
   },
+  "li:4498568318": {
+   "sig": "societe generale|v.i.e. account manager",
+   "t": "2026-12-05T16:50:38+00:00"
+  },
   "li:4498568327": {
    "sig": "societe generale|stage - assistant developpement financements et ingenierie patrimoniale",
    "t": "2026-12-04T17:01:13+00:00"
@@ -5045,7 +5057,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
