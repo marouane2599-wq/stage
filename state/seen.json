@@ -4087,6 +4087,10 @@
    "sig": "banque raiffeisen|stage transformation / procurement (m/f/x)",
    "t": "2026-12-04T22:10:41+00:00"
   },
+  "li:4497597145": {
+   "sig": "accenture luxembourg|internship – enterprise arch - technology strategy & transformation luxembourg",
+   "t": "2026-12-05T00:40:40+00:00"
+  },
   "li:4497602986": {
    "sig": "arkea procapital services|middle office titres h/f - stage (6 mois)",
    "t": "2026-12-02T09:30:56+00:00"
@@ -4865,7 +4869,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
