@@ -1,6 +1,6 @@
 {
  "consecutive_failures": 0,
- "last_heartbeat": "2026-12-04",
+ "last_heartbeat": "2026-12-05",
  "repo": "marouane2599-wq/stage",
  "seen": {
   "li:3817939650": {
@@ -4865,7 +4865,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
