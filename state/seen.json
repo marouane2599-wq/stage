@@ -343,6 +343,10 @@
    "sig": "l'oreal|6-month internship - starting january 2027 – digital, e-commerce & innovation – master's 1⁄2 - €1700/month",
    "t": "2026-11-29T04:40:41+00:00"
   },
+  "li:4455434403": {
+   "sig": "credit agricole immobilier|stage assistant(e) responsable de projets immobiliers h/f h/f",
+   "t": "2026-12-06T13:40:40+00:00"
+  },
   "li:4457790115": {
    "sig": "edmond de rothschild|specialiste onboarding, coba (h/f)",
    "t": "2026-11-23T12:34:35+00:00"
@@ -4815,6 +4819,10 @@
    "sig": "sbm offshore n.v.|internship - hydrodynamics engineer",
    "t": "2026-12-06T09:20:49+00:00"
   },
+  "li:4498973004": {
+   "sig": "valorplast|stagiaire marketing h/f",
+   "t": "2026-12-06T13:40:40+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -5333,7 +5341,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
