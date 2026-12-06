@@ -779,6 +779,10 @@
    "sig": "stellantis|stage : developpement de solutions d'aide a la decision pour le pilotage des investissements",
    "t": "2026-12-06T10:50:38+00:00"
   },
+  "li:4473163559": {
+   "sig": "stellantis|stage : data & performance analyste operations europe (h/f)",
+   "t": "2026-12-06T17:20:39+00:00"
+  },
   "li:4473163829": {
    "sig": "natixis corporate & investment banking|stage - 6 mois - it quant equity pricing f/h",
    "t": "2026-12-06T14:20:40+00:00"
@@ -5413,7 +5417,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
