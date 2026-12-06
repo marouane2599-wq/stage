@@ -759,6 +759,10 @@
    "sig": "valeo|apprentice marketing analyst w/m",
    "t": "2026-12-03T16:40:56+00:00"
   },
+  "li:4473349745": {
+   "sig": "lazard|stage – controleur des risques bancaires – h/f - janvier 2027",
+   "t": "2026-12-06T13:10:42+00:00"
+  },
   "li:4473503202": {
    "sig": "celine|stage - assistant.e coordination tissus (f/h/x) - mars 2027",
    "t": "2026-12-02T15:31:11+00:00"
@@ -822,6 +826,10 @@
   "li:4474761640": {
    "sig": "nge - btp|stage pfe - charge qse h/f",
    "t": "2026-12-06T12:10:45+00:00"
+  },
+  "li:4475006289": {
+   "sig": "amazon|business analyst intern (6 months) - 2027",
+   "t": "2026-12-06T13:10:42+00:00"
   },
   "li:4475235946": {
    "sig": "societe generale|analyste quantitatif risque de credit irb retail",
@@ -1274,6 +1282,10 @@
   "li:4483111691": {
    "sig": "julius baer|assistant de gestion stagiaire",
    "t": "2026-12-05T13:20:39+00:00"
+  },
+  "li:4483114717": {
+   "sig": "abeille assurances|actuaire modele (f/h) - stage",
+   "t": "2026-12-06T13:10:42+00:00"
   },
   "li:4483316697": {
    "sig": "coca-cola europacific partners|stage 6 mois - gestionnaire service client gpa f/h/x - issy les moulineaux - mars 2027",
@@ -5309,7 +5321,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
