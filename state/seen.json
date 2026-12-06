@@ -3155,6 +3155,10 @@
    "sig": "natixis corporate & investment banking|stage – 6 mois – syndication financements immobiliers f/h",
    "t": "2026-12-01T00:50:51+00:00"
   },
+  "li:4494825887": {
+   "sig": "orano|ingenieur surete nucleaire f/h",
+   "t": "2026-12-06T15:10:45+00:00"
+  },
   "li:4494855635": {
    "sig": "axa en france|stage - p&c & reinsurance capital management",
    "t": "2026-12-01T13:01:17+00:00"
@@ -5369,7 +5373,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
