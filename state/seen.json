@@ -4379,6 +4379,10 @@
    "sig": "hopitaux robert schuman|stagiaire en medecine (m/f/d)",
    "t": "2026-12-06T00:40:44+00:00"
   },
+  "li:4497757816": {
+   "sig": "hopitaux robert schuman|stage \"pflegepraktikum\"",
+   "t": "2026-12-06T04:31:02+00:00"
+  },
   "li:4497773149": {
    "sig": "hopitaux robert schuman|stage atm en radiologie",
    "t": "2026-12-06T04:01:15+00:00"
@@ -4474,6 +4478,10 @@
   "li:4498280639": {
    "sig": "jpmorganchase|2027 global corporate banking - mid-cap - off-cycle internship program - paris",
    "t": "2026-12-04T04:50:41+00:00"
+  },
+  "li:4498285929": {
+   "sig": "luxsearch®|mitarbeiter finanzbuchhaltung / charge de comptabilite generale | fr & de",
+   "t": "2026-12-06T04:31:02+00:00"
   },
   "li:4498506397": {
    "sig": "forvis mazars in luxembourg|junior consultant - internal audit",
@@ -5185,7 +5193,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
