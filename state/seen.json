@@ -763,6 +763,10 @@
    "sig": "amazon|program manager intern 6m- 2027",
    "t": "2026-12-03T15:31:00+00:00"
   },
+  "li:4473138801": {
+   "sig": "pwc luxembourg|data & automation associate – tax technology",
+   "t": "2026-12-06T18:40:40+00:00"
+  },
   "li:4473145303": {
    "sig": "natixis corporate & investment banking|stage - 6 mois - analyste sponsor coverage f/h",
    "t": "2026-12-05T16:50:38+00:00"
@@ -838,6 +842,10 @@
   "li:4474083804": {
    "sig": "societe generale|analyste quantitatif - modelisation risque de credit et risques non financiers",
    "t": "2026-12-04T10:10:45+00:00"
+  },
+  "li:4474135651": {
+   "sig": "mbda|stage radiocommunication : etude d'une memoire radiofrequence f/h",
+   "t": "2026-12-06T18:40:40+00:00"
   },
   "li:4474174958": {
    "sig": "amazon|financial analyst intern 2027",
@@ -5437,7 +5445,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
