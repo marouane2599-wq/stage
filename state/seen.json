@@ -4943,6 +4943,10 @@
    "sig": "valorplast|stagiaire marketing h/f",
    "t": "2026-12-06T13:40:40+00:00"
   },
+  "li:4498993817": {
+   "sig": "axens|stage - cryptographie post-quantique (f/m)",
+   "t": "2026-12-06T23:10:41+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -5461,7 +5465,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
