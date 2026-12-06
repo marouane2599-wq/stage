@@ -31,6 +31,10 @@
    "sig": "deloitte|stagiaire en banque finance / risques (h/f)",
    "t": "2026-11-24T10:01:02+00:00"
   },
+  "li:4169078222": {
+   "sig": "chanel|stage – executive assistant developpement souliers h/f/x - mode – juillet 2025",
+   "t": "2026-12-06T16:30:52+00:00"
+  },
   "li:4176543136": {
    "sig": "credit agricole|stage - developpeur d'outils d'analyse de risque de marche h/f",
    "t": "2026-11-25T11:10:53+00:00"
@@ -2058,6 +2062,10 @@
   "li:4489817011": {
    "sig": "ge vernova|stagiaire fp&a (h/f)",
    "t": "2026-12-06T11:50:39+00:00"
+  },
+  "li:4489817426": {
+   "sig": "ey|tax - global compliance & reporting - junior consultant",
+   "t": "2026-12-06T16:30:52+00:00"
   },
   "li:4489820883": {
    "sig": "monoprix|business analyst/controleur de gestion operationnel tml en stage f/h",
@@ -5385,7 +5393,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
