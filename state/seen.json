@@ -267,6 +267,10 @@
    "sig": "lgm|[stage] ingenieur(e) rams equipement f/h",
    "t": "2026-12-06T14:01:04+00:00"
   },
+  "li:4437467947": {
+   "sig": "luxair|head of technical training (m/f/x)",
+   "t": "2026-12-06T17:40:39+00:00"
+  },
   "li:4439230613": {
    "sig": "pwc luxembourg|event coordinator trainee (m/f/d)",
    "t": "2026-11-23T12:34:35+00:00"
@@ -4599,6 +4603,10 @@
    "sig": "luxembourg institute of science and technology (list)|int-26027-investigation of dynamic covalent epoxy networks",
    "t": "2026-12-06T04:40:50+00:00"
   },
+  "li:4497776685": {
+   "sig": "luxembourg institute of science and technology (list)|sd-26141 phd student in consumption-based foot-printing of competitiveness policies",
+   "t": "2026-12-06T17:40:39+00:00"
+  },
   "li:4497813267": {
    "sig": "edmond de rothschild heritage|stage - juriste en droit des affaires f/h",
    "t": "2026-12-03T10:40:39+00:00"
@@ -5417,7 +5425,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
