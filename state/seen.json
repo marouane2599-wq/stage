@@ -4179,6 +4179,14 @@
    "sig": "ferrero|intership reward europe",
    "t": "2026-11-30T19:01:07+00:00"
   },
+  "li:4496443922": {
+   "sig": "utmost group|partner & client services intern - swedish speaker",
+   "t": "2026-12-07T11:40:43+00:00"
+  },
+  "li:4496445877": {
+   "sig": "caceis|stage - issuers servicing officer / bonds h/f",
+   "t": "2026-12-07T11:40:43+00:00"
+  },
   "li:4496447578": {
    "sig": "saint laurent|saint laurent stage assistant distribution planning",
    "t": "2026-12-07T10:31:02+00:00"
@@ -5621,7 +5629,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
