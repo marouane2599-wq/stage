@@ -5179,6 +5179,10 @@
    "sig": "amundi|stage - assistant operations en private equity h/f",
    "t": "2026-11-24T09:30:55+00:00"
   },
+  "ts:jobs.amundi.com:116615": {
+   "sig": "amundi|stage - charge(e) d'affaires junior en epargne salariale et retraite h/f",
+   "t": "2026-12-07T13:10:41+00:00"
+  },
   "ts:jobs.amundi.com:116635": {
    "sig": "amundi|stage - analyste multigestion infrastructures h/f",
    "t": "2026-11-23T15:30:55+00:00"
@@ -5402,6 +5406,10 @@
   "ts:jobs.amundi.com:118064": {
    "sig": "amundi|stage – assistant(e) marketing digital h/f",
    "t": "2026-12-07T10:50:42+00:00"
+  },
+  "ts:jobs.amundi.com:118070": {
+   "sig": "amundi|stage - ingenieur en developpement logiciel h/f",
+   "t": "2026-12-07T13:10:41+00:00"
   },
   "ts:jobs.amundi.com:99916": {
    "sig": "amundi|senior project manager m/f",
@@ -5661,7 +5669,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 3,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
