@@ -1843,6 +1843,10 @@
    "sig": "china merchants bank (europe) s.a. and china merchants bank luxembourg branch|banking intern",
    "t": "2026-12-07T10:20:39+00:00"
   },
+  "li:4487488083": {
+   "sig": "pret a manger france|stage - finance business partnering",
+   "t": "2026-12-07T17:50:43+00:00"
+  },
   "li:4487501985": {
    "sig": "credit agricole titres|technicien back-office service bourse h/f",
    "t": "2026-11-26T19:20:38+00:00"
@@ -5099,6 +5103,14 @@
    "sig": "adopt parfums|marketing operationnel international - stage",
    "t": "2026-12-05T15:40:39+00:00"
   },
+  "li:4498600680": {
+   "sig": "pictet group|internship - mobile team",
+   "t": "2026-12-07T17:50:43+00:00"
+  },
+  "li:4498606280": {
+   "sig": "hsbc|stage en front office - ingenierie financiere (f/m/d)",
+   "t": "2026-12-07T17:50:43+00:00"
+  },
   "li:4498804408": {
    "sig": "deutsche borse group|intern - software development & devops (f/m/d)",
    "t": "2026-12-05T01:40:46+00:00"
@@ -5837,7 +5849,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
