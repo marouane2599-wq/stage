@@ -563,6 +563,10 @@
    "sig": "qima|coordinateur/coordinatrice audit - stage",
    "t": "2026-12-06T09:30:53+00:00"
   },
+  "li:4466085218": {
+   "sig": "lvmh|stage - fiscalite internationale- juillet 2027",
+   "t": "2026-12-07T15:20:41+00:00"
+  },
   "li:4466313581": {
    "sig": "christian dior couture|assistant commercial europe f/h - stage",
    "t": "2026-12-06T11:30:52+00:00"
@@ -5769,7 +5773,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
