@@ -91,6 +91,10 @@
    "sig": "deloitte|ingenieurs stagiaire de fin d'etudes - paris la defense f/h",
    "t": "2026-12-05T18:10:42+00:00"
   },
+  "li:4329479744": {
+   "sig": "chanel|stage - conseiller de vente h/f (mode) - mai 2026 (monaco)",
+   "t": "2026-12-07T17:30:55+00:00"
+  },
   "li:4330390523": {
    "sig": "chanel|stage – assistant(e) marketing clients – boutique mode / juillet 2026",
    "t": "2026-11-25T13:40:48+00:00"
@@ -4927,6 +4931,10 @@
    "sig": "layan|charge(e) de marketing",
    "t": "2026-12-07T14:40:41+00:00"
   },
+  "li:4498498007": {
+   "sig": "as monaco|stagiaire graphiste",
+   "t": "2026-12-07T17:30:55+00:00"
+  },
   "li:4498499297": {
    "sig": "forvis mazars en france|stagiaire en evaluation immobiliere - janvier 2027 h/f",
    "t": "2026-12-07T16:50:46+00:00"
@@ -5829,7 +5837,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
