@@ -4971,6 +4971,10 @@
    "sig": "abiomis luxembourg|payroll officer germanophone - services boutiques, taille humaine, equilibre de vie",
    "t": "2026-12-07T05:30:53+00:00"
   },
+  "li:4499225672": {
+   "sig": "mistral patrimoine|assistant(e) back et middle office",
+   "t": "2026-12-07T09:20:43+00:00"
+  },
   "li:4499228143": {
    "sig": "abiomis luxembourg|comptable interne - psf a hamilius, evolution, jours de conges supplementaires",
    "t": "2026-12-07T05:30:53+00:00"
@@ -5501,7 +5505,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
