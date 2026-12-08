@@ -595,6 +595,10 @@
    "sig": "atos|charge de missions immobilieres-stage f/h",
    "t": "2026-11-23T12:34:35+00:00"
   },
+  "li:4467098865": {
+   "sig": "photosol|stage de 6 mois (fin d'etudes) - analyste quantitatif stockage (f/h)",
+   "t": "2026-12-08T16:20:43+00:00"
+  },
   "li:4467630599": {
    "sig": "lvmh|internship / alternance - assistant talent & hr projects (f/h) – january 2027",
    "t": "2026-11-25T17:40:39+00:00"
@@ -5519,6 +5523,10 @@
    "sig": "lvmh|stage-assistant(e) brand activation (f/h) -janvier ou mars 2027",
    "t": "2026-12-08T12:40:40+00:00"
   },
+  "li:4499866304": {
+   "sig": "andbank luxembourg|operations officer",
+   "t": "2026-12-08T16:20:43+00:00"
+  },
   "li:4499869732": {
    "sig": "scor|junior analyst intern - financial solutions transaction - emea",
    "t": "2026-12-08T13:50:46+00:00"
@@ -5638,6 +5646,10 @@
   "ts:jobs.amundi.com:117086": {
    "sig": "amundi|fund analyst - multi-asset solutions intern m/f",
    "t": "2026-11-26T15:01:08+00:00"
+  },
+  "ts:jobs.amundi.com:117090": {
+   "sig": "amundi|stage - juriste financier (ela) h/f",
+   "t": "2026-12-08T16:20:43+00:00"
   },
   "ts:jobs.amundi.com:117322": {
    "sig": "amundi|stagiaire ai compliance h/f",
