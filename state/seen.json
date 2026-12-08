@@ -4455,6 +4455,10 @@
    "sig": "altarea | commerce|stage - gestionnaire sav - f/h",
    "t": "2026-12-08T05:40:46+00:00"
   },
+  "li:4496899617": {
+   "sig": "altarea|stage - charge de projets - developpement rh - f/h",
+   "t": "2026-12-08T11:40:39+00:00"
+  },
   "li:4496901866": {
    "sig": "american express|campus - stage - stagiaire charge(e) de conformite anti-corruption - (6 mois, fevrier 2027) france",
    "t": "2026-12-02T12:40:50+00:00"
@@ -4642,6 +4646,10 @@
   "li:4497377884": {
    "sig": "tiktok|tiktok shop - logistics operations project intern (intra-eu) 2027 start",
    "t": "2026-12-04T05:30:56+00:00"
+  },
+  "li:4497414006": {
+   "sig": "kanerz art luxembourg|stagiaire",
+   "t": "2026-12-08T11:40:39+00:00"
   },
   "li:4497513335": {
    "sig": "sbm offshore|intern - engineering subcontracting process excellence & digitalization",
@@ -5682,6 +5690,10 @@
   "ts:jobs.amundi.com:118059": {
    "sig": "amundi|stage - business coordination & rfp, actifs prives et alternatifs h/f",
    "t": "2026-12-07T09:30:57+00:00"
+  },
+  "ts:jobs.amundi.com:118060": {
+   "sig": "amundi|stage - assistant(e) cyber resilience et risques it h/f",
+   "t": "2026-12-08T11:40:39+00:00"
   },
   "ts:jobs.amundi.com:118061": {
    "sig": "amundi|stage - data scientist h/f",
