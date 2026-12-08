@@ -567,6 +567,10 @@
    "sig": "celine|stage - assistant.e coordination de collection pret-a-porter - janvier 2027 (f/h/x)",
    "t": "2026-12-05T17:30:56+00:00"
   },
+  "li:4464799703": {
+   "sig": "natixis corporate & investment banking|stage - 6 mois - assistant relationship manager f/h",
+   "t": "2026-12-08T17:50:39+00:00"
+  },
   "li:4465228612": {
    "sig": "wavestone|stage - comment l’ia peut-elle piloter et accelerer la transformation de la resilience des organisations ?",
    "t": "2026-12-04T14:01:10+00:00"
@@ -5571,6 +5575,10 @@
    "sig": "rothschild & co|assistant(e) banquier prive",
    "t": "2026-12-08T16:31:06+00:00"
   },
+  "li:4500020686": {
+   "sig": "candriam|fixed income fund assistant f/m",
+   "t": "2026-12-08T17:50:39+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -6165,7 +6173,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
