@@ -2267,6 +2267,10 @@
    "sig": "lcl|stage - assistant conformite - protection des investisseurs h/f",
    "t": "2026-12-04T15:21:00+00:00"
   },
+  "li:4490690914": {
+   "sig": "credit agricole d'ile-de-france|stage - charge d'affaires entreprises adjoint (me&eti) h/f",
+   "t": "2026-12-08T09:50:39+00:00"
+  },
   "li:4490704862": {
    "sig": "ferrero|internship ice cream innovation - bars, bites & affiliates (starting from march)",
    "t": "2026-12-04T16:40:48+00:00"
@@ -5343,6 +5347,10 @@
    "sig": "ubs|corporate secretary and domiciliation intern",
    "t": "2026-12-07T23:40:39+00:00"
   },
+  "li:4499846120": {
+   "sig": "braxton investment management|stage fin etudes – analyste fund manager - real estate",
+   "t": "2026-12-08T09:50:39+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -5917,7 +5925,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
