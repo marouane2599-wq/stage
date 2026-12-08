@@ -1523,6 +1523,10 @@
    "sig": "riverty|trainee - commercial (m/f/d)",
    "t": "2026-11-26T06:50:44+00:00"
   },
+  "li:4483620696": {
+   "sig": "simmons & simmons|marketing & business development intern",
+   "t": "2026-12-08T18:40:47+00:00"
+  },
   "li:4483653329": {
    "sig": "covea finance|stagiaire charge de performance (h/f)",
    "t": "2026-11-23T12:50:42+00:00"
@@ -4775,6 +4779,10 @@
    "sig": "csc|intern",
    "t": "2026-12-08T17:30:54+00:00"
   },
+  "li:4497462347": {
+   "sig": "bnp paribas real estate|stage « charge(e) de gestion administrative » h/f",
+   "t": "2026-12-08T18:40:47+00:00"
+  },
   "li:4497466154": {
    "sig": "saint laurent|saint laurent stage assistant digital merchandiser leathergoods",
    "t": "2026-12-08T16:31:06+00:00"
@@ -5374,6 +5382,10 @@
   "li:4498993817": {
    "sig": "axens|stage - cryptographie post-quantique (f/m)",
    "t": "2026-12-06T23:10:41+00:00"
+  },
+  "li:4499001971": {
+   "sig": "ami paris|stage - assistant.e formation retail h/f",
+   "t": "2026-12-08T18:40:47+00:00"
   },
   "li:4499005152": {
    "sig": "moss|stage - charge(e) de missions rse - structuration de la demarche et bilan carbone h/f",
@@ -6185,7 +6197,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
