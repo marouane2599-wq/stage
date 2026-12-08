@@ -4723,6 +4723,10 @@
    "sig": "so jobs|supply chain intern",
    "t": "2026-12-08T13:31:07+00:00"
   },
+  "li:4497449444": {
+   "sig": "lagardere|stage en relations investisseurs (h/f)",
+   "t": "2026-12-08T14:50:39+00:00"
+  },
   "li:4497513335": {
    "sig": "sbm offshore|intern - engineering subcontracting process excellence & digitalization",
    "t": "2026-12-04T11:01:10+00:00"
@@ -5939,6 +5943,10 @@
    "sig": "indosuez wealth management|administrative assistant - private banking team m/f",
    "t": "2026-12-08T07:50:41+00:00"
   },
+  "ts:jobs.ca-indosuez.com:118090": {
+   "sig": "indosuez wealth management|senior wealth manager - luxembourg market h/f",
+   "t": "2026-12-08T14:50:39+00:00"
+  },
   "ts:jobs.ca-indosuez.com:73989": {
    "sig": "indosuez wealth management|kyc officer (vie) h/f",
    "t": "2026-11-27T10:30:57+00:00"
@@ -6077,7 +6085,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
