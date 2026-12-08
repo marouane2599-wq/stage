@@ -2267,6 +2267,10 @@
    "sig": "efg private banking|project manager & business support intern - chief of staff (monaco)",
    "t": "2026-12-08T12:50:45+00:00"
   },
+  "li:4490195150": {
+   "sig": "edf power solutions|stage - analyste controle interne et risques - h/f",
+   "t": "2026-12-08T15:10:38+00:00"
+  },
   "li:4490281904": {
    "sig": "ss&c technologies|fund setup and reconciliations - senior associate",
    "t": "2026-12-08T13:20:44+00:00"
@@ -6089,7 +6093,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
