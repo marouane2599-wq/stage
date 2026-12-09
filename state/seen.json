@@ -2435,6 +2435,10 @@
    "sig": "alstom|stage - 6 mois - architecture cloud, innovation techops & ia (f/h/nb)",
    "t": "2026-12-04T11:40:42+00:00"
   },
+  "li:4490482925": {
+   "sig": "natixis corporate & investment banking|stage - 6 mois - charge de projets et reportings - f/h",
+   "t": "2026-12-09T17:20:42+00:00"
+  },
   "li:4490501166": {
    "sig": "hellofresh|product monetization operations intern (m/f/x)",
    "t": "2026-12-04T09:20:44+00:00"
@@ -2542,6 +2546,10 @@
   "li:4491407654": {
    "sig": "ey|sat - intern - transaction services (ts) - january 2027",
    "t": "2026-12-09T16:01:20+00:00"
+  },
+  "li:4491440544": {
+   "sig": "stifel europe|investment banking - analyst intern - business and tech-enabled services",
+   "t": "2026-12-09T17:20:42+00:00"
   },
   "li:4491513300": {
    "sig": "artelia|stage : resilience climatique des infrastructures critiques : industrie, sante et datacenters",
@@ -6513,7 +6521,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
