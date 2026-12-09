@@ -1,6 +1,6 @@
 {
  "consecutive_failures": 0,
- "last_heartbeat": "2026-12-08",
+ "last_heartbeat": "2026-12-09",
  "repo": "marouane2599-wq/stage",
  "seen": {
   "li:3817939650": {
@@ -2310,6 +2310,10 @@
   "li:4490120654": {
    "sig": "bred banque populaire|stage - analyste coverage des - f/h",
    "t": "2026-12-08T18:50:41+00:00"
+  },
+  "li:4490128251": {
+   "sig": "amazon|risk manager, eu launch, eap",
+   "t": "2026-12-09T00:01:12+00:00"
   },
   "li:4490195150": {
    "sig": "edf power solutions|stage - analyste controle interne et risques - h/f",
@@ -6241,7 +6245,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
