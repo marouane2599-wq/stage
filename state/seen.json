@@ -607,6 +607,10 @@
    "sig": "lvmh|stage - fiscalite internationale- juillet 2027",
    "t": "2026-12-07T15:20:41+00:00"
   },
+  "li:4466199712": {
+   "sig": "arendt investor services|intern - transfer agency",
+   "t": "2026-12-09T13:10:44+00:00"
+  },
   "li:4466313581": {
    "sig": "christian dior couture|assistant commercial europe f/h - stage",
    "t": "2026-12-06T11:30:52+00:00"
@@ -1566,6 +1570,14 @@
   "li:4483653329": {
    "sig": "covea finance|stagiaire charge de performance (h/f)",
    "t": "2026-11-23T12:50:42+00:00"
+  },
+  "li:4483676248": {
+   "sig": "credit mutuel|cheffe/chef de projet (f/h) - charge(e) de suivi des recommandations (stage)",
+   "t": "2026-12-09T13:10:44+00:00"
+  },
+  "li:4483722226": {
+   "sig": "addactis|stage m1/m2 – modelisation des risques climatiques mrh – paris – f/h",
+   "t": "2026-12-09T13:10:44+00:00"
   },
   "li:4483727554": {
    "sig": "hsbc|stage en gestion des credits structures et syndiques (f/m/d)",
@@ -5083,9 +5095,17 @@
    "sig": "hello watt|finance operationnelle : performance, ca & facturation (h/f)",
    "t": "2026-12-03T01:30:57+00:00"
   },
+  "li:4497954619": {
+   "sig": "carrefour|analyste risques strategiques groupe (f/h) - en stage",
+   "t": "2026-12-09T13:10:44+00:00"
+  },
   "li:4497961182": {
    "sig": "gp bullhound|investment banking internship - paris",
    "t": "2026-12-09T10:50:48+00:00"
+  },
+  "li:4497961894": {
+   "sig": "rtl group|internship treasury transformation",
+   "t": "2026-12-09T13:10:44+00:00"
   },
   "li:4498034979": {
    "sig": "wink|stage - assistante de gestion rh h/f",
@@ -5763,6 +5783,10 @@
    "sig": "fracct|real estate debt analyst intern",
    "t": "2026-12-09T11:01:12+00:00"
   },
+  "li:4500262850": {
+   "sig": "kpmg luxembourg|assistant - technology audit (m/f/d)",
+   "t": "2026-12-09T13:10:44+00:00"
+  },
   "li:4500271046": {
    "sig": "jpmorganchase|2027 corporate & investment bank - global investment banking analyst program - off-cycle internship- paris",
    "t": "2026-12-09T11:20:38+00:00"
@@ -6369,7 +6393,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
