@@ -5451,6 +5451,10 @@
    "sig": "groupe costantini|stage - conducteur de travaux metallerie/serrurerie f/h",
    "t": "2026-12-08T23:40:38+00:00"
   },
+  "li:4499098257": {
+   "sig": "dz privatbank ag|mitarbeiter handelsabwicklung (m|w|d) in teilzeit (60-100%)",
+   "t": "2026-12-09T04:20:53+00:00"
+  },
   "li:4499215015": {
    "sig": "vinci|stagiaire charge(e) de missions f/h",
    "t": "2026-12-07T01:30:56+00:00"
@@ -6249,7 +6253,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
