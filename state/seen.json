@@ -583,6 +583,10 @@
    "sig": "natixis corporate & investment banking|stage - 6 mois - assistant relationship manager f/h",
    "t": "2026-12-08T17:50:39+00:00"
   },
+  "li:4465215410": {
+   "sig": "apex group ltd|transfer agent - assistant manager",
+   "t": "2026-12-09T12:20:45+00:00"
+  },
   "li:4465228612": {
    "sig": "wavestone|stage - comment l’ia peut-elle piloter et accelerer la transformation de la resilience des organisations ?",
    "t": "2026-12-04T14:01:10+00:00"
@@ -5727,6 +5731,10 @@
    "sig": "candriam|fixed income fund assistant f/m",
    "t": "2026-12-08T17:50:39+00:00"
   },
+  "li:4500024837": {
+   "sig": "givenchy|stage | business analyst & merchandising assistant – global off-price (f/h)",
+   "t": "2026-12-09T12:20:45+00:00"
+  },
   "li:4500028170": {
    "sig": "volvo construction equipment|stage ou alternance assistant(e) administratif(ve) en gestion de flotte de machines h/f 1",
    "t": "2026-12-08T19:30:51+00:00"
@@ -6353,7 +6361,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
