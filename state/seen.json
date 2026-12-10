@@ -171,6 +171,10 @@
    "sig": "dz privatbank ag|praktikant data engineering mit schwerpunkt datenqualitat (m|w|d)",
    "t": "2026-12-06T11:40:48+00:00"
   },
+  "li:4412143932": {
+   "sig": "arendt investor services|intern - fund accounting",
+   "t": "2026-12-10T13:31:01+00:00"
+  },
   "li:4413345725": {
    "sig": "pwc luxembourg|customs & trade policy trainee",
    "t": "2026-11-29T10:01:11+00:00"
@@ -2570,6 +2574,10 @@
   "li:4491149835": {
    "sig": "hermes|stage - assistant supply analyst (h/f)",
    "t": "2026-12-08T15:31:04+00:00"
+  },
+  "li:4491301469": {
+   "sig": "scaleway|administrative customer care officer - internship",
+   "t": "2026-12-10T13:31:01+00:00"
   },
   "li:4491302594": {
    "sig": "banque de france|idf_analyste financier h/f",
@@ -6737,7 +6745,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
