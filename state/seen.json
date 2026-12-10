@@ -6719,6 +6719,10 @@
    "sig": "indosuez wealth management|juriste assurance non-vie chez camca assurance s.a. au luxembourg h/f",
    "t": "2026-12-07T15:50:52+00:00"
   },
+  "ts:jobs.ca-indosuez.com:118058": {
+   "sig": "indosuez wealth management|stage (12 mois) – charge de mission au sein de la zone europe & switzerland h/f",
+   "t": "2026-12-10T17:31:08+00:00"
+  },
   "ts:jobs.ca-indosuez.com:118067": {
    "sig": "indosuez wealth management|credit officer (v.i.e) h/f",
    "t": "2026-12-07T11:50:49+00:00"
@@ -6877,7 +6881,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 0,
+  "linkedin": 1,
   "talentsoft": 0
  }
 }
