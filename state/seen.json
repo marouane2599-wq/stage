@@ -6055,6 +6055,10 @@
    "sig": "hsbc|stage en trading electronique de credit (f/m/d)",
    "t": "2026-12-10T17:20:45+00:00"
   },
+  "li:4499714730": {
+   "sig": "chemanager international|quantitative researcher internship",
+   "t": "2026-12-10T17:50:56+00:00"
+  },
   "li:4499828815": {
    "sig": "believe|assistant editorial marketing & partnership - stage",
    "t": "2026-12-08T10:40:39+00:00"
@@ -6881,7 +6885,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
