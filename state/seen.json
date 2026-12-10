@@ -1071,6 +1071,10 @@
    "sig": "pwc france|consultant manager non financial risk f/h",
    "t": "2026-11-23T10:06:22+00:00"
   },
+  "li:4475406331": {
+   "sig": "christian dior couture|assistant distribution planner europe f/h - stage",
+   "t": "2026-12-10T15:31:00+00:00"
+  },
   "li:4475544608": {
    "sig": "ubs|2027 internship ultra high net worth (6 months)",
    "t": "2026-12-07T13:40:47+00:00"
@@ -2631,6 +2635,10 @@
    "sig": "kalilog|stage - assistant charge d'operations (h/f)",
    "t": "2026-12-10T00:40:40+00:00"
   },
+  "li:4491863975": {
+   "sig": "framatome|stage ouvrier - documentation technique f/h",
+   "t": "2026-12-10T15:31:00+00:00"
+  },
   "li:4491947603": {
    "sig": "societe generale|charge de la supervision des risques operationnels",
    "t": "2026-12-04T10:10:45+00:00"
@@ -2642,6 +2650,14 @@
   "li:4492052028": {
    "sig": "deutsche borse group|intern - project coordinator security it",
    "t": "2026-12-10T12:40:57+00:00"
+  },
+  "li:4492075269": {
+   "sig": "givaudan|pricing internship",
+   "t": "2026-12-10T15:31:00+00:00"
+  },
+  "li:4492096593": {
+   "sig": "deutsche borse group|intern - regulatory reporting (f/m/d)",
+   "t": "2026-12-10T15:31:00+00:00"
   },
   "li:4492149755": {
    "sig": "technip energies|internship - corporate internal audit - f/m",
@@ -6769,7 +6785,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
