@@ -6407,6 +6407,10 @@
    "sig": "amundi|stage - ingenieur en developpement logiciel h/f",
    "t": "2026-12-07T13:10:41+00:00"
   },
+  "ts:jobs.amundi.com:118176": {
+   "sig": "amundi|stage - charge(e) de controle de donnees en private equity h/f",
+   "t": "2026-12-10T11:20:43+00:00"
+  },
   "ts:jobs.amundi.com:99916": {
    "sig": "amundi|senior project manager m/f",
    "t": "2026-11-23T10:06:22+00:00"
@@ -6685,7 +6689,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 2,
   "talentsoft": 0
  }
 }
