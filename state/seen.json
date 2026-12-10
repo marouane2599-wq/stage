@@ -5943,6 +5943,10 @@
    "sig": "deloitte|auditeur stagiaire de fin d'etudes - paris-la defense f/h (ouverte)",
    "t": "2026-12-09T23:01:13+00:00"
   },
+  "li:4499707250": {
+   "sig": "skaleet|strategy & gtm intern - fintech h/f (6 months, q1 2027)",
+   "t": "2026-12-10T14:50:53+00:00"
+  },
   "li:4499828815": {
    "sig": "believe|assistant editorial marketing & partnership - stage",
    "t": "2026-12-08T10:40:39+00:00"
@@ -6753,7 +6757,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
