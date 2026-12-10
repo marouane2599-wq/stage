@@ -1655,6 +1655,10 @@
    "sig": "ami paris|stage - assistant.e media, digital & marketing h/f",
    "t": "2026-12-09T15:40:43+00:00"
   },
+  "li:4484228271": {
+   "sig": "thales|stage - support documentaire et optimisation par ia - f / h",
+   "t": "2026-12-10T16:31:11+00:00"
+  },
   "li:4484314281": {
    "sig": "deloitte|media intern - brand & content department",
    "t": "2026-11-23T18:40:40+00:00"
@@ -1678,6 +1682,10 @@
   "li:4484492644": {
    "sig": "pwc france|stage consultant conformite & controle interne asset management f/h",
    "t": "2026-11-23T12:18:47+00:00"
+  },
+  "li:4484494475": {
+   "sig": "institut oceanographique de monaco|stage charge.e de mission evenementiel (h-f)",
+   "t": "2026-12-10T16:31:11+00:00"
   },
   "li:4484671573": {
    "sig": "societe generale|analyste sur l'incertitude des ia agentiques",
@@ -2175,6 +2183,10 @@
    "sig": "ferrero|internship accounting & financial reporting (starting from march)",
    "t": "2026-11-28T17:01:06+00:00"
   },
+  "li:4488248109": {
+   "sig": "northrop & johnson|sales support",
+   "t": "2026-12-10T16:31:11+00:00"
+  },
   "li:4488248333": {
    "sig": "john zink|stagiaire ehs (h/f)",
    "t": "2026-12-04T08:10:38+00:00"
@@ -2634,6 +2646,10 @@
   "li:4491787901": {
    "sig": "kalilog|stage - assistant charge d'operations (h/f)",
    "t": "2026-12-10T00:40:40+00:00"
+  },
+  "li:4491849895": {
+   "sig": "chanel|stage - assistant approvisionnement joaillerie - horlogerie joaillerie - mars 2027",
+   "t": "2026-12-10T16:31:11+00:00"
   },
   "li:4491863975": {
    "sig": "framatome|stage ouvrier - documentation technique f/h",
@@ -5931,6 +5947,10 @@
    "sig": "laboratoires filorga|trainee international trade marketing",
    "t": "2026-12-09T18:40:47+00:00"
   },
+  "li:4499388102": {
+   "sig": "post luxembourg|stagiaire - patrimoine et archives (7808)",
+   "t": "2026-12-10T16:31:11+00:00"
+  },
   "li:4499398112": {
    "sig": "artelys|stage - acceleration des methodes d’evaluation de la securite d’approvisionnement f/h",
    "t": "2026-12-09T20:10:43+00:00"
@@ -5982,6 +6002,10 @@
   "li:4499707250": {
    "sig": "skaleet|strategy & gtm intern - fintech h/f (6 months, q1 2027)",
    "t": "2026-12-10T14:50:53+00:00"
+  },
+  "li:4499713341": {
+   "sig": "[pias]|sales team support virgin music - stage",
+   "t": "2026-12-10T16:31:11+00:00"
   },
   "li:4499828815": {
    "sig": "believe|assistant editorial marketing & partnership - stage",
@@ -6797,7 +6821,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
