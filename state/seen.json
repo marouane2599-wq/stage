@@ -407,6 +407,10 @@
    "sig": "hermes|stage - assistant supply chain et approvisionnements (h/f)",
    "t": "2026-12-07T12:30:57+00:00"
   },
+  "li:4456811806": {
+   "sig": "lazard|stage h/f - assistant commercial & administratif en gestion institutionnelle – septembre 2026",
+   "t": "2026-12-10T12:31:10+00:00"
+  },
   "li:4456925030": {
    "sig": "arlettie paris|stage - chef(fe) de projet crm",
    "t": "2026-12-07T14:40:41+00:00"
@@ -6579,6 +6583,10 @@
    "sig": "indosuez wealth management|junior compliance officer- vie m/f",
    "t": "2026-12-09T15:01:24+00:00"
   },
+  "ts:jobs.ca-indosuez.com:118181": {
+   "sig": "indosuez wealth management|gestionnaire middle office assurance vie h/f h/f",
+   "t": "2026-12-10T12:31:10+00:00"
+  },
   "ts:jobs.ca-indosuez.com:73989": {
    "sig": "indosuez wealth management|kyc officer (vie) h/f",
    "t": "2026-11-27T10:30:57+00:00"
@@ -6717,7 +6725,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
