@@ -6195,6 +6195,10 @@
    "sig": "hopitaux robert schuman|stage en psychologie",
    "t": "2026-12-10T18:40:41+00:00"
   },
+  "li:4499733026": {
+   "sig": "ligue sante mentale|stagiaire en master psychologie pour le service prevention et formation",
+   "t": "2026-12-11T15:40:45+00:00"
+  },
   "li:4499744785": {
    "sig": "kuhn construction s.a.|stage de fin d’etude - conducteur de travaux gros œuvre @ kuhn construction",
    "t": "2026-12-10T21:20:50+00:00"
@@ -7129,7 +7133,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
