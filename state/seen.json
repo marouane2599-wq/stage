@@ -6695,6 +6695,10 @@
    "sig": "amundi|stage - ingenieur logiciel en intelligence artificielle h/f",
    "t": "2026-12-11T10:10:43+00:00"
   },
+  "ts:jobs.amundi.com:118217": {
+   "sig": "amundi|stage - ingenieur de recherche en intelligence artificielle et systemes multi-agents h/f",
+   "t": "2026-12-11T10:31:01+00:00"
+  },
   "ts:jobs.amundi.com:99916": {
    "sig": "amundi|senior project manager m/f",
    "t": "2026-11-23T10:06:22+00:00"
@@ -6981,7 +6985,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 0,
+  "linkedin": 1,
   "talentsoft": 0
  }
 }
