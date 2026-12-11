@@ -5999,6 +5999,14 @@
    "sig": "societe generale corporate and investment banking - sgcib|charge de trading support produits exotiques fixed income",
    "t": "2026-12-11T18:50:53+00:00"
   },
+  "li:4499198126": {
+   "sig": "natixis corporate & investment banking|stage - 6 mois - analyste risque de contrepartie f/h",
+   "t": "2026-12-11T19:10:42+00:00"
+  },
+  "li:4499198128": {
+   "sig": "natixis corporate & investment banking|stage - 6 mois - analyste quantitatif risques f/h",
+   "t": "2026-12-11T19:10:42+00:00"
+  },
   "li:4499215015": {
    "sig": "vinci|stagiaire charge(e) de missions f/h",
    "t": "2026-12-07T01:30:56+00:00"
@@ -6614,6 +6622,10 @@
   "li:4501511368": {
    "sig": "quintet private bank|it controls automation & innovation intern",
    "t": "2026-12-11T18:40:45+00:00"
+  },
+  "li:4501512055": {
+   "sig": "credit agricole assurances|stage - charge d'etudes actuarielles s2 et ifrs17 h/f h/f",
+   "t": "2026-12-11T19:10:42+00:00"
   },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
@@ -7269,7 +7281,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
