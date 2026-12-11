@@ -2747,6 +2747,10 @@
    "sig": "technip energies|internship - corporate internal audit - f/m",
    "t": "2026-12-10T15:10:43+00:00"
   },
+  "li:4492199006": {
+   "sig": "mobilize financial services|stage - bac+5 - chef de projet satisfaction client junior (h/f)",
+   "t": "2026-12-11T12:20:47+00:00"
+  },
   "li:4492276263": {
    "sig": "dz privatbank ag|mitarbeiter konditionenmanagement (m|w|d)",
    "t": "2026-12-10T14:20:43+00:00"
@@ -6207,6 +6211,10 @@
    "sig": "cic|stagiaire ecole (f/h) - operateur middle office emetteurs – activite opc",
    "t": "2026-12-11T11:20:44+00:00"
   },
+  "li:4500124653": {
+   "sig": "the onelife company|customer services associate - client review team",
+   "t": "2026-12-11T12:20:47+00:00"
+  },
   "li:4500135266": {
    "sig": "sbm offshore|intern - it infrastructure architecture",
    "t": "2026-12-11T11:01:12+00:00"
@@ -6334,6 +6342,10 @@
   "li:4500815458": {
    "sig": "capgemini|ingenieure / ingenieur grc - stage",
    "t": "2026-12-10T12:10:43+00:00"
+  },
+  "li:4500837510": {
+   "sig": "tessero|fund accountant (h/f/x) - interim",
+   "t": "2026-12-11T12:20:47+00:00"
   },
   "li:4500851814": {
    "sig": "jetfly|accounts payable administrator (cdd)",
@@ -7021,7 +7033,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
