@@ -671,6 +671,10 @@
    "sig": "lacoste|stage – global footwear trade marketing assistant (h/f)",
    "t": "2026-12-09T11:40:44+00:00"
   },
+  "li:4467553896": {
+   "sig": "moet & chandon|stage - crm assistant - moet & chandon et dom perignon (f/h)",
+   "t": "2026-12-11T18:40:45+00:00"
+  },
   "li:4467630599": {
    "sig": "lvmh|internship / alternance - assistant talent & hr projects (f/h) – january 2027",
    "t": "2026-11-25T17:40:39+00:00"
@@ -6215,6 +6219,10 @@
    "sig": "pelico|spontaneous application – internships & apprenticeships",
    "t": "2026-12-10T18:40:41+00:00"
   },
+  "li:4499704341": {
+   "sig": "belmont sarl|corporate administrator / administrative support",
+   "t": "2026-12-11T18:40:45+00:00"
+  },
   "li:4499705958": {
    "sig": "laboratoires filorga|stage assistant(e) influence &amp; relations presse france (h/f)",
    "t": "2026-12-10T22:40:42+00:00"
@@ -6246,6 +6254,10 @@
   "li:4499744785": {
    "sig": "kuhn construction s.a.|stage de fin d’etude - conducteur de travaux gros œuvre @ kuhn construction",
    "t": "2026-12-10T21:20:50+00:00"
+  },
+  "li:4499754335": {
+   "sig": "linklaters luxembourg|legal intern - litigation as from july 2027",
+   "t": "2026-12-11T18:40:45+00:00"
   },
   "li:4499776094": {
    "sig": "saxo bank|digital sales assistant (intern)",
@@ -6338,6 +6350,10 @@
   "li:4500135266": {
    "sig": "sbm offshore|intern - it infrastructure architecture",
    "t": "2026-12-11T11:01:12+00:00"
+  },
+  "li:4500143637": {
+   "sig": "soludec|stagiaire conducteur de travaux - cdi – h/f",
+   "t": "2026-12-11T18:40:45+00:00"
   },
   "li:4500158827": {
    "sig": "groupe banque richelieu|charge d'affaires kyc (f/h)",
@@ -6527,6 +6543,10 @@
    "sig": "tikehau capital|internship- compliance officer (h/f) -march 2027",
    "t": "2026-12-10T19:10:54+00:00"
   },
+  "li:4501331431": {
+   "sig": "demathieu bard|stage conducteur de travaux tp/batiment h/f",
+   "t": "2026-12-11T18:40:45+00:00"
+  },
   "li:4501337125": {
    "sig": "ossiam|stage risques – risque de modele et risque technologique h/f",
    "t": "2026-12-11T10:10:43+00:00"
@@ -6582,6 +6602,10 @@
   "li:4501502471": {
    "sig": "totalenergies|back-office analyst junior h/f",
    "t": "2026-12-11T18:20:44+00:00"
+  },
+  "li:4501511368": {
+   "sig": "quintet private bank|it controls automation & innovation intern",
+   "t": "2026-12-11T18:40:45+00:00"
   },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
@@ -7237,7 +7261,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
