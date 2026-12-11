@@ -6643,6 +6643,10 @@
    "sig": "credit agricole assurances|stage - charge d'etudes actuarielles s2 et ifrs17 h/f h/f",
    "t": "2026-12-11T19:10:42+00:00"
   },
+  "li:4501523568": {
+   "sig": "sbm offshore n.v.|intern - it infrastructure architecture",
+   "t": "2026-12-11T21:30:58+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -7297,7 +7301,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
