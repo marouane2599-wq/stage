@@ -1791,6 +1791,10 @@
    "sig": "thales|stage - gestion plan de continuite d'activite – h/f",
    "t": "2026-12-11T16:01:11+00:00"
   },
+  "li:4484961031": {
+   "sig": "hsbc|stage au sein du service filiales et participations (f/m/d)",
+   "t": "2026-12-11T17:31:01+00:00"
+  },
   "li:4485001750": {
    "sig": "ntt data, inc.|internship - f5 solutions & architecture - from zero to hero",
    "t": "2026-11-26T06:10:39+00:00"
@@ -6327,6 +6331,14 @@
    "sig": "groupe banque richelieu|charge d'affaires kyc (f/h)",
    "t": "2026-12-11T16:40:48+00:00"
   },
+  "li:4500168690": {
+   "sig": "quintessence paris|stage — administration des ventes, logistique, transport",
+   "t": "2026-12-11T17:31:01+00:00"
+  },
+  "li:4500170628": {
+   "sig": "warner music france|stage - assistant(e) comptable et administratif (h/f)",
+   "t": "2026-12-11T17:31:01+00:00"
+  },
   "li:4500203936": {
    "sig": "greenly|finance operations internship - right hand to the vp finance",
    "t": "2026-12-09T04:30:55+00:00"
@@ -7177,7 +7189,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
