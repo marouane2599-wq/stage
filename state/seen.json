@@ -6679,6 +6679,10 @@
    "sig": "amundi|stage - developpeur plateforme selfservice h/f",
    "t": "2026-12-10T16:50:45+00:00"
   },
+  "ts:jobs.amundi.com:118203": {
+   "sig": "amundi|stage - charge(e) de secretariat general epargne salariale et retraite h/f",
+   "t": "2026-12-11T09:20:54+00:00"
+  },
   "ts:jobs.amundi.com:99916": {
    "sig": "amundi|senior project manager m/f",
    "t": "2026-11-23T10:06:22+00:00"
@@ -6965,7 +6969,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
