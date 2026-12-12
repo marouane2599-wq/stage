@@ -71,6 +71,10 @@
    "sig": "chanel|stage - assistant(e) strategie presse international soin (h/f/x) - janvier 2026",
    "t": "2026-12-05T17:40:40+00:00"
   },
+  "li:4299221288": {
+   "sig": "pwc luxembourg|aufsichtsrechtsberater (m/w/d)",
+   "t": "2026-12-12T20:40:39+00:00"
+  },
   "li:4304984711": {
    "sig": "credit agricole|stage - assistant(e) consolideur h/f",
    "t": "2026-11-29T11:20:43+00:00"
@@ -438,6 +442,10 @@
   "li:4456811806": {
    "sig": "lazard|stage h/f - assistant commercial & administratif en gestion institutionnelle – septembre 2026",
    "t": "2026-12-10T12:31:10+00:00"
+  },
+  "li:4456922511": {
+   "sig": "linklaters luxembourg|referendare / mitarbeiter (m/w/d) gesellschaftsrecht/m&a in luxemburg",
+   "t": "2026-12-12T20:40:39+00:00"
   },
   "li:4456925030": {
    "sig": "arlettie paris|stage - chef(fe) de projet crm",
@@ -1299,6 +1307,10 @@
    "sig": "natixis corporate & investment banking|stage - 6 mois - developpeur quantitatif - f/h",
    "t": "2026-11-29T09:50:40+00:00"
   },
+  "li:4477422216": {
+   "sig": "barilla group|stage : demand planner - 6 mois paris",
+   "t": "2026-12-12T20:40:39+00:00"
+  },
   "li:4477430013": {
    "sig": "vallourec|marketing & technology analyst - new energies - stage h/f",
    "t": "2026-12-12T12:40:44+00:00"
@@ -1642,6 +1654,10 @@
   "li:4481955470": {
    "sig": "deloitte|stage economiste impact – economic advisory f/h",
    "t": "2026-12-06T10:50:38+00:00"
+  },
+  "li:4482085877": {
+   "sig": "lvmh|internship- hr employee listening & transformation -janvier or march 2027",
+   "t": "2026-12-12T20:40:39+00:00"
   },
   "li:4482137927": {
    "sig": "thales|stage - developpement java d’un outil de simulation aerienne - f/h",
@@ -6703,6 +6719,10 @@
    "sig": "societe generale|assistant(e) produits d'investissement et services de gestion",
    "t": "2026-12-09T22:50:40+00:00"
   },
+  "li:4500507553": {
+   "sig": "luxtrust s.a.|customer care lrao officer - cdd 12 months",
+   "t": "2026-12-12T20:40:39+00:00"
+  },
   "li:4500510388": {
    "sig": "acl - automobile club du luxembourg|stagiaire controle de gestion",
    "t": "2026-12-11T20:30:57+00:00"
@@ -7561,7 +7581,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
