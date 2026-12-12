@@ -459,6 +459,10 @@
    "sig": "bel|stage - assistant(e) reglementation securite alimentaire & risques emergents (h/f/x) - janvier 2027",
    "t": "2026-11-23T12:18:47+00:00"
   },
+  "li:4459102453": {
+   "sig": "christian dior couture|technical textile and administrative assistant - internship",
+   "t": "2026-12-12T10:30:55+00:00"
+  },
   "li:4459112328": {
    "sig": "christian dior couture|assistant coordination studio homme f/h - stage",
    "t": "2026-12-11T12:31:01+00:00"
@@ -1867,6 +1871,10 @@
    "sig": "ss&c technologies|dealing platform - senior associate",
    "t": "2026-12-11T14:20:46+00:00"
   },
+  "li:4485249795": {
+   "sig": "christian dior couture|assistant wholesale f/h - stage mars",
+   "t": "2026-12-12T10:30:55+00:00"
+  },
   "li:4485256587": {
    "sig": "christian dior couture|assistant retail operations europe - stage f/h",
    "t": "2026-12-11T12:31:01+00:00"
@@ -3002,6 +3010,10 @@
   "li:4492959281": {
    "sig": "axa|internship - internal auditor - feb 2027",
    "t": "2026-12-10T11:01:11+00:00"
+  },
+  "li:4492992644": {
+   "sig": "doctolib|stage - coordinateur administratif & operations evenementielles (x/f/m) - janvier 2027",
+   "t": "2026-12-12T10:30:55+00:00"
   },
   "li:4493009989": {
    "sig": "anderson wise|risk manager aifm (part-time)",
@@ -7345,7 +7357,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
