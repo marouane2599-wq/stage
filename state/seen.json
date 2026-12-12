@@ -3127,6 +3127,10 @@
    "sig": "julius baer|team head credit risk management - 100% (f/m/d)",
    "t": "2026-12-12T15:01:16+00:00"
   },
+  "li:4493244248": {
+   "sig": "ferrero|internship project coordination & supplier risk management (starting from march)",
+   "t": "2026-12-12T15:40:40+00:00"
+  },
   "li:4493250624": {
    "sig": "la banque postale|stage - financement de projets energies decarbonees (f/h)",
    "t": "2026-12-12T13:50:40+00:00"
@@ -7425,7 +7429,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
