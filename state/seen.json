@@ -675,6 +675,10 @@
    "sig": "lvmh|stage - m&a juridique (f/h) - 6 mois - juillet 2027",
    "t": "2026-12-12T05:40:42+00:00"
   },
+  "li:4465586365": {
+   "sig": "pepsico|stage - assistant(e) distribution planner h/f mars 2027",
+   "t": "2026-12-13T10:30:59+00:00"
+  },
   "li:4465779551": {
    "sig": "chanel|stage – assistant(e) service entretien et reparation boutique mode monaco - janvier 2027 - h/f/x",
    "t": "2026-12-10T17:20:45+00:00"
@@ -734,6 +738,10 @@
   "li:4467812008": {
    "sig": "forvis mazars en france|stagiaire de cesure en audit financier - 2027 (h/f)",
    "t": "2026-12-13T10:01:06+00:00"
+  },
+  "li:4467845756": {
+   "sig": "jd.com|jr102698 jd young stagiaire en administration des operations – stage de 6 mois",
+   "t": "2026-12-13T10:30:59+00:00"
   },
   "li:4467858625": {
    "sig": "ey|intern valuation",
@@ -3155,6 +3163,10 @@
    "sig": "chanel|stage - assistant supply chain - horlogerie joaillerie - mars 2027 (h/f/x)",
    "t": "2026-12-12T18:30:55+00:00"
   },
+  "li:4492811572": {
+   "sig": "hermes|stage - assistant planification & projets d'amelioration continue (h/f)",
+   "t": "2026-12-13T10:30:59+00:00"
+  },
   "li:4492816276": {
    "sig": "credit agricole d'ile-de-france|stagiaire - analyste asset management immobilier (h/f)",
    "t": "2026-12-12T12:40:44+00:00"
@@ -3182,6 +3194,10 @@
   "li:4492943446": {
    "sig": "lacoste|intership - assistant product margin controller",
    "t": "2026-12-12T17:20:40+00:00"
+  },
+  "li:4492959209": {
+   "sig": "chaumet|stage - assistant(e) controle de gestion europe (h/f)",
+   "t": "2026-12-13T10:30:59+00:00"
   },
   "li:4492959281": {
    "sig": "axa|internship - internal auditor - feb 2027",
@@ -7645,7 +7661,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
