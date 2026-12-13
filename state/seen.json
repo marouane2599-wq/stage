@@ -1375,6 +1375,10 @@
    "sig": "saipem|stage assistant(e) acheteur f/h_11_prt_stg",
    "t": "2026-12-13T07:30:52+00:00"
   },
+  "li:4477818289": {
+   "sig": "saipem|stage ingenieur(e) materiaux metalliques f/h_24_mtt_stg",
+   "t": "2026-12-13T11:20:40+00:00"
+  },
   "li:4477819880": {
    "sig": "louis vuitton|stage – assistant.e marketing & merchandising – home & lifestyle collections / objets nomades (f/h)",
    "t": "2026-11-23T12:40:39+00:00"
@@ -3078,6 +3082,10 @@
   "li:4492452813": {
    "sig": "bny|internship program - 2027 - (paris, france)",
    "t": "2026-12-10T18:50:49+00:00"
+  },
+  "li:4492565939": {
+   "sig": "mobilize financial services|customer care analyst - bac+5 - stage (h/f)",
+   "t": "2026-12-13T11:20:40+00:00"
   },
   "li:4492572663": {
    "sig": "mobilize financial services|stage - bac+3/4/5 - assistant data analyst (h/f)",
@@ -7689,7 +7697,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
