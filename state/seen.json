@@ -487,6 +487,10 @@
    "sig": "natixis corporate & investment banking|stage - 6 mois - transport &amp; environment industry group f/h",
    "t": "2026-11-23T12:50:42+00:00"
   },
+  "li:4458421447": {
+   "sig": "natixis corporate & investment banking|stage - 6 mois - financial analyst - advisory &amp; coverage fig f/h",
+   "t": "2026-12-13T17:10:53+00:00"
+  },
   "li:4458641448": {
    "sig": "satispay|finance operations specialist",
    "t": "2026-11-23T13:20:41+00:00"
@@ -7167,6 +7171,10 @@
    "sig": "incom|operations manager (stage)",
    "t": "2026-12-13T12:20:43+00:00"
   },
+  "li:4501787158": {
+   "sig": "la banque postale|stage - charge.e de conformite securite financiere f/h",
+   "t": "2026-12-13T17:10:53+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -7821,7 +7829,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
