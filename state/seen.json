@@ -507,6 +507,10 @@
    "sig": "fti consulting|2027 intern, forensic accounting, investigation & compliance",
    "t": "2026-12-12T18:01:13+00:00"
   },
+  "li:4459824108": {
+   "sig": "pwc france|auditeur financier junior – septembre 2026 - f/h",
+   "t": "2026-12-13T09:50:44+00:00"
+  },
   "li:4459843152": {
    "sig": "european investment bank (eib)|financial risk management officer - market risk & pricing control - based in luxembourg",
    "t": "2026-12-12T22:01:05+00:00"
@@ -7629,7 +7633,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
