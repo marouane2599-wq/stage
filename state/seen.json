@@ -6875,6 +6875,10 @@
    "sig": "extia|stage - analyste m&a / fusions-acquisitions - h/f fevrier-mars 2027",
    "t": "2026-12-11T17:50:52+00:00"
   },
+  "li:4500167098": {
+   "sig": "o2 finance sas|stage bras-droit ceo",
+   "t": "2026-12-13T23:30:58+00:00"
+  },
   "li:4500167203": {
    "sig": "atelier franck genser|stage - assistant(e) commercial, communication & evenementiel",
    "t": "2026-12-11T17:40:42+00:00"
@@ -7901,7 +7905,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
