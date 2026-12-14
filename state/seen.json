@@ -7819,6 +7819,10 @@
    "sig": "indosuez wealth management|gestionnaire middle office assurance vie h/f h/f",
    "t": "2026-12-10T12:31:10+00:00"
   },
+  "ts:jobs.ca-indosuez.com:118255": {
+   "sig": "indosuez wealth management|intern, fund solutions m/f",
+   "t": "2026-12-14T09:10:45+00:00"
+  },
   "ts:jobs.ca-indosuez.com:73989": {
    "sig": "indosuez wealth management|kyc officer (vie) h/f",
    "t": "2026-11-27T10:30:57+00:00"
@@ -7957,7 +7961,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 0,
+  "linkedin": 1,
   "talentsoft": 0
  }
 }
