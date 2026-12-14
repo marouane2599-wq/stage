@@ -931,6 +931,10 @@
    "sig": "caceis|stage - investment restrictions officer h/f",
    "t": "2026-11-28T17:50:40+00:00"
   },
+  "li:4470305956": {
+   "sig": "sbm offshore|internship monaco 6 months - digital portfolio coordination and intelligent dashboard support",
+   "t": "2026-12-14T17:40:50+00:00"
+  },
   "li:4470328591": {
    "sig": "hermes|stage - assistant charge de projet supply chain retail & qualite (h/f) (h/f)",
    "t": "2026-11-29T15:30:54+00:00"
@@ -1614,6 +1618,10 @@
   "li:4479006099": {
    "sig": "credit agricole|stage - ingenieur quantitatif – challenge des techniques de validation des performances de modeles h/f",
    "t": "2026-11-26T12:01:22+00:00"
+  },
+  "li:4479129179": {
+   "sig": "sbm offshore|intern structural engineer - automated 3d modelling and engineering data extraction",
+   "t": "2026-12-14T17:40:50+00:00"
   },
   "li:4479233480": {
    "sig": "quintet private bank|alternative assets monitoring officer - 1 year fixed-term contract",
@@ -7051,6 +7059,14 @@
    "sig": "knds france|stage – ingenierie des processus & gouvernance m&a f/h",
    "t": "2026-12-14T16:20:44+00:00"
   },
+  "li:4500303964": {
+   "sig": "utmost group|asset oversight internship",
+   "t": "2026-12-14T17:40:50+00:00"
+  },
+  "li:4500308679": {
+   "sig": "ogier|legal trainee - funds",
+   "t": "2026-12-14T17:40:50+00:00"
+  },
   "li:4500314200": {
    "sig": "pwc luxembourg|strategy & - associate",
    "t": "2026-12-14T16:50:52+00:00"
@@ -7303,6 +7319,10 @@
    "sig": "olyzon|business operations & ai (internship)",
    "t": "2026-12-14T16:31:00+00:00"
   },
+  "li:4501250716": {
+   "sig": "luxembourg institute of science and technology (list)|int - 27001 - internship compartive study on filler particle size distribution in rubber",
+   "t": "2026-12-14T17:40:50+00:00"
+  },
   "li:4501331431": {
    "sig": "demathieu bard|stage conducteur de travaux tp/batiment h/f",
    "t": "2026-12-11T18:40:45+00:00"
@@ -7550,6 +7570,14 @@
   "li:4501993322": {
    "sig": "bertrand hospitality|[stage] comptable h/f",
    "t": "2026-12-14T16:31:00+00:00"
+  },
+  "li:4501996298": {
+   "sig": "schroders|fund client management support officer (1-year fixed-term contract)",
+   "t": "2026-12-14T17:40:50+00:00"
+  },
+  "li:4502218068": {
+   "sig": "masalex conseil|assistant juridique h/f",
+   "t": "2026-12-14T17:40:50+00:00"
   },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
@@ -8221,7 +8249,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
