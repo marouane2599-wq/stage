@@ -3739,6 +3739,10 @@
    "sig": "station f|stage rh | 6 mois | de janvier a juin 2027 | region parisienne | master 1 ou 2 | 1700€ brut mensuels | nombreuses opportunites",
    "t": "2026-11-23T12:40:39+00:00"
   },
+  "li:4493776355": {
+   "sig": "groupe caisse des depots|stage 6m (a partir janv.2027) - charge-e d'investissement pole datacenters et reseaux h/f",
+   "t": "2026-12-14T14:50:46+00:00"
+  },
   "li:4493785654": {
    "sig": "scope ratings|intern trainee - primary ratings structured finance",
    "t": "2026-11-23T13:50:44+00:00"
@@ -6895,6 +6899,10 @@
    "sig": "societe generale private banking - sgpb|assistant charge d'affaires dette privee lbo",
    "t": "2026-12-14T12:20:56+00:00"
   },
+  "li:4499982665": {
+   "sig": "perial am|stage - analyste fund management (h/f)",
+   "t": "2026-12-14T14:50:46+00:00"
+  },
   "li:4499989318": {
    "sig": "babylon|stage operations & guest experience",
    "t": "2026-12-14T13:31:01+00:00"
@@ -8145,7 +8153,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
