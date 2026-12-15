@@ -7791,6 +7791,30 @@
    "sig": "lifeaz|stage ingenieur reglementaire dispositif medical h/f",
    "t": "2026-12-15T16:01:16+00:00"
   },
+  "li:4502688910": {
+   "sig": "bpifrance|stage - analyste junior assurance-credit f/h",
+   "t": "2026-12-15T17:01:31+00:00"
+  },
+  "li:4502692915": {
+   "sig": "nexia s&a|stagiaire audit et conseil rse – janvier 2027",
+   "t": "2026-12-15T17:01:31+00:00"
+  },
+  "li:4502695952": {
+   "sig": "ubs|intern - asset management white labelled service value management",
+   "t": "2026-12-15T17:01:31+00:00"
+  },
+  "li:4502699970": {
+   "sig": "efg private banking|internship - global fund services - fund administration",
+   "t": "2026-12-15T17:01:31+00:00"
+  },
+  "li:4502711260": {
+   "sig": "ubs|intern - asset servicing (6 months)",
+   "t": "2026-12-15T17:01:31+00:00"
+  },
+  "li:4502718011": {
+   "sig": "kpmg france|consultant stagiaire cyber strategy & governance f/h",
+   "t": "2026-12-15T17:01:31+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -8477,7 +8501,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
