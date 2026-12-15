@@ -7759,6 +7759,10 @@
    "sig": "volare vitae aps|events assistant",
    "t": "2026-12-15T13:30:58+00:00"
   },
+  "li:4502679634": {
+   "sig": "finexsi|analyste financier stagiaire - evaluation financiere (h/f)",
+   "t": "2026-12-15T14:50:47+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -8437,7 +8441,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
