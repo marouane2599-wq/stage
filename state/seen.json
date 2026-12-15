@@ -7107,6 +7107,10 @@
    "sig": "societe generale|stage assistant charge de relations bancaires en middle office grandes entreprises",
    "t": "2026-12-14T18:20:43+00:00"
   },
+  "li:4500331193": {
+   "sig": "natixis corporate & investment banking|stage - 6 mois - digital solutions trade finance f/h",
+   "t": "2026-12-15T12:50:41+00:00"
+  },
   "li:4500335881": {
    "sig": "almond|stage - vulnerability management / ctem – concevoir une priorisation explicable et reproductible des expositions, orientee remediation h/f",
    "t": "2026-12-15T00:10:42+00:00"
@@ -7230,6 +7234,14 @@
   "li:4500720493": {
    "sig": "hitachi rail|stage - mise en place d’une base de capitalisation structuree des activites services",
    "t": "2026-12-15T12:30:58+00:00"
+  },
+  "li:4500721330": {
+   "sig": "blackrock|2027 off-cycle internship program - private debt - paris (january start)",
+   "t": "2026-12-15T12:50:41+00:00"
+  },
+  "li:4500726252": {
+   "sig": "natixis investment managers|stage - 6 mois - investissements durables f/h",
+   "t": "2026-12-15T12:50:41+00:00"
   },
   "li:4500801245": {
    "sig": "wavestone|internship wavestone luxembourg - cybersecurity & artificial intelligence consulting",
@@ -8381,7 +8393,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
