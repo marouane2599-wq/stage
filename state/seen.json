@@ -7803,6 +7803,10 @@
    "sig": "lifeaz|stage ingenieur reglementaire dispositif medical h/f",
    "t": "2026-12-15T16:01:16+00:00"
   },
+  "li:4502683166": {
+   "sig": "canal+ group|stage - assistant/assistante controle de gestion - (f/h/x)",
+   "t": "2026-12-15T18:31:03+00:00"
+  },
   "li:4502688910": {
    "sig": "bpifrance|stage - analyste junior assurance-credit f/h",
    "t": "2026-12-15T17:01:31+00:00"
@@ -8517,7 +8521,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
