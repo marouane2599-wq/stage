@@ -7715,6 +7715,10 @@
    "sig": "athos partners|private equity analyst / associate - monaco office",
    "t": "2026-12-15T10:50:39+00:00"
   },
+  "li:4502645668": {
+   "sig": "complete assistance|settlement & corporate actions officer (h/f)",
+   "t": "2026-12-15T13:20:42+00:00"
+  },
   "li:4502648761": {
    "sig": "volare vitae aps|logistics assistant",
    "t": "2026-12-15T12:30:58+00:00"
@@ -8397,7 +8401,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
