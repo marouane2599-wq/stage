@@ -7283,6 +7283,10 @@
    "sig": "balmain|stage - assistant.e adv / sav h/f",
    "t": "2026-12-15T16:20:46+00:00"
   },
+  "li:4500757312": {
+   "sig": "infopro digital|assistant marketing evenementiel (f/h/x)",
+   "t": "2026-12-15T19:31:00+00:00"
+  },
   "li:4500801245": {
    "sig": "wavestone|internship wavestone luxembourg - cybersecurity & artificial intelligence consulting",
    "t": "2026-12-10T11:01:11+00:00"
@@ -8529,7 +8533,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
