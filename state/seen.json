@@ -2831,6 +2831,10 @@
    "sig": "ubs|internship in depositary oversight team (6 months)",
    "t": "2026-12-01T14:50:41+00:00"
   },
+  "li:4488930672": {
+   "sig": "societe generale|charge de mission pilotage conformite",
+   "t": "2026-12-16T14:20:42+00:00"
+  },
   "li:4488944242": {
    "sig": "natixis corporate & investment banking|stage - 6 mois - assistant charge d’affaires - trade finance f/h",
    "t": "2026-12-04T18:50:40+00:00"
@@ -8673,7 +8677,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
