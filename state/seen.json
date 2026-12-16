@@ -7531,6 +7531,10 @@
    "sig": "warner music france|stage - coordinateur(trice) projets a&r & administration label - classics inter (h/f)",
    "t": "2026-12-15T11:30:56+00:00"
   },
+  "li:4501482011": {
+   "sig": "luxembourg institute of science and technology (list)|int-27027 - internship generative ai experiments for a cognitive human digital twin platform",
+   "t": "2026-12-16T00:40:42+00:00"
+  },
   "li:4501489937": {
    "sig": "valeco|stage : analyste / ingenieur marche de l'energie « conception, risque et performance» - h/f",
    "t": "2026-12-15T17:10:44+00:00"
@@ -8581,7 +8585,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
