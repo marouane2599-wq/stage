@@ -7483,6 +7483,10 @@
    "sig": "deloitte|finance / procurement / project management intern",
    "t": "2026-12-16T10:50:51+00:00"
   },
+  "li:4501194646": {
+   "sig": "caceis|cdd - middle & back office - forex officer h/f",
+   "t": "2026-12-16T18:20:47+00:00"
+  },
   "li:4501215005": {
    "sig": "xiaomi technology|e-commerce intern - france",
    "t": "2026-12-14T13:31:01+00:00"
@@ -7850,6 +7854,10 @@
   "li:4502139946": {
    "sig": "luxembourg institute of science and technology (list)|int- 27014 internship eco-hydrogeophysical monitoring of forest ecosystems",
    "t": "2026-12-16T17:40:57+00:00"
+  },
+  "li:4502162477": {
+   "sig": "ubs|business risk specialist",
+   "t": "2026-12-16T18:20:47+00:00"
   },
   "li:4502203808": {
    "sig": "kpmg luxembourg|trainee aml specialist - audit (m/f/d)",
@@ -8721,7 +8729,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
