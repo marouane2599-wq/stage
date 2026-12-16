@@ -439,6 +439,10 @@
    "sig": "chanel|stage – pilotage des livraisons et coordination des centres de distribution (h/f/x) – mode – janvier 2027",
    "t": "2026-11-23T12:34:35+00:00"
   },
+  "li:4450340356": {
+   "sig": "deloitte|stagiaire en actuariat f/h",
+   "t": "2026-12-16T10:10:44+00:00"
+  },
   "li:4450356390": {
    "sig": "goldman sachs|risk, market risk, analyst, paris",
    "t": "2026-11-23T10:06:22+00:00"
@@ -7435,6 +7439,10 @@
    "sig": "wavestone|cloud : comment adapter les systemes d'information aux enjeux de resilience et de souverainete ? (stage de fin d'etudes)",
    "t": "2026-12-16T09:01:15+00:00"
   },
+  "li:4501148574": {
+   "sig": "seabird|stage - consultant actuariat m2 : « modelisation du risque de feux de forets - developpement d’un modele de risque pour la tarification mrh » (h/f)",
+   "t": "2026-12-16T10:10:44+00:00"
+  },
   "li:4501215005": {
    "sig": "xiaomi technology|e-commerce intern - france",
    "t": "2026-12-14T13:31:01+00:00"
@@ -8605,7 +8613,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 4,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
