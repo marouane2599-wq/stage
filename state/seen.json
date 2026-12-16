@@ -8311,6 +8311,10 @@
    "sig": "amundi|legal internship m/f",
    "t": "2026-12-15T15:10:43+00:00"
   },
+  "ts:jobs.amundi.com:118322": {
+   "sig": "amundi|stagiaire gestion synthetique etf et indiciels h/f",
+   "t": "2026-12-16T09:31:00+00:00"
+  },
   "ts:jobs.amundi.com:99916": {
    "sig": "amundi|senior project manager m/f",
    "t": "2026-11-23T10:06:22+00:00"
@@ -8601,7 +8605,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 0,
+  "linkedin": 1,
   "talentsoft": 0
  }
 }
