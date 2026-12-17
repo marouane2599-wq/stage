@@ -7935,6 +7935,10 @@
    "sig": "capital fund management (cfm)|quantitative research intern - roughness models: pricing, skew dynamics and volatility forecasting",
    "t": "2026-12-17T16:50:47+00:00"
   },
+  "li:4502017618": {
+   "sig": "societe generale corporate and investment banking - sgcib|assistant sales - marketing produits structures",
+   "t": "2026-12-17T18:50:42+00:00"
+  },
   "li:4502022040": {
    "sig": "drees & sommer luxembourg|werkstudent (w/m/d) human resources",
    "t": "2026-12-17T17:01:39+00:00"
@@ -8274,6 +8278,10 @@
   "li:4503750476": {
    "sig": "lvmh|stage- departement des affaires sociales/administratif - juillet 2027",
    "t": "2026-12-17T18:31:01+00:00"
+  },
+  "li:4503750659": {
+   "sig": "tikehau capital|internship - legal officer - luxembourg - march 2027",
+   "t": "2026-12-17T18:50:42+00:00"
   },
   "li:4503757268": {
    "sig": "amazon|procurement specialist intern, early career - 2027",
@@ -8973,7 +8981,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
