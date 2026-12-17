@@ -8067,6 +8067,14 @@
    "sig": "hsbc|stage - charge d'affaires / coverage asset managers (f/m/d)",
    "t": "2026-12-16T19:20:44+00:00"
   },
+  "li:4503295482": {
+   "sig": "masalex conseil|juriste conseil en droit des affaires h/f",
+   "t": "2026-12-17T00:40:50+00:00"
+  },
+  "li:4503297873": {
+   "sig": "ferrero|internship cocoa value chain analyst (starting from march)",
+   "t": "2026-12-17T00:40:50+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -8757,7 +8765,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
