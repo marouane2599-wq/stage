@@ -3223,6 +3223,10 @@
    "sig": "natixis corporate & investment banking|stage - 6 mois - data analyst - valuation risk equity correlation f/h",
    "t": "2026-12-11T17:01:16+00:00"
   },
+  "li:4491700491": {
+   "sig": "eg labo - groupe stada|apprenti / stagiaire communication (f/h) secteur pharmaceutique",
+   "t": "2026-12-17T13:40:47+00:00"
+  },
   "li:4491702389": {
    "sig": "bnp paribas asset management|real estate fund management intern h/f",
    "t": "2026-11-25T13:40:48+00:00"
@@ -7683,6 +7687,10 @@
    "sig": "aptare sarl|stagiaire en marketing et communication",
    "t": "2026-12-17T06:40:53+00:00"
   },
+  "li:4501673521": {
+   "sig": "andre losch fondation|stagiaire communication, partenariats et engagement",
+   "t": "2026-12-17T13:40:47+00:00"
+  },
   "li:4501674404": {
    "sig": "tp icap midcap|off-cycle internship - assistant sell-side analyst, midcap paris. january 2027 start",
    "t": "2026-12-17T10:50:47+00:00"
@@ -7690,6 +7698,10 @@
   "li:4501678868": {
    "sig": "axa en france|stagiaire en analyse et formalisation des processus de surete et fraude interne - stage",
    "t": "2026-12-17T13:01:24+00:00"
+  },
+  "li:4501687455": {
+   "sig": "tms metall- und stahlbau|trainee bauleitung / projektleitung (m/w/d)",
+   "t": "2026-12-17T13:40:47+00:00"
   },
   "li:4501697136": {
    "sig": "natixis corporate & investment banking|stage - 6 mois - optimisation des controles depositaire titrisation - f/h",
@@ -8857,7 +8869,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
