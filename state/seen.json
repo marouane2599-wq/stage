@@ -8095,6 +8095,10 @@
    "sig": "smac - enveloppe du batiment / etancheite|stage - assistant(e) tresorerie h/f",
    "t": "2026-12-17T04:40:46+00:00"
   },
+  "li:4503455840": {
+   "sig": "harmattan ai|research engineer intern - swarm mission planning",
+   "t": "2026-12-17T10:40:44+00:00"
+  },
   "li:4503460015": {
    "sig": "natixis corporate & investment banking|alternative credit structuring intern",
    "t": "2026-12-17T09:50:47+00:00"
@@ -8789,7 +8793,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
