@@ -8515,6 +8515,10 @@
    "sig": "euronext|internship – m&a analyst",
    "t": "2026-12-18T18:51:10+00:00"
   },
+  "li:4504153990": {
+   "sig": "deutsche borse group|intern - tax administration (f/m/d)",
+   "t": "2026-12-18T22:21:06+00:00"
+  },
   "li:4504155261": {
    "sig": "havas group|stagiaire charge de compliance (f/h)",
    "t": "2026-12-18T19:01:16+00:00"
@@ -9233,7 +9237,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
