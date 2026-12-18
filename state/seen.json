@@ -8491,6 +8491,10 @@
    "sig": "bnp paribas asset management|stage-infrastructure equity f/h janvier 2027",
    "t": "2026-12-18T17:50:46+00:00"
   },
+  "li:4504146002": {
+   "sig": "totalenergies|analyste tresorerie debutant - contrats engagements et conformite h/f",
+   "t": "2026-12-18T19:20:49+00:00"
+  },
   "li:4504146414": {
    "sig": "allianz trade en france|stage - juriste contentieux / procedures collectives (h/f)",
    "t": "2026-12-18T18:40:47+00:00"
@@ -9213,7 +9217,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
