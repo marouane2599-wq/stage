@@ -7959,6 +7959,10 @@
    "sig": "bred banque populaire|stage - analyste protection des donnees et risque ia f/h",
    "t": "2026-12-17T19:10:50+00:00"
   },
+  "li:4502049980": {
+   "sig": "almond|stage - cloud security — securiser un environnement cloud en continu, de la configuration a l’exploitation h/f",
+   "t": "2026-12-18T04:40:43+00:00"
+  },
   "li:4502103879": {
    "sig": "ami paris|stage - assistant.e social media h/f",
    "t": "2026-12-16T12:40:43+00:00"
@@ -9029,7 +9033,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
