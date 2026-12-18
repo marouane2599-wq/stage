@@ -7963,6 +7963,10 @@
    "sig": "bred banque populaire|stage - analyste protection des donnees et risque ia f/h",
    "t": "2026-12-17T19:10:50+00:00"
   },
+  "li:4502029218": {
+   "sig": "natixis corporate & investment banking|stage - 6 mois - alternative credit structuring f/h",
+   "t": "2026-12-18T14:50:49+00:00"
+  },
   "li:4502049980": {
    "sig": "almond|stage - cloud security — securiser un environnement cloud en continu, de la configuration a l’exploitation h/f",
    "t": "2026-12-18T04:40:43+00:00"
@@ -9114,6 +9118,6 @@
  },
  "source_failures": {
   "linkedin": 0,
-  "talentsoft": 10
+  "talentsoft": 0
  }
 }
