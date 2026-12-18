@@ -1,5 +1,5 @@
 {
- "consecutive_failures": 1,
+ "consecutive_failures": 0,
  "last_heartbeat": "2026-12-18",
  "repo": "marouane2599-wq/stage",
  "seen": {
@@ -9113,7 +9113,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
-  "talentsoft": 8
+  "linkedin": 0,
+  "talentsoft": 9
  }
 }
