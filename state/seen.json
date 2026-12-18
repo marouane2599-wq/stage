@@ -8067,6 +8067,10 @@
    "sig": "hermes|stage - assistant supply chain (h/f)",
    "t": "2026-12-18T05:30:56+00:00"
   },
+  "li:4502454252": {
+   "sig": "mobilize financial services|stage m1-m2 finance analyste financier junior",
+   "t": "2026-12-18T14:01:33+00:00"
+  },
   "li:4502462217": {
    "sig": "cnp assurances|stage - analyste middle office infrastructure &amp; data h/f",
    "t": "2026-12-17T18:20:57+00:00"
@@ -9110,6 +9114,6 @@
  },
  "source_failures": {
   "linkedin": 0,
-  "talentsoft": 5
+  "talentsoft": 6
  }
 }
