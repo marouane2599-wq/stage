@@ -659,6 +659,10 @@
    "sig": "lvmh|stage- brand culture(s) strategy assistant - janvier 2027",
    "t": "2026-12-02T17:40:44+00:00"
   },
+  "li:4461319507": {
+   "sig": "arendt investor services|junior officer - governance services",
+   "t": "2026-12-20T12:31:03+00:00"
+  },
   "li:4461406209": {
    "sig": "ashurst perkins coie|stage real estate / droit immobilier - 2eme semestre 2028",
    "t": "2026-11-29T10:40:39+00:00"
@@ -2534,6 +2538,10 @@
   "li:4486778445": {
    "sig": "pictet group|internship - private assets",
    "t": "2026-11-27T11:30:56+00:00"
+  },
+  "li:4486778913": {
+   "sig": "ey|junior financial business advisor 1 1 1",
+   "t": "2026-12-20T12:31:03+00:00"
   },
   "li:4486835930": {
    "sig": "la banque postale|stage - charge d'etude strategique f/h",
@@ -5230,6 +5238,10 @@
   "li:4495834914": {
    "sig": "state street|alternative operations pricing & valuation specialist, officer",
    "t": "2026-11-28T16:20:41+00:00"
+  },
+  "li:4495835223": {
+   "sig": "bny|senior specialist, client processing",
+   "t": "2026-12-20T12:31:03+00:00"
   },
   "li:4495846271": {
    "sig": "totalenergies|stage – charge d'affaires operations financieres h/f",
@@ -9433,7 +9445,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
