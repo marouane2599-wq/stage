@@ -4719,6 +4719,10 @@
    "sig": "cnp assurances|stage - 6 mois - analyste investissements &amp; marches financiers h/f",
    "t": "2026-11-27T10:50:40+00:00"
   },
+  "li:4495087467": {
+   "sig": "goyard|stage - assistant produit (h/f)",
+   "t": "2026-12-20T10:31:04+00:00"
+  },
   "li:4495093783": {
    "sig": "wakam|operations performance - internship",
    "t": "2026-11-27T15:01:07+00:00"
@@ -9401,7 +9405,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
