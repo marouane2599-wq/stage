@@ -8835,6 +8835,10 @@
    "sig": "wandercraft|(h/f) stage finance & ia — robotique, paris",
    "t": "2026-12-21T14:31:10+00:00"
   },
+  "li:4504027487": {
+   "sig": "fundsight|intern – fund & regulatory reporting (6 months)",
+   "t": "2026-12-21T15:50:47+00:00"
+  },
   "li:4504029135": {
    "sig": "grant thornton luxembourg|external auditor intern - from january 2027 - french & english speaking or german & english speaking",
    "t": "2026-12-21T14:41:06+00:00"
@@ -9018,6 +9022,10 @@
   "li:4504598435": {
    "sig": "dassault systemes|finance data analyst",
    "t": "2026-12-21T12:50:48+00:00"
+  },
+  "li:4504816286": {
+   "sig": "tessero|product specialist",
+   "t": "2026-12-21T15:50:47+00:00"
   },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
@@ -9729,7 +9737,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
