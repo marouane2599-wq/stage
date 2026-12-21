@@ -8471,6 +8471,10 @@
    "sig": "racine|racine paris recherche un stagiaire en droit social au 2nd semestre 2027 h/f",
    "t": "2026-12-21T10:01:21+00:00"
   },
+  "li:4502876863": {
+   "sig": "aew|stage - 6 mois - data analyst f/h",
+   "t": "2026-12-21T12:41:10+00:00"
+  },
   "li:4502882323": {
    "sig": "daher|stagiaire specialiste hse h/f - specialisation ergonomie",
    "t": "2026-12-21T12:01:15+00:00"
@@ -8954,6 +8958,10 @@
   "li:4504587551": {
    "sig": "bnp paribas asset management|stage analyste fmcg infra h/f mars",
    "t": "2026-12-21T11:50:46+00:00"
+  },
+  "li:4504588286": {
+   "sig": "lacoste|intership - global brand collaborations assistant",
+   "t": "2026-12-21T12:41:10+00:00"
   },
   "li:4504590248": {
    "sig": "air liquide|stage - charge(e) de mission hse & data analytics (h/f)",
@@ -9677,7 +9685,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
