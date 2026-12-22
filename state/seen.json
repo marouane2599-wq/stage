@@ -8611,6 +8611,10 @@
    "sig": "credit agricole assurances|stagiaire charge de conformite",
    "t": "2026-12-22T11:01:18+00:00"
   },
+  "li:4503195498": {
+   "sig": "natixis corporate & investment banking|stage - 6 mois - client relationship management officer - f/h",
+   "t": "2026-12-22T13:20:53+00:00"
+  },
   "li:4503201388": {
    "sig": "monaco digital|alternance - developpement logiciel .net/react & gestion de projet (h/f)",
    "t": "2026-12-16T15:40:45+00:00"
@@ -9941,7 +9945,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
