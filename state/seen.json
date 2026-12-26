@@ -1,6 +1,6 @@
 {
  "consecutive_failures": 0,
- "last_heartbeat": "2026-12-25",
+ "last_heartbeat": "2026-12-26",
  "repo": "marouane2599-wq/stage",
  "seen": {
   "li:3817939650": {
@@ -3322,6 +3322,10 @@
   "li:4490504067": {
    "sig": "danone|stage - corporate insurance & risk prevention - january 2027 - (h/f)",
    "t": "2026-11-25T13:01:08+00:00"
+  },
+  "li:4490506218": {
+   "sig": "thales|stage – audit de confiance et detection d'incoherences dans l'espace latent (j-space) d'un agent llm d'analyse tactique (h/f)",
+   "t": "2026-12-26T00:01:23+00:00"
   },
   "li:4490508276": {
    "sig": "havas media network|client & control partner junior - f/h",
@@ -9326,6 +9330,10 @@
   "li:4504214306": {
    "sig": "natixis corporate & investment banking|gestionnaire trade support equity market (f/h) cdd",
    "t": "2026-12-24T13:20:46+00:00"
+  },
+  "li:4504236940": {
+   "sig": "jd.com|risk management specialist",
+   "t": "2026-12-26T00:01:23+00:00"
   },
   "li:4504309559": {
    "sig": "corum l'epargne|data analyst & ia - stage",
