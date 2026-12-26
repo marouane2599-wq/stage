@@ -6327,6 +6327,10 @@
    "sig": "moet & chandon|stage – assistant(e) crm & marketing digital – moet & chandon (f/h)",
    "t": "2026-12-04T17:40:41+00:00"
   },
+  "li:4497547505": {
+   "sig": "hermes|stage -assistant chef de projet data developpement durable et conformite produit (h/f)",
+   "t": "2026-12-26T16:11:07+00:00"
+  },
   "li:4497549124": {
    "sig": "mandarine gestion|stage - assistant(e) middle office h/f",
    "t": "2026-12-09T13:30:57+00:00"
@@ -10705,7 +10709,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
