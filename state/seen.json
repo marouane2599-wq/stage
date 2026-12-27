@@ -1,6 +1,6 @@
 {
  "consecutive_failures": 0,
- "last_heartbeat": "2026-12-26",
+ "last_heartbeat": "2026-12-27",
  "repo": "marouane2599-wq/stage",
  "seen": {
   "li:3817939650": {
@@ -1946,6 +1946,10 @@
   "li:4480907980": {
    "sig": "kpmg luxembourg|english speaking trainee auditor - starting date: october 2027 (m/f/d)",
    "t": "2026-12-02T19:01:11+00:00"
+  },
+  "li:4480919523": {
+   "sig": "kpmg luxembourg|deutschsprachige junior auditoren - starttermin: januar 2028 (m/w/d)",
+   "t": "2026-12-27T00:01:27+00:00"
   },
   "li:4480919524": {
    "sig": "kpmg luxembourg|french speaking trainee auditor (m/f/d) - starting date: october 2027",
