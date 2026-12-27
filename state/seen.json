@@ -687,6 +687,10 @@
    "sig": "ashurst perkins coie|stage finance global loans - 2eme semestre 2028",
    "t": "2026-11-29T11:20:43+00:00"
   },
+  "li:4461236809": {
+   "sig": "deutsche bank|senior account maintenance officer (f/m/x)",
+   "t": "2026-12-27T07:31:12+00:00"
+  },
   "li:4461247002": {
    "sig": "lvmh|stage- brand culture(s) strategy assistant - janvier 2027",
    "t": "2026-12-02T17:40:44+00:00"
@@ -10773,7 +10777,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
