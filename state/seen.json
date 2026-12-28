@@ -10219,6 +10219,10 @@
    "sig": "chanel|stage - assistant(e) chef de projet merchandising campagnes parfum – parfum beaute – juillet 2027 – h/f/x",
    "t": "2026-12-28T16:41:11+00:00"
   },
+  "li:4505802710": {
+   "sig": "keen|stagiaire comptabilite (h/f)",
+   "t": "2026-12-28T18:31:27+00:00"
+  },
   "li:4505804388": {
    "sig": "hsbc|stage en coverage / charge(e) d'affaires - secteur public mars 2027 (f/m/d)",
    "t": "2026-12-28T17:50:51+00:00"
@@ -10479,6 +10483,10 @@
    "sig": "loomis fxgs france|charge de conformite lcbft (h/f)",
    "t": "2026-12-28T15:01:22+00:00"
   },
+  "li:4506826550": {
+   "sig": "ocp repartition|magasinier receptionnaire (h/f)",
+   "t": "2026-12-28T18:31:27+00:00"
+  },
   "li:4506832368": {
    "sig": "ocp repartition|35h - preparateur de commandes (h/f)",
    "t": "2026-12-28T17:41:07+00:00"
@@ -10486,6 +10494,10 @@
   "li:4506837021": {
    "sig": "phoenix ocp|35h - preparateur de commandes (h/f)",
    "t": "2026-12-28T16:41:11+00:00"
+  },
+  "li:4506839813": {
+   "sig": "cfl - societe nationale des chemins de fer luxembourgeois|stagiaire en recrutement et assessment (m/f)",
+   "t": "2026-12-28T18:31:27+00:00"
   },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
@@ -11197,7 +11209,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
