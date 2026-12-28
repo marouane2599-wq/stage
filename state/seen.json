@@ -2007,6 +2007,10 @@
    "sig": "kroll|apprentissage, compliance consulting",
    "t": "2026-12-06T10:10:41+00:00"
   },
+  "li:4480725099": {
+   "sig": "la banque postale|stage - gestionnaire back-office tresorerie f/h",
+   "t": "2026-12-28T14:41:10+00:00"
+  },
   "li:4480726143": {
    "sig": "groupe bon marche : le bon marche rive gauche, la grande epicerie de paris et la samaritaine|stage - assistant(e) coordination operations (f/h) - la samaritaine",
    "t": "2026-12-03T17:30:59+00:00"
@@ -10179,6 +10183,10 @@
    "sig": "randstad luxembourg|senior officer market data management (m/f) - eib",
    "t": "2026-12-28T12:20:52+00:00"
   },
+  "li:4505597005": {
+   "sig": "austin bright luxembourg|secretaire juridique - centre du luxembourg",
+   "t": "2026-12-28T14:41:10+00:00"
+  },
   "li:4505921382": {
    "sig": "foyer group|nextgen program - operations (h/f/x)",
    "t": "2026-12-23T10:01:19+00:00"
@@ -11129,7 +11137,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
