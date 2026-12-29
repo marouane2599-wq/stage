@@ -10631,6 +10631,10 @@
    "sig": "odysseus space|internship - mission operations engineering intern",
    "t": "2026-12-28T19:41:13+00:00"
   },
+  "li:4506867610": {
+   "sig": "kpmg france|stage - data & analytics audit (f/h)",
+   "t": "2026-12-29T17:31:25+00:00"
+  },
   "li:4507003251": {
    "sig": "dz privatbank ag|gruppenleitung wertpapier-stammdaten/reconciliation (m|w|d)",
    "t": "2026-12-29T05:20:53+00:00"
@@ -11549,9 +11553,9 @@
   }
  },
  "source_failures": {
-  "bnp": 4,
-  "linkedin": 1,
+  "bnp": 5,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 1
+  "workday": 2
  }
 }
