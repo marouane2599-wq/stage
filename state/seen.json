@@ -10407,6 +10407,10 @@
    "sig": "mairie de garges|apprenti charge de cooperations internationales h/f",
    "t": "2026-12-29T15:40:55+00:00"
   },
+  "li:4506237186": {
+   "sig": "sbm offshore|intern project cost control - digital",
+   "t": "2026-12-29T16:50:52+00:00"
+  },
   "li:4506304028": {
    "sig": "air liquide|stage- coordinateur projet & production (ariane 6) h/f",
    "t": "2026-12-25T11:31:07+00:00"
@@ -11374,10 +11378,40 @@
   "ts:jobs.caceis.com:117765": {
    "sig": "caceis|stage - juriste de marches h/f",
    "t": "2026-11-24T16:40:53+00:00"
+  },
+  "wd:juliusbaer.wd3.myworkdayjobs.com:/job/Madrid/Security-Engineer-for-Intenet-Proxy-and-Remote-Access-APAC-100---f-m-d-_r-20100-1": {
+   "sig": "julius bar|security engineer for intenet proxy and remote access 100% (f/m/d)",
+   "t": "2026-12-29T16:50:52+00:00"
+  },
+  "wd:juliusbaer.wd3.myworkdayjobs.com:/job/Madrid/Senior-PAM-and-Vault-Automation-Engineer-100---f-m-d-_r-20103-1": {
+   "sig": "julius bar|senior pam and vault automation engineer 100% (f/m/d)",
+   "t": "2026-12-29T16:50:52+00:00"
+  },
+  "wd:juliusbaer.wd3.myworkdayjobs.com:/job/Monaco/Oprateur-sur-Marchs-Financiers-Regular-Contract-100---f-m-d-_r-20786-3": {
+   "sig": "julius bar|operateur sur marches financiers regular contract 100% (f/m/d)",
+   "t": "2026-12-29T16:50:52+00:00"
+  },
+  "wd:juliusbaer.wd3.myworkdayjobs.com:/job/Monaco/Stagiaire-Assistant-de-Gestion--m-f-d-_r-20244-1": {
+   "sig": "julius bar|stagiaire assistant de gestion (m/f/d)",
+   "t": "2026-12-29T16:50:52+00:00"
+  },
+  "wd:juliusbaer.wd3.myworkdayjobs.com:/job/Monaco/Team-Head-credit-Risk-management---100---f-m-d-_r-20475": {
+   "sig": "julius bar|team head credit risk management - 100% (f/m/d)",
+   "t": "2026-12-29T16:50:52+00:00"
+  },
+  "wd:juliusbaer.wd3.myworkdayjobs.com:/job/Singapore/VMware-vSphere-Private-Cloud-Engineer--Contract-through-our-external-payroll-partner-with-immediate-start-for-12-months-with-possible-extension-_r-20683": {
+   "sig": "julius bar|vmware vsphere private cloud engineer (contract through our external payroll partner with immediate start for 12 months with possible extension)",
+   "t": "2026-12-29T16:50:52+00:00"
+  },
+  "wd:juliusbaer.wd3.myworkdayjobs.com:/job/Singapore/Web-Application-Security-Engineers-APAC_r-19923-2": {
+   "sig": "julius bar|web application security engineers apac",
+   "t": "2026-12-29T16:50:52+00:00"
   }
  },
  "source_failures": {
+  "bnp": 1,
   "linkedin": 0,
-  "talentsoft": 0
+  "talentsoft": 0,
+  "workday": 0
  }
 }
