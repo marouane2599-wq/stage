@@ -10711,6 +10711,10 @@
    "sig": "dz privatbank ag|gruppenleitung wertpapier-stammdaten/reconciliation (m|w|d)",
    "t": "2026-12-29T05:20:53+00:00"
   },
+  "li:4507004734": {
+   "sig": "luxsearch®|preventeur btp / coordinateur sante et securite niveau b ou c",
+   "t": "2026-12-29T23:10:54+00:00"
+  },
   "li:4507008538": {
    "sig": "ssr marguerite boucicaut|stage en gestion de projet - direction de l'urgence et des operations",
    "t": "2026-12-29T06:01:24+00:00"
@@ -11813,9 +11817,9 @@
   }
  },
  "source_failures": {
-  "bnp": 39,
+  "bnp": 40,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 2
+  "workday": 0
  }
 }
