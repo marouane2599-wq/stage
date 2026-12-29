@@ -7579,6 +7579,10 @@
    "sig": "edf|stagiaire ingenieur surete nucleaire – mise a jour de la documentation agressions – epr flamanville 3",
    "t": "2026-12-08T16:10:42+00:00"
   },
+  "li:4499455774": {
+   "sig": "alter domus|aml/kyc officer - investor services officer",
+   "t": "2026-12-29T19:10:50+00:00"
+  },
   "li:4499456521": {
    "sig": "ubs|corporate secretary and domiciliation intern",
    "t": "2026-12-07T23:40:39+00:00"
@@ -11555,21 +11559,73 @@
    "sig": "state street|head of benelux client coverage – managing director - state street investment management",
    "t": "2026-12-29T17:10:54+00:00"
   },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Bangalore-India/Client-Reporting--Officer---State-Street-Investment-Management_R-798543": {
+   "sig": "state street|client reporting, senior manager - state street investment management",
+   "t": "2026-12-29T19:10:50+00:00"
+  },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Bangalore-India/Python-Implementation---Liquidity-Analytics--Manager_R-801725": {
    "sig": "state street|python implementation & liquidity analytics, manager",
    "t": "2026-12-29T17:10:54+00:00"
+  },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Agentic-AI-Builder--Officer---State-Street-Investment-Management_R-794563": {
+   "sig": "state street|agentic ai builder, officer - state street investment management",
+   "t": "2026-12-29T19:10:50+00:00"
+  },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Chief-Financial-Officer--State-Street-Investment-Management_R-800330-2": {
+   "sig": "state street|chief financial officer - state street investment management",
+   "t": "2026-12-29T19:10:50+00:00"
+  },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/ETF-Business-Controls-and-Compliance-Specialist--AVP---State-Street-Investment-Management_R-801368": {
+   "sig": "state street|global business controls, avp - state street investment management",
+   "t": "2026-12-29T19:10:50+00:00"
+  },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Global-Head-of-Marketing-Data---Insights--MD_R-799994": {
+   "sig": "state street|global head of marketing data & insights, md",
+   "t": "2026-12-29T19:10:50+00:00"
+  },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Global-Hedge-Product-Management--Vice-President_R-800387-7": {
+   "sig": "state street|global hedge product management, vice president",
+   "t": "2026-12-29T19:10:50+00:00"
   },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Global-Markets-Audit-Team--Vice-President_R-801158": {
    "sig": "state street|global markets audit team, vice president",
    "t": "2026-12-29T17:10:54+00:00"
   },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Head-of-Multi-Asset-and-Order-Management-Technology--MD---State-Street-Investment-Management_R-800005": {
+   "sig": "state street|head of multi asset and order management technology, md - state street investment management",
+   "t": "2026-12-29T19:10:50+00:00"
+  },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Relationship-Manager--Assistant-Vice-President---State-Street-Investment-Management_R-792845-1": {
+   "sig": "state street|relationship manager, assistant vice president - state street investment management",
+   "t": "2026-12-29T19:10:50+00:00"
+  },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Senior-Data-Platform-Architect--Snowflake--Databricks--Open-Platforms---Data-Virtualization---AVP---State-Street-Investment-Management_R-793624-1": {
+   "sig": "state street|senior data platform architect (snowflake, databricks, open platforms & data virtualization), vp i - state street investment management",
+   "t": "2026-12-29T19:10:50+00:00"
+  },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Senior-Salesforce-Platform-Administrator--Vice-President--Wealth-Custody---Clearing-_R-801992-2": {
+   "sig": "state street|senior salesforce platform administrator, vice president (wealth custody & clearing)",
+   "t": "2026-12-29T19:10:50+00:00"
+  },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460": {
    "sig": "state street|software engineer/ai engineering, technology intern - full-time internship (jan - june 2027)",
    "t": "2026-12-29T17:10:54+00:00"
   },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/State-Street-Alpha---Summer-Internship-2027_R-802438": {
+   "sig": "state street|state street alpha - summer internship 2027",
+   "t": "2026-12-29T19:10:50+00:00"
+  },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Burlington-Massachusetts/Automation-Engineer--Officer_R-791745": {
+   "sig": "state street|automation engineer, officer",
+   "t": "2026-12-29T19:10:50+00:00"
+  },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Burlington-Massachusetts/Sales-Enablement--Summer-internship---CRD_R-802510": {
    "sig": "state street|sales enablement- summer internship - crd",
    "t": "2026-12-29T17:10:54+00:00"
+  },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Burlington-Massachusetts/Sales-Representative--VP_R-800935": {
+   "sig": "state street|sales representative, vp",
+   "t": "2026-12-29T19:10:50+00:00"
   },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Frankfurt-Germany/Chief-Administration-Office-Manager--Assistant-Vice-President--m-f-n--1-year-Fix-Term-contract_R-800102": {
    "sig": "state street|chief administration office manager, assistant vice president",
@@ -11598,6 +11654,10 @@
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Krakow-Poland/Corporate-Audit-Assistant-Vice-President_R-801841": {
    "sig": "state street|corporate audit assistant vice president",
    "t": "2026-12-29T17:10:54+00:00"
+  },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Krakow-Poland/Fund-Expense-Oversight-Officer--State-Street-Investment-Management_R-802620": {
+   "sig": "state street|fund expense oversight officer, state street investment management",
+   "t": "2026-12-29T19:10:50+00:00"
   },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/London-England/International-Audit---Audit-Manager--AVP_R-802487": {
    "sig": "state street|international audit - audit manager, avp",
@@ -11651,6 +11711,10 @@
    "sig": "state street|full stack development intern, full-time internship (jan - june 2027)",
    "t": "2026-12-29T17:10:54+00:00"
   },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Quincy-Massachusetts/Senior-Business-Analyst--AVP-II---State-Street-Investment-Management_R-794219": {
+   "sig": "state street|senior business analyst, avp ii - state street investment management",
+   "t": "2026-12-29T19:10:50+00:00"
+  },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234": {
    "sig": "state street|software engineer (intergration services) - full-time internship (jan - june 2027)",
    "t": "2026-12-29T17:10:54+00:00"
@@ -11663,9 +11727,17 @@
    "sig": "state street|senior audit manager, vice president",
    "t": "2026-12-29T17:10:54+00:00"
   },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Sydney-Australia/State-Street-Investment-Management-APAC-Shareholder-Services--Officer_R-795245": {
+   "sig": "state street|state street investment management–apac shareholder services, officer",
+   "t": "2026-12-29T19:10:50+00:00"
+  },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Tokyo-Japan/Client-Service-Operations--Assistant-Vice-President_R-794110": {
    "sig": "state street|client service operations, assistant vice president",
    "t": "2026-12-29T17:10:54+00:00"
+  },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Tokyo-Japan/Head-of-Intermediary---Japan--VP---State-Street-Investment-Management_R-780812-1": {
+   "sig": "state street|head of intermediary - japan, vp - state street investment management",
+   "t": "2026-12-29T19:10:50+00:00"
   },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Tokyo-Japan/Sales-and-Service-Client-Services--AVP_R-794668": {
    "sig": "state street|client services, avp",
@@ -11677,9 +11749,9 @@
   }
  },
  "source_failures": {
-  "bnp": 14,
-  "linkedin": 1,
+  "bnp": 15,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 1
+  "workday": 0
  }
 }
