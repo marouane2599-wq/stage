@@ -10155,6 +10155,10 @@
    "sig": "caisse nationale de sante|juriste pour le departement coordination juridique (m/f)",
    "t": "2026-12-27T12:40:55+00:00"
   },
+  "li:4505323073": {
+   "sig": "natixis corporate & investment banking|stage - 6 mois - market and counterparty risk static data f/h",
+   "t": "2026-12-29T18:50:54+00:00"
+  },
   "li:4505408814": {
    "sig": "bnp paribas|stage - data analyst / chef de project cash management h/f",
    "t": "2026-12-22T17:20:52+00:00"
@@ -10722,6 +10726,10 @@
   "li:4507054399": {
    "sig": "forvis mazars in luxembourg|regulatory advisory - experienced junior consultant aml/cft",
    "t": "2026-12-29T15:01:47+00:00"
+  },
+  "li:4507067837": {
+   "sig": "celine|stage - assistant.e controle de gestion marketing (f/h/x) - juillet 2027",
+   "t": "2026-12-29T18:50:54+00:00"
   },
   "li:4507072573": {
    "sig": "celine|stage - assistant.e global retail performance analyst (f/h/x) - juillet 2027",
@@ -11669,7 +11677,7 @@
   }
  },
  "source_failures": {
-  "bnp": 12,
+  "bnp": 13,
   "linkedin": 0,
   "talentsoft": 0,
   "workday": 0
