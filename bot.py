@@ -167,7 +167,7 @@ def fetch_workday(cfg: dict) -> tuple[list, int, int]:
             continue
         tenant, site_name = host.split(".")[0], parts[0]
         api = f"https://{host}/wday/cxs/{tenant}/{site_name}/jobs"
-        for term in cfg.get("search_terms", ["intern"]):
+        for term in site.get("search_terms") or cfg.get("search_terms", ["intern"]):
             try:
                 r = requests.post(api, json={"appliedFacets": {}, "limit": 20, "offset": 0,
                                              "searchText": term},
@@ -265,6 +265,51 @@ def fetch_talentsoft(cfg: dict) -> tuple[list, int, int]:
     return jobs, ok, ko
 
 
+def fetch_bnp(cfg: dict) -> tuple[list, int, int]:
+    """Site carrières BNP Paribas : pages HTML de recherche, 10 offres par page,
+    les plus récentes d'abord."""
+    jobs, ok, ko = [], 0, 0
+    base = "https://group.bnpparibas"
+    for path in cfg.get("searches", []) or []:
+        for page in range(1, int(cfg.get("max_pages", 3)) + 1):
+            sep = "&" if "?" in path else "?"
+            url = f"{base}{path}{sep}page={page}" if page > 1 else f"{base}{path}"
+            try:
+                r = requests.get(url, headers=HEADERS, timeout=20)
+                r.raise_for_status()
+                ok += 1
+            except requests.RequestException as e:
+                print(f"[bnp] erreur {url} : {e}")
+                ko += 1
+                break
+            soup = BeautifulSoup(r.text, "html.parser")
+            cards = soup.select("article.card-offer")
+            for card in cards:
+                a = card.select_one("a.card-link")
+                title = card.select_one("h3")
+                loc = card.select_one(".offer-location")
+                kind = card.select_one(".offer-type")
+                if not a or not a.get("href"):
+                    continue
+                href = a["href"]
+                jobs.append({
+                    "key": f"bnp:{href}",
+                    "source": "BNP Paribas",
+                    "title": title.get_text(strip=True) if title else "",
+                    "company": "BNP Paribas",
+                    "location": loc.get_text(" ", strip=True) if loc else "",
+                    "posted": "",
+                    "posted_label": "",
+                    "url": base + href if href.startswith("/") else href,
+                    # la recherche est déjà filtrée sur "Stage"
+                    "is_internship_source": bool(kind and "stage" in norm(kind.get_text())),
+                })
+            polite_sleep()
+            if len(cards) < 10:
+                break
+    return jobs, ok, ko
+
+
 # ---------------------------------------------------------------- filtrage
 def keep(job: dict, conf: dict) -> bool:
     f = conf["filters"]
@@ -275,13 +320,18 @@ def keep(job: dict, conf: dict) -> bool:
         return False
     if contains_any(title, f["exclude"]) or is_vie(title):
         return False
-    if contains_any(title, f.get("seniority", [])):
+    # "Assistant Portfolio Manager" ou "Assistant chef de projet" = stage :
+    # le filtre de séniorité ne s'applique pas si un marqueur junior est là
+    if contains_any(title, f.get("seniority", [])) and \
+            not contains_any(title, f.get("junior_markers", [])):
         return False
-    # L'intitulé doit dire que c'est un stage (le filtre "stage" de LinkedIn
-    # laisse passer des CDI)
-    if not contains_any(title, conf.get("internship_terms", [])):
+    # Hors LinkedIn, l'intitulé doit dire que c'est un stage. Sur LinkedIn la
+    # recherche est déjà filtrée sur les stages : on accepte "Risk Analyst",
+    # les CDI/CDD sont éliminés plus haut par la liste "exclude".
+    if not job["is_internship_source"] and \
+            not contains_any(title, conf.get("internship_terms", [])):
         return False
-    if not job["is_internship_source"]:
+    if not job["is_internship_source"] or job["key"].startswith("bnp:"):
         loc = job.get("location", "")
         # Workday affiche parfois "3 Locations" : dans le doute on garde
         if loc and not re.search(r"\d+\s+locations?", loc, re.I):
@@ -357,7 +407,8 @@ def main() -> int:
     all_jobs, total_ok, total_ko = [], 0, 0
     src_fail = state.setdefault("source_failures", {})
     for fetch, key in [(fetch_linkedin, "linkedin"), (fetch_talentsoft, "talentsoft"),
-                       (fetch_workday, "workday"), (fetch_smartrecruiters, "smartrecruiters")]:
+                       (fetch_workday, "workday"), (fetch_smartrecruiters, "smartrecruiters"),
+                       (fetch_bnp, "bnp")]:
         jobs, ok, ko = fetch(conf.get(key) or {})
         all_jobs += jobs
         total_ok += ok

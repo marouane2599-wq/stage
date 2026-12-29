@@ -18,12 +18,19 @@ linkedin:
     - stage back office
     - stage ALM
     - stage finance de marché
+    - stage risque de crédit
+    - stage contrôle des risques
+    - stage gestion de patrimoine
+    - credit risk intern
+    - market risk intern
+    - wealth management intern
   locations:
     - "Paris, Île-de-France, France"
     - "Luxembourg"
     - "Monaco"
   # Nombre de recherches par passage (à tour de rôle). Plus = plus de
-  # risque que LinkedIn bloque. 3 toutes les 10 min = tout couvert en 1 h.
+  # risque que LinkedIn bloque. 12 mots-clés x 3 lieux = 36 recherches :
+  # à 3 par passage toutes les 10 min, tout est couvert en 2 h.
   queries_per_run: 3
   # Uniquement les offres publiées dans les X dernières heures
   max_age_hours: 24
@@ -46,7 +53,19 @@ talentsoft:
 # Copie-colle cette URL ici (sans le /job/... à la fin).
 workday:
   search_terms: ["intern", "stage", "internship"]
-  sites: []
+  # Chaque site peut avoir ses propres recherches (sinon celles du dessus).
+  # Les recherches sont "par pertinence" : mettre le lieu dans la recherche
+  # évite d'être noyé sous les offres américaines ou indiennes.
+  sites:
+    - name: "State Street"
+      url: "https://statestreet.wd1.myworkdayjobs.com/Global"
+      search_terms: ["intern Luxembourg", "intern Paris", "stage"]
+    - name: "Deutsche Bank / DWS"
+      url: "https://db.wd3.myworkdayjobs.com/DBWebSite"
+      search_terms: ["intern Luxembourg", "internship Luxembourg", "stage Paris"]
+    - name: "Julius Bär"
+      url: "https://juliusbaer.wd3.myworkdayjobs.com/External"
+      search_terms: ["stagiaire Monaco", "intern Luxembourg", "Monaco"]
   #  - name: "Exemple Banque"
   #    url: "https://exemple.wd3.myworkdayjobs.com/Careers"
 
@@ -57,6 +76,15 @@ smartrecruiters:
   companies: []
   #  - name: "Exemple"
   #    id: "Exemple"
+
+# ---------- Site carrières BNP Paribas ----------
+# Pages de recherche de group.bnpparibas (filtre "Stage" déjà appliqué).
+bnp:
+  max_pages: 5          # 10 offres par page, plus récentes d'abord
+  searches:
+    - "/emploi-carriere/toutes-offres-emploi/stage/france/ile-de-france"
+    - "/emploi-carriere/toutes-offres-emploi/stage?q=luxembourg"
+    - "/emploi-carriere/toutes-offres-emploi/stage?q=monaco"
 
 # ---------- Filtres sur l'intitulé ----------
 filters:
@@ -96,6 +124,20 @@ filters:
     - quant
     - securities
     - titres
+    - credit             # risque de crédit, analyste crédit
+    - engagements
+    - lombard
+    - investment
+    - investissement
+    - fund
+    - fonds
+    - gerant
+    - gestion de portefeuille
+    - wealth
+    - structur           # produits structurés, structuring
+    - trade support
+    - assistant de gestion
+    - product control
   # L'intitulé ne doit contenir AUCUN de ces termes
   exclude:
     - alternance
@@ -144,6 +186,20 @@ filters:
     - vp!
     - vice president
     - principal
+  # Ces mots annulent le filtre ci-dessus : "Assistant Portfolio Manager",
+  # "Assistant(e) chef de projet ALM", "Adjoint Responsable" sont des stages
+  junior_markers:
+    - assistant
+    - assistante
+    - adjoint
+    - adjointe
+    - stagiaire
+    - stage
+    - intern
+    - internship
+    - trainee
+    - junior
+
   # Termes qui donnent le badge 🔥 (ton cœur de cible)
   priority:
     - market risk
@@ -160,8 +216,16 @@ filters:
     - gestion des risques
     - valuation
     - investment restriction
+    - risque de credit
+    - credit risk
+    - analyste credit
+    - credit analyst
+    - controle des risques
 
-# L'intitulé doit contenir un de ces termes (sinon ce n'est pas un stage)
+# L'intitulé doit contenir un de ces termes (sinon ce n'est pas un stage).
+# Exception : sur LinkedIn, la recherche est déjà filtrée sur "stage", donc
+# un intitulé comme "Risk Analyst" est accepté s'il ne contient ni CDI/CDD
+# ni terme de séniorité.
 internship_terms: ["stage", "stagiaire", "intern", "internship", "trainee", "off-cycle"]
 # Pour les sites carrières hors LinkedIn : lieux acceptés (si le lieu est connu)
-allowed_locations: ["paris", "ile-de-france", "la defense", "puteaux", "montrouge", "courbevoie", "nanterre", "neuilly", "saint-denis", "france", "luxembourg", "monaco"]
+allowed_locations: ["senningerberg", "strassen", "esch", "belval", "munsbach", "bertrange", "leudelange", "kirchberg", "fontvieille", "paris", "ile-de-france", "la defense", "puteaux", "montrouge", "courbevoie", "nanterre", "neuilly", "saint-denis", "france", "luxembourg", "monaco"]
