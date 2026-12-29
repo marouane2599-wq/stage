@@ -10655,6 +10655,10 @@
    "sig": "vgp|administrative assistant (m/w/d)",
    "t": "2026-12-29T15:31:09+00:00"
   },
+  "li:4507053636": {
+   "sig": "bforbank|stage - charge(e) de middle office vie du client & pce",
+   "t": "2026-12-29T16:20:56+00:00"
+  },
   "li:4507054399": {
    "sig": "forvis mazars in luxembourg|regulatory advisory - experienced junior consultant aml/cft",
    "t": "2026-12-29T15:01:47+00:00"
@@ -11369,7 +11373,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
