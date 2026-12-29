@@ -10347,6 +10347,10 @@
    "sig": "climb|stage bras droit cfo - finance & ia",
    "t": "2026-12-29T17:50:48+00:00"
   },
+  "li:4505856298": {
+   "sig": "climb|conseiller privee senior (h/f)",
+   "t": "2026-12-29T23:20:57+00:00"
+  },
   "li:4505858942": {
    "sig": "austin bright luxembourg|corporate & legal assistant | fonds d'investissement",
    "t": "2026-12-29T10:41:04+00:00"
@@ -11817,9 +11821,9 @@
   }
  },
  "source_failures": {
-  "bnp": 40,
+  "bnp": 41,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 0
+  "workday": 1
  }
 }
