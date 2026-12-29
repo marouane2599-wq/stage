@@ -2451,6 +2451,10 @@
    "sig": "credit mutuel alliance federale|stagiaire ecole (f/h) - marketing strategique marche professionnel",
    "t": "2026-12-13T16:20:46+00:00"
   },
+  "li:4484546299": {
+   "sig": "groupe adp|stage – charge d'etudes crise surete et securite publique - f/h",
+   "t": "2026-12-29T18:01:45+00:00"
+  },
   "li:4484671573": {
    "sig": "societe generale|analyste sur l'incertitude des ia agentiques",
    "t": "2026-11-28T14:10:40+00:00"
@@ -11407,6 +11411,54 @@
    "sig": "caceis|stage - juriste de marches h/f",
    "t": "2026-11-24T16:40:53+00:00"
   },
+  "wd:db.wd3.myworkdayjobs.com:/job/Brussels-Avenue-Marnix-13-15/Junior-Banker---Corporate-Coverage-Belgium_R0453272": {
+   "sig": "deutsche bank / dws|junior banker - corporate coverage belgium",
+   "t": "2026-12-29T18:01:45+00:00"
+  },
+  "wd:db.wd3.myworkdayjobs.com:/job/London-45-Cannon-Street/Fund-CFO-Specialist--MAS-PE_R0443128-2": {
+   "sig": "deutsche bank / dws|fund finance specialist, avp - private markets",
+   "t": "2026-12-29T18:01:45+00:00"
+  },
+  "wd:db.wd3.myworkdayjobs.com:/job/Luxembourg-2-Blvd-K-Adenauer/Relationship-Manager--Director_R0443224-2": {
+   "sig": "deutsche bank / dws|relationship manager, director",
+   "t": "2026-12-29T18:01:45+00:00"
+  },
+  "wd:db.wd3.myworkdayjobs.com:/job/Luxembourg-2-Blvd-K-Adenauer/Relationship-Manager--Middle-East--Luxembourg-_R0438736": {
+   "sig": "deutsche bank / dws|relationship manager, middle east (luxembourg)",
+   "t": "2026-12-29T18:01:45+00:00"
+  },
+  "wd:db.wd3.myworkdayjobs.com:/job/Luxembourg-2-Blvd-K-Adenauer/Senior-Account-Maintenance-Officer--f-m-x-_R0446452": {
+   "sig": "deutsche bank / dws|senior account maintenance officer (f/m/x)",
+   "t": "2026-12-29T18:01:45+00:00"
+  },
+  "wd:db.wd3.myworkdayjobs.com:/job/Luxembourg-2-Blvd-K-Adenauer/Senior-Relationship-Manager--Greece_R0406804": {
+   "sig": "deutsche bank / dws|senior relationship manager, greece",
+   "t": "2026-12-29T18:01:45+00:00"
+  },
+  "wd:db.wd3.myworkdayjobs.com:/job/Mumbai-Nirlon-Knowledge-Park/CB-Trade-Finance-and-Lending--TF-L--Transaction-Coordination-Group--TCG---AS_R0449792": {
+   "sig": "deutsche bank / dws|cb-trade finance and lending (tf&l) transaction coordination group (tcg), as",
+   "t": "2026-12-29T18:01:45+00:00"
+  },
+  "wd:db.wd3.myworkdayjobs.com:/job/Senningerberg-1-Avenue-de-lAroport/Internship-International-Private-Bank---Nordics_R0456390": {
+   "sig": "deutsche bank / dws|internship international private bank - nordics",
+   "t": "2026-12-29T18:01:45+00:00"
+  },
+  "wd:db.wd3.myworkdayjobs.com:/job/do-not-use-Mumbai-Nirlon-Know-Pk-B4-B5/CB-Trade-Finance-and-Lending--TF-L--Transaction-Coordination-Group--TCG----Associate_R0426177": {
+   "sig": "deutsche bank / dws|cb-trade finance and lending (tf&l) transaction coordination group (tcg) - associate",
+   "t": "2026-12-29T18:01:45+00:00"
+  },
+  "wd:db.wd3.myworkdayjobs.com:/job/do-not-use-Mumbai-Nirlon-Know-Pk-B7/Xtrackers-Product-Specialist--Associate----ETF-Process-Automation-and-Agentic-AI-Preparation_R0454000-1": {
+   "sig": "deutsche bank / dws|xtrackers product specialist – etf process automation and agentic ai preparation, as",
+   "t": "2026-12-29T18:01:45+00:00"
+  },
+  "wd:db.wd3.myworkdayjobs.com:/job/do-not-use-Mumbai-Nirlon-Know-Pk-B7/Xtrackers-Product-Specialist--Associate----Indexing--Portfolio-Analytics---Investment-Intelligence_R0453991": {
+   "sig": "deutsche bank / dws|xtrackers product specialist– indexing, portfolio analytics & investment intelligence, as",
+   "t": "2026-12-29T18:01:45+00:00"
+  },
+  "wd:db.wd3.myworkdayjobs.com:/job/do-not-use-Mumbai-Nirlon-Know-Pk-B7/Xtrackers-Product-Specialist-Analyst--Corporate-Title--Associate----Indexing-Project-Manager_R0453982-1": {
+   "sig": "deutsche bank / dws|xtrackers product specialist analyst– indexing project manager, as",
+   "t": "2026-12-29T18:01:45+00:00"
+  },
   "wd:juliusbaer.wd3.myworkdayjobs.com:/job/Madrid/Security-Engineer-for-Intenet-Proxy-and-Remote-Access-APAC-100---f-m-d-_r-20100-1": {
    "sig": "julius bar|security engineer for intenet proxy and remote access 100% (f/m/d)",
    "t": "2026-12-29T16:50:52+00:00"
@@ -11561,7 +11613,7 @@
   }
  },
  "source_failures": {
-  "bnp": 7,
+  "bnp": 8,
   "linkedin": 0,
   "talentsoft": 0,
   "workday": 0
