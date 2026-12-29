@@ -10623,6 +10623,10 @@
    "sig": "compagnie des alpes|stagiaire auditeur-trice interne - h/f",
    "t": "2026-12-29T11:01:25+00:00"
   },
+  "li:4507043175": {
+   "sig": "celine|stage - assistant.e global crm (f/h/x) - juillet 2027",
+   "t": "2026-12-29T12:40:52+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -11333,7 +11337,7 @@
   }
  },
  "source_failures": {
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0
  }
 }
