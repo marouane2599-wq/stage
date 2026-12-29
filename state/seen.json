@@ -10299,6 +10299,10 @@
    "sig": "austin bright luxembourg|assistant juridique | l'immobilier vous ouvre ses portes",
    "t": "2026-12-29T08:40:56+00:00"
   },
+  "li:4505853531": {
+   "sig": "climb|stage bras droit cfo - finance & ia",
+   "t": "2026-12-29T17:50:48+00:00"
+  },
   "li:4505858942": {
    "sig": "austin bright luxembourg|corporate & legal assistant | fonds d'investissement",
    "t": "2026-12-29T10:41:04+00:00"
@@ -10682,6 +10686,10 @@
   "li:4507052354": {
    "sig": "vgp|administrative assistant (m/w/d)",
    "t": "2026-12-29T15:31:09+00:00"
+  },
+  "li:4507052384": {
+   "sig": "kata m2s|stage commercial(e) / business developper en societe de conseil pour banques et assurances",
+   "t": "2026-12-29T17:50:48+00:00"
   },
   "li:4507053636": {
    "sig": "bforbank|stage - charge(e) de middle office vie du client & pce",
@@ -11553,7 +11561,7 @@
   }
  },
  "source_failures": {
-  "bnp": 6,
+  "bnp": 7,
   "linkedin": 0,
   "talentsoft": 0,
   "workday": 0
