@@ -10179,6 +10179,10 @@
    "sig": "societe generale|stage charge d'accueil",
    "t": "2026-12-29T19:20:55+00:00"
   },
+  "li:4505311561": {
+   "sig": "societe generale corporate and investment banking - sgcib|developpeur logiciel data analytics",
+   "t": "2026-12-29T21:01:26+00:00"
+  },
   "li:4505323073": {
    "sig": "natixis corporate & investment banking|stage - 6 mois - market and counterparty risk static data f/h",
    "t": "2026-12-29T18:50:54+00:00"
@@ -11797,9 +11801,9 @@
   }
  },
  "source_failures": {
-  "bnp": 26,
+  "bnp": 27,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 3
+  "workday": 4
  }
 }
