@@ -10479,6 +10479,10 @@
    "sig": "iko real estate|un(e) stagiaire controle de gestion immobilier",
    "t": "2026-12-29T18:10:55+00:00"
   },
+  "li:4506242846": {
+   "sig": "amorino|alternance ou stage – chef(fe) de projet rse (h/f)",
+   "t": "2026-12-29T22:40:48+00:00"
+  },
   "li:4506245327": {
    "sig": "arendt & medernach|legal intern – banking, insurance & financial services – starting september 2027",
    "t": "2026-12-29T18:40:57+00:00"
@@ -11809,7 +11813,7 @@
   }
  },
  "source_failures": {
-  "bnp": 36,
+  "bnp": 37,
   "linkedin": 0,
   "talentsoft": 0,
   "workday": 0
