@@ -10427,6 +10427,10 @@
    "sig": "sbm offshore|intern project cost control - digital",
    "t": "2026-12-29T16:50:52+00:00"
   },
+  "li:4506237359": {
+   "sig": "iko real estate|un(e) stagiaire controle de gestion immobilier",
+   "t": "2026-12-29T18:10:55+00:00"
+  },
   "li:4506304028": {
    "sig": "air liquide|stage- coordinateur projet & production (ariane 6) h/f",
    "t": "2026-12-25T11:31:07+00:00"
@@ -11613,9 +11617,9 @@
   }
  },
  "source_failures": {
-  "bnp": 8,
+  "bnp": 9,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 0
+  "workday": 1
  }
 }
