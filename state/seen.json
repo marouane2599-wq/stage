@@ -6471,6 +6471,10 @@
    "sig": "ntt data, inc.|cybersecurity gtm & ai automation intern",
    "t": "2026-12-08T12:40:40+00:00"
   },
+  "li:4497435034": {
+   "sig": "laboratoires filorga|intern - medical marketing",
+   "t": "2026-12-29T18:40:57+00:00"
+  },
   "li:4497440214": {
    "sig": "bdo luxembourg|independence intern",
    "t": "2026-12-08T12:30:59+00:00"
@@ -7146,6 +7150,10 @@
   "li:4498594358": {
    "sig": "canonical|graduate recruitment analyst",
    "t": "2026-12-26T15:40:51+00:00"
+  },
+  "li:4498600119": {
+   "sig": "chanel|stage - assistant(e) chef(fe) de projet merchandising permanent (parfum et soin) - parfums beaute - h/f/x – juillet 2027",
+   "t": "2026-12-29T18:40:57+00:00"
   },
   "li:4498600680": {
    "sig": "pictet group|internship - mobile team",
@@ -10431,6 +10439,14 @@
    "sig": "iko real estate|un(e) stagiaire controle de gestion immobilier",
    "t": "2026-12-29T18:10:55+00:00"
   },
+  "li:4506245327": {
+   "sig": "arendt & medernach|legal intern – banking, insurance & financial services – starting september 2027",
+   "t": "2026-12-29T18:40:57+00:00"
+  },
+  "li:4506246275": {
+   "sig": "cmb monaco|offre d'emploi head of business solutions f/h",
+   "t": "2026-12-29T18:40:57+00:00"
+  },
   "li:4506304028": {
    "sig": "air liquide|stage- coordinateur projet & production (ariane 6) h/f",
    "t": "2026-12-25T11:31:07+00:00"
@@ -10710,6 +10726,10 @@
   "li:4507072573": {
    "sig": "celine|stage - assistant.e global retail performance analyst (f/h/x) - juillet 2027",
    "t": "2026-12-29T18:20:54+00:00"
+  },
+  "li:4507084264": {
+   "sig": "celine|stage - assistant.e go-to-market (f/h/x) - juillet 2027",
+   "t": "2026-12-29T18:40:57+00:00"
   },
   "li:4507088068": {
    "sig": "celine|stage - assistant.e retail merchandising 2nd life (f/h/x) - juillet 2027",
@@ -11471,6 +11491,26 @@
    "sig": "deutsche bank / dws|xtrackers product specialist analyst– indexing project manager, as",
    "t": "2026-12-29T18:01:45+00:00"
   },
+  "wd:juliusbaer.wd3.myworkdayjobs.com:/job/Dublin/Senior-Finance-Manager--m-f-d--full-time_r-20629": {
+   "sig": "julius bar|senior finance manager (m/f/d) full-time",
+   "t": "2026-12-29T18:40:57+00:00"
+  },
+  "wd:juliusbaer.wd3.myworkdayjobs.com:/job/Luxembourg/Experienced-Business-Auditor---Temporary-contract--18-months-_r-20766-3": {
+   "sig": "julius bar|experienced business auditor - temporary contract (18 months)",
+   "t": "2026-12-29T18:40:57+00:00"
+  },
+  "wd:juliusbaer.wd3.myworkdayjobs.com:/job/Luxembourg/Head-Non-Financial-Risk-Control-Europe_r-18689-1": {
+   "sig": "julius bar|head non-financial risk control europe",
+   "t": "2026-12-29T18:40:57+00:00"
+  },
+  "wd:juliusbaer.wd3.myworkdayjobs.com:/job/Luxembourg/Head-of-CIO-Office-IM-Western-Europe_r-20054-2": {
+   "sig": "julius bar|head of cio office im western europe",
+   "t": "2026-12-29T18:40:57+00:00"
+  },
+  "wd:juliusbaer.wd3.myworkdayjobs.com:/job/Luxembourg/Private-Wealth-Management-Bank---Senior-Business-Auditor_r-20588-2": {
+   "sig": "julius bar|private wealth management bank - senior business auditor",
+   "t": "2026-12-29T18:40:57+00:00"
+  },
   "wd:juliusbaer.wd3.myworkdayjobs.com:/job/Madrid/Security-Engineer-for-Intenet-Proxy-and-Remote-Access-APAC-100---f-m-d-_r-20100-1": {
    "sig": "julius bar|security engineer for intenet proxy and remote access 100% (f/m/d)",
    "t": "2026-12-29T16:50:52+00:00"
@@ -11498,6 +11538,10 @@
   "wd:juliusbaer.wd3.myworkdayjobs.com:/job/Singapore/Web-Application-Security-Engineers-APAC_r-19923-2": {
    "sig": "julius bar|web application security engineers apac",
    "t": "2026-12-29T16:50:52+00:00"
+  },
+  "wd:juliusbaer.wd3.myworkdayjobs.com:/job/Zurich/Team-Head-Corporate-Actions-Zurich---100---f-m-d-_r-20141-1": {
+   "sig": "julius bar|team head corporate actions zurich - 100% (f/m/d)",
+   "t": "2026-12-29T18:40:57+00:00"
   },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Amsterdam-Netherlands/Head-of-Benelux-Client-Coverage---Managing-Director---State-Street-Investment-Management_R-801470-1": {
    "sig": "state street|head of benelux client coverage – managing director - state street investment management",
@@ -11625,9 +11669,9 @@
   }
  },
  "source_failures": {
-  "bnp": 11,
-  "linkedin": 1,
+  "bnp": 12,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 3
+  "workday": 0
  }
 }
