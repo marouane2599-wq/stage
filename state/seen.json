@@ -5375,6 +5375,10 @@
    "sig": "mexens ex.technique solaire|stage juriste droit public et foncier h/f",
    "t": "2026-11-28T17:40:44+00:00"
   },
+  "li:4495369108": {
+   "sig": "ing luxembourg|private banker – international market & italy",
+   "t": "2026-12-29T19:20:55+00:00"
+  },
   "li:4495370036": {
    "sig": "polygone luxembourg|technicien hse",
    "t": "2026-11-29T00:01:08+00:00"
@@ -7159,6 +7163,10 @@
    "sig": "pictet group|internship - mobile team",
    "t": "2026-12-07T17:50:43+00:00"
   },
+  "li:4498605239": {
+   "sig": "banque transatlantique|v.i.e middle office - assurance vie f/h",
+   "t": "2026-12-29T19:20:55+00:00"
+  },
   "li:4498605308": {
    "sig": "foodflow|stage - operation and logistic specialist",
    "t": "2026-12-07T18:30:52+00:00"
@@ -7574,6 +7582,10 @@
   "li:4499441605": {
    "sig": "palomano|stagiaire administratif & operationnel",
    "t": "2026-12-07T23:30:54+00:00"
+  },
+  "li:4499446170": {
+   "sig": "bnp paribas|conseiller patrimonial h/f",
+   "t": "2026-12-29T19:20:55+00:00"
   },
   "li:4499455507": {
    "sig": "edf|stagiaire ingenieur surete nucleaire – mise a jour de la documentation agressions – epr flamanville 3",
@@ -10051,6 +10063,10 @@
    "sig": "langham hall|assistant manager – legal and transactions",
    "t": "2026-12-28T17:41:07+00:00"
   },
+  "li:4505065878": {
+   "sig": "valority|conseiller en gestion de patrimoine/conseillere en gestion de patrimoine",
+   "t": "2026-12-29T19:20:55+00:00"
+  },
   "li:4505077398": {
    "sig": "tercio rh|collaborateur comptable junior (h/f)",
    "t": "2026-12-29T13:31:10+00:00"
@@ -10158,6 +10174,10 @@
   "li:4505297302": {
    "sig": "caisse nationale de sante|juriste pour le departement coordination juridique (m/f)",
    "t": "2026-12-27T12:40:55+00:00"
+  },
+  "li:4505301886": {
+   "sig": "societe generale|stage charge d'accueil",
+   "t": "2026-12-29T19:20:55+00:00"
   },
   "li:4505323073": {
    "sig": "natixis corporate & investment banking|stage - 6 mois - market and counterparty risk static data f/h",
@@ -10331,6 +10351,10 @@
    "sig": "pgim|pgim | real estate private equity risk & data intern",
    "t": "2026-12-29T11:50:52+00:00"
   },
+  "li:4505867575": {
+   "sig": "fed finance|analyste asset management - real estate",
+   "t": "2026-12-29T19:20:55+00:00"
+  },
   "li:4505874524": {
    "sig": "nova partners|consultant(e) junior finance | premier cdi au luxembourg, operations bancaires (h/f)",
    "t": "2026-12-29T11:01:25+00:00"
@@ -10438,6 +10462,10 @@
   "li:4506217504": {
    "sig": "mairie de garges|apprenti charge de cooperations internationales h/f",
    "t": "2026-12-29T15:40:55+00:00"
+  },
+  "li:4506218472": {
+   "sig": "fed finance|gestionnaire middle et back-office",
+   "t": "2026-12-29T19:20:55+00:00"
   },
   "li:4506237186": {
    "sig": "sbm offshore|intern project cost control - digital",
@@ -10715,6 +10743,10 @@
    "sig": "compagnie des alpes|stagiaire auditeur-trice interne",
    "t": "2026-12-29T17:10:54+00:00"
   },
+  "li:4507051386": {
+   "sig": "redstone search group|senior relationship manager – private banking, european clients",
+   "t": "2026-12-29T19:20:55+00:00"
+  },
   "li:4507052354": {
    "sig": "vgp|administrative assistant (m/w/d)",
    "t": "2026-12-29T15:31:09+00:00"
@@ -10722,6 +10754,10 @@
   "li:4507052384": {
    "sig": "kata m2s|stage commercial(e) / business developper en societe de conseil pour banques et assurances",
    "t": "2026-12-29T17:50:48+00:00"
+  },
+  "li:4507052542": {
+   "sig": "praemia reim|stage - charge(e) d'operations h/f",
+   "t": "2026-12-29T19:20:55+00:00"
   },
   "li:4507053636": {
    "sig": "bforbank|stage - charge(e) de middle office vie du client & pce",
@@ -10738,6 +10774,10 @@
   "li:4507072573": {
    "sig": "celine|stage - assistant.e global retail performance analyst (f/h/x) - juillet 2027",
    "t": "2026-12-29T18:20:54+00:00"
+  },
+  "li:4507076011": {
+   "sig": "ss&c technologies|investor services - officer",
+   "t": "2026-12-29T19:20:55+00:00"
   },
   "li:4507084264": {
    "sig": "celine|stage - assistant.e go-to-market (f/h/x) - juillet 2027",
@@ -11749,9 +11789,9 @@
   }
  },
  "source_failures": {
-  "bnp": 15,
+  "bnp": 16,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 0
+  "workday": 1
  }
 }
