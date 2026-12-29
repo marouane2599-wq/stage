@@ -10771,9 +10771,17 @@
    "sig": "forvis mazars in luxembourg|regulatory advisory - experienced junior consultant aml/cft",
    "t": "2026-12-29T15:01:47+00:00"
   },
+  "li:4507066956": {
+   "sig": "celine|stage - assistant.e supply & distribution planner (f/h/x) - juillet 2027",
+   "t": "2026-12-29T22:31:06+00:00"
+  },
   "li:4507067837": {
    "sig": "celine|stage - assistant.e controle de gestion marketing (f/h/x) - juillet 2027",
    "t": "2026-12-29T18:50:54+00:00"
+  },
+  "li:4507071575": {
+   "sig": "celine|stage - assistant.e business planning (f/h/x) - juillet 2027",
+   "t": "2026-12-29T22:31:06+00:00"
   },
   "li:4507072121": {
    "sig": "schroders|people & culture internship (bachelor’s level)",
@@ -11801,9 +11809,9 @@
   }
  },
  "source_failures": {
-  "bnp": 35,
+  "bnp": 36,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 12
+  "workday": 0
  }
 }
