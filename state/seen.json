@@ -11849,9 +11849,9 @@
   }
  },
  "source_failures": {
-  "bnp": 53,
+  "bnp": 54,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 0
+  "workday": 1
  }
 }
