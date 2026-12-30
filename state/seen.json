@@ -2375,6 +2375,10 @@
    "sig": "hsbc|stage en gestion des credits structures et syndiques (f/m/d)",
    "t": "2026-12-08T18:20:46+00:00"
   },
+  "li:4483796593": {
+   "sig": "dz privatbank ag|mitarbeiter outsourcing controlling internal governance (m|w|d)",
+   "t": "2026-12-30T12:01:25+00:00"
+  },
   "li:4483810070": {
    "sig": "ses satellites|controller, spacecraft operations",
    "t": "2026-12-14T10:20:44+00:00"
@@ -12009,9 +12013,9 @@
   }
  },
  "source_failures": {
-  "bnp": 116,
+  "bnp": 117,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 3
+  "workday": 4
  }
 }
