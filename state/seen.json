@@ -2171,6 +2171,10 @@
    "sig": "la banque postale|stage - gerant alm tarification f/h",
    "t": "2026-12-29T11:40:51+00:00"
   },
+  "li:4481877647": {
+   "sig": "naval group|stage - auditeur interne h/f",
+   "t": "2026-12-30T17:10:55+00:00"
+  },
   "li:4481888086": {
    "sig": "caceis|stage - general secretary & permanent control - private equity & real estate solutions h/f",
    "t": "2026-12-10T18:01:25+00:00"
@@ -11019,6 +11023,10 @@
    "sig": "dionys|talent acquisition trainee",
    "t": "2026-12-30T12:41:07+00:00"
   },
+  "li:4507381993": {
+   "sig": "rothschild & co|stage - compliance officer - mars 2027",
+   "t": "2026-12-30T17:10:55+00:00"
+  },
   "li:4507382488": {
    "sig": "coup de pates|charge de mission rse (f/h)",
    "t": "2026-12-30T15:10:52+00:00"
@@ -12116,6 +12124,6 @@
   "bnp": 118,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 4
+  "workday": 5
  }
 }
