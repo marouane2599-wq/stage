@@ -10819,6 +10819,10 @@
    "sig": "sbm offshore n.v.|intern project cost control - digital",
    "t": "2026-12-29T20:50:54+00:00"
   },
+  "li:4507309948": {
+   "sig": "guerlain|stage - assistant audit & controle interne - juillet 2027",
+   "t": "2026-12-30T00:11:10+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -11821,9 +11825,9 @@
   }
  },
  "source_failures": {
-  "bnp": 45,
+  "bnp": 46,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 2
+  "workday": 0
  }
 }
