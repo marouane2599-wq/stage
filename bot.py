@@ -418,7 +418,8 @@ def main() -> int:
         if ko and not ok:
             src_fail[key] = src_fail.get(key, 0) + 1
             n = src_fail[key]
-            if n % FAIL_ALERT_EVERY == 0 and total_ok + ok > 0:
+            # une seule alerte par panne (pas une par heure)
+            if n == FAIL_ALERT_EVERY and total_ok + ok > 0:
                 tg_send(f"⚠️ La source « {key} » ne répond plus depuis {n} passages. "
                         "Les autres sources tournent normalement.")
         elif ok:
@@ -461,7 +462,7 @@ def main() -> int:
     if total_ok == 0:
         state["consecutive_failures"] = state.get("consecutive_failures", 0) + 1
         n = state["consecutive_failures"]
-        if n % FAIL_ALERT_EVERY == 0:
+        if n == FAIL_ALERT_EVERY:
             tg_send(f"⚠️ La veille échoue depuis {n} passages d'affilée (aucune source ne répond). "
                     "LinkedIn bloque peut-être temporairement. Regarde l'onglet Actions sur GitHub.")
     else:

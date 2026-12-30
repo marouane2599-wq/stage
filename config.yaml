@@ -79,12 +79,11 @@ smartrecruiters:
 
 # ---------- Site carrières BNP Paribas ----------
 # Pages de recherche de group.bnpparibas (filtre "Stage" déjà appliqué).
+# DÉSACTIVÉ : le site BNP refuse les connexions des serveurs GitHub.
+# Les offres BNP restent couvertes par les recherches LinkedIn.
 bnp:
-  max_pages: 5          # 10 offres par page, plus récentes d'abord
-  searches:
-    - "/emploi-carriere/toutes-offres-emploi/stage/france/ile-de-france"
-    - "/emploi-carriere/toutes-offres-emploi/stage?q=luxembourg"
-    - "/emploi-carriere/toutes-offres-emploi/stage?q=monaco"
+  max_pages: 5
+  searches: []
 
 # ---------- Filtres sur l'intitulé ----------
 filters:
