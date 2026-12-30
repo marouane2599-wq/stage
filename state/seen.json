@@ -1159,6 +1159,10 @@
    "sig": "artefact|staffing career track internship / apprenticeship",
    "t": "2026-11-28T12:40:40+00:00"
   },
+  "li:4471772289": {
+   "sig": "pwc luxembourg|wirtschaftsprufungsassistenten - februar 2027 (m/w/d)",
+   "t": "2026-12-30T11:10:51+00:00"
+  },
   "li:4471881829": {
    "sig": "maison francis kurkdjian|stage- assistant chef de produit collections f/h/nb - janvier 2027",
    "t": "2026-11-28T18:40:39+00:00"
@@ -9263,6 +9267,10 @@
    "sig": "cewe france|stagiaire comptable f/h",
    "t": "2026-12-17T17:31:04+00:00"
   },
+  "li:4503498085": {
+   "sig": "engie - international supply & energy management|apprentice - market risk gas europe apprenticeship - data analytics, python development & automation",
+   "t": "2026-12-30T11:10:51+00:00"
+  },
   "li:4503503693": {
    "sig": "international university of monaco|communication & administrative assistant intern",
    "t": "2026-12-22T15:31:09+00:00"
@@ -11981,9 +11989,9 @@
   }
  },
  "source_failures": {
-  "bnp": 111,
-  "linkedin": 2,
+  "bnp": 112,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 1
+  "workday": 2
  }
 }
