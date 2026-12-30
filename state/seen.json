@@ -10795,6 +10795,10 @@
    "sig": "celine|stage - assistant.e supply & distribution planner (f/h/x) - juillet 2027",
    "t": "2026-12-29T22:31:06+00:00"
   },
+  "li:4507067194": {
+   "sig": "rcarre-rcube|stagiaire recrutement it h/f",
+   "t": "2026-12-30T06:41:13+00:00"
+  },
   "li:4507067837": {
    "sig": "celine|stage - assistant.e controle de gestion marketing (f/h/x) - juillet 2027",
    "t": "2026-12-29T18:50:54+00:00"
@@ -11869,9 +11873,9 @@
   }
  },
  "source_failures": {
-  "bnp": 84,
+  "bnp": 85,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 2
+  "workday": 0
  }
 }
