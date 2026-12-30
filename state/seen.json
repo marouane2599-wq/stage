@@ -11987,6 +11987,10 @@
    "sig": "state street|global business controls, avp - state street investment management",
    "t": "2026-12-29T19:10:50+00:00"
   },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Enterprise-Risk-Management-Audit--Officer_R-802665": {
+   "sig": "state street|enterprise risk management audit, officer",
+   "t": "2026-12-30T20:50:51+00:00"
+  },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Financial-Reporting-Analyst--Officer---State-Street-Investment-Management_R-802619": {
    "sig": "state street|financial reporting analyst, officer - state street investment management",
    "t": "2026-12-30T18:01:21+00:00"
@@ -12043,6 +12047,10 @@
    "sig": "state street|sales representative, vp",
    "t": "2026-12-29T19:10:50+00:00"
   },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Clifton-New-Jersey/Private-Equity--Fund-Accounting---Administration--Senior-Associate_R-799593": {
+   "sig": "state street|private equity, fund accounting & administration, senior associate",
+   "t": "2026-12-30T20:50:51+00:00"
+  },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Frankfurt-Germany/Chief-Administration-Office-Manager--Assistant-Vice-President--m-f-n--1-year-Fix-Term-contract_R-800102": {
    "sig": "state street|chief administration office manager, assistant vice president",
    "t": "2026-12-29T17:10:54+00:00"
@@ -12066,6 +12074,10 @@
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Hong-Kong-China/Corporate-Audit---Lead-Auditor---Business---Operational-Audit--AVP_R-801637": {
    "sig": "state street|corporate audit - lead auditor - business / operational audit, avp",
    "t": "2026-12-29T17:10:54+00:00"
+  },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/JERSEY-CITY/Broker-Dealer-Margin-Manager--Vice-President_R-800981": {
+   "sig": "state street|broker/dealer margin manager, vice president",
+   "t": "2026-12-30T20:50:51+00:00"
   },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Krakow-Poland/Corporate-Audit-Assistant-Vice-President_R-801841": {
    "sig": "state street|corporate audit assistant vice president",
@@ -12170,8 +12182,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 2,
+  "linkedin": 3,
   "talentsoft": 0,
-  "workday": 5
+  "workday": 0
  }
 }
