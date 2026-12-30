@@ -7339,6 +7339,10 @@
    "sig": "axens|stage - cryptographie post-quantique (f/m)",
    "t": "2026-12-06T23:10:41+00:00"
   },
+  "li:4499001737": {
+   "sig": "astrazeneca|stage - charge(e) d'etudes de marche et business insights – onco-hematologie (h/f)",
+   "t": "2026-12-30T12:50:50+00:00"
+  },
   "li:4499001971": {
    "sig": "ami paris|stage - assistant.e formation retail h/f",
    "t": "2026-12-08T18:40:47+00:00"
@@ -10247,6 +10251,14 @@
    "sig": "arendt investor services|intern - fund corporate secretary",
    "t": "2026-12-30T08:50:54+00:00"
   },
+  "li:4505367619": {
+   "sig": "societe generale private banking - sgpb|assistant gerant d'actifs",
+   "t": "2026-12-30T12:50:50+00:00"
+  },
+  "li:4505374325": {
+   "sig": "societe generale|stage assistant en banque privee",
+   "t": "2026-12-30T12:50:50+00:00"
+  },
   "li:4505408814": {
    "sig": "bnp paribas|stage - data analyst / chef de project cash management h/f",
    "t": "2026-12-22T17:20:52+00:00"
@@ -12028,6 +12040,6 @@
   "bnp": 118,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 3
+  "workday": 4
  }
 }
