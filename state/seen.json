@@ -6211,6 +6211,10 @@
    "sig": "axa|internship - p&c capital management - cat man made",
    "t": "2026-12-01T11:10:52+00:00"
   },
+  "li:4496719223": {
+   "sig": "riverbank|credit risk officer",
+   "t": "2026-12-30T15:01:23+00:00"
+  },
   "li:4496720012": {
    "sig": "bnp paribas|internship mission management support and performance management m/f",
    "t": "2026-12-01T10:30:52+00:00"
@@ -12076,6 +12080,6 @@
   "bnp": 118,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 3
+  "workday": 0
  }
 }
