@@ -3655,6 +3655,10 @@
    "sig": "goossens paris|stagiaire – assistant(e) operations supply chain – h/f/x",
    "t": "2026-11-27T11:30:56+00:00"
   },
+  "li:4490971309": {
+   "sig": "merz aesthetics|stage assistant(e) chef de gammes - marketing operationnel h/f",
+   "t": "2026-12-30T12:41:07+00:00"
+  },
   "li:4491070273": {
    "sig": "brico depot|assistant(e) marche des pros en stage",
    "t": "2026-12-05T19:30:54+00:00"
@@ -10931,6 +10935,10 @@
    "sig": "syner'ia|stage assistant(e) administratif(ve), gestion administrative, formation et comptabilite",
    "t": "2026-12-30T10:31:11+00:00"
   },
+  "li:4507376046": {
+   "sig": "dionys|talent acquisition trainee",
+   "t": "2026-12-30T12:41:07+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -12020,6 +12028,6 @@
   "bnp": 118,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 2
+  "workday": 3
  }
 }
