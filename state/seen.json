@@ -3727,6 +3727,10 @@
    "sig": "giorgio armani|stagiaire assistant showroom (f/h/x) - giorgio armani prive - 6 mois / janvier 2027",
    "t": "2026-12-15T23:31:01+00:00"
   },
+  "li:4491590583": {
+   "sig": "credit agricole leasing & factoring|charge de projets h/f",
+   "t": "2026-12-30T11:31:31+00:00"
+  },
   "li:4491594162": {
    "sig": "fti consulting|2027 intern, economic & financial consulting",
    "t": "2026-12-08T18:50:41+00:00"
@@ -11997,9 +12001,9 @@
   }
  },
  "source_failures": {
-  "bnp": 113,
+  "bnp": 114,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 0
+  "workday": 1
  }
 }
