@@ -10731,6 +10731,10 @@
    "sig": "longchamp|stage/alternance - assistant.e editorial h/f",
    "t": "2026-12-29T10:41:04+00:00"
   },
+  "li:4507019269": {
+   "sig": "banque internationale a luxembourg (bil)|flemish-speaking senior associate relationship manager (m/f)",
+   "t": "2026-12-30T01:20:51+00:00"
+  },
   "li:4507021725": {
    "sig": "picard surgeles|stagiaire assistant(e) coordination activite distributeur automatique f/h",
    "t": "2026-12-29T11:31:10+00:00"
@@ -11845,9 +11849,9 @@
   }
  },
  "source_failures": {
-  "bnp": 52,
+  "bnp": 53,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 2
+  "workday": 0
  }
 }
