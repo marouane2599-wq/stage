@@ -10711,6 +10711,14 @@
    "sig": "ing luxembourg|internship - risk management",
    "t": "2026-12-30T18:40:52+00:00"
   },
+  "li:4506555863": {
+   "sig": "losch luxembourg|praktikant backoffice/ finance (m/w/d) - kockelscheuer",
+   "t": "2026-12-30T22:20:55+00:00"
+  },
+  "li:4506570533": {
+   "sig": "la martiniquaise-bardinet|stage 6 mois - assistant trade marketing et merchandising gms",
+   "t": "2026-12-30T22:20:55+00:00"
+  },
   "li:4506630816": {
    "sig": "nestle|stage business developer drive f/h",
    "t": "2026-12-27T15:40:49+00:00"
@@ -12182,8 +12190,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 5,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 0
+  "workday": 1
  }
 }
