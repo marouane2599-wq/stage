@@ -1,6 +1,6 @@
 {
  "consecutive_failures": 0,
- "last_heartbeat": "2026-12-29",
+ "last_heartbeat": "2026-12-30",
  "repo": "marouane2599-wq/stage",
  "seen": {
   "li:3817939650": {
@@ -11821,9 +11821,9 @@
   }
  },
  "source_failures": {
-  "bnp": 44,
-  "linkedin": 1,
+  "bnp": 45,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 1
+  "workday": 2
  }
 }
