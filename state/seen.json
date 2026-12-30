@@ -471,6 +471,10 @@
    "sig": "vallourec|audit interne h/f - stage",
    "t": "2026-12-08T11:01:14+00:00"
   },
+  "li:4447712052": {
+   "sig": "bnp paribas|conseiller en gestion de patrimoine – f/h",
+   "t": "2026-12-30T13:21:14+00:00"
+  },
   "li:4448448931": {
    "sig": "ey|consultant(e) senior risk new technologies f/h (paris)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -1446,6 +1450,10 @@
   "li:4474269804": {
    "sig": "monoprix|stage gestionnaire de flux export/b2b f/h",
    "t": "2026-12-09T13:30:57+00:00"
+  },
+  "li:4474276325": {
+   "sig": "arendt regulatory & consulting|cross-border fund marketing & distribution, advisor - german speaker",
+   "t": "2026-12-30T13:21:14+00:00"
   },
   "li:4474284309": {
    "sig": "monoprix|stage gestionnaire import f/h",
@@ -4802,6 +4810,10 @@
   "li:4494526986": {
    "sig": "banque raiffeisen|stage reseau des agences (m/f/x)",
    "t": "2026-11-30T13:50:43+00:00"
+  },
+  "li:4494526989": {
+   "sig": "banque raiffeisen|estate planner (m/f/x)",
+   "t": "2026-12-30T13:21:14+00:00"
   },
   "li:4494527947": {
    "sig": "banque raiffeisen|stage credits / finance (m/f/x)",
@@ -10951,6 +10963,10 @@
    "sig": "syner'ia|stage assistant(e) administratif(ve), gestion administrative, formation et comptabilite",
    "t": "2026-12-30T10:31:11+00:00"
   },
+  "li:4507376022": {
+   "sig": "redstone search group|senior relationship manager",
+   "t": "2026-12-30T13:21:14+00:00"
+  },
   "li:4507376046": {
    "sig": "dionys|talent acquisition trainee",
    "t": "2026-12-30T12:41:07+00:00"
@@ -12042,8 +12058,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 6
+  "workday": 7
  }
 }
