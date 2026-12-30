@@ -10659,6 +10659,10 @@
    "sig": "proximus luxembourg|alternant(e) charge(e) de fidelisation et contenu digital",
    "t": "2026-12-30T10:40:50+00:00"
   },
+  "li:4506549080": {
+   "sig": "chanel|stage – assistant(e) chef de projet merchandising makeup – parfums beaute – juillet 2027 - h/f/x",
+   "t": "2026-12-30T16:41:07+00:00"
+  },
   "li:4506630816": {
    "sig": "nestle|stage business developer drive f/h",
    "t": "2026-12-27T15:40:49+00:00"
@@ -11002,6 +11006,10 @@
   "li:4507382488": {
    "sig": "coup de pates|charge de mission rse (f/h)",
    "t": "2026-12-30T15:10:52+00:00"
+  },
+  "li:4507394372": {
+   "sig": "galeries lafayette|stage assistant marketing & data - janvier 2027 - 6 mois f/h",
+   "t": "2026-12-30T16:41:07+00:00"
   },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
@@ -12090,8 +12098,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 6,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 1
+  "workday": 2
  }
 }
