@@ -10887,6 +10887,10 @@
    "sig": "banque internationale a luxembourg (bil)|senior relationship manager / developer - new resident desk (m/f)",
    "t": "2026-12-30T09:20:57+00:00"
   },
+  "li:4507351757": {
+   "sig": "syner'ia|stage assistant(e) administratif(ve), gestion administrative, formation et comptabilite",
+   "t": "2026-12-30T10:31:11+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -11973,9 +11977,9 @@
   }
  },
  "source_failures": {
-  "bnp": 107,
+  "bnp": 108,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 1
+  "workday": 0
  }
 }
