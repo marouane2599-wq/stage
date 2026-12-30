@@ -11699,6 +11699,10 @@
    "sig": "state street|head of multi asset and order management technology, md - state street investment management",
    "t": "2026-12-29T19:10:50+00:00"
   },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Product-Transformation-Coach---VP-III---State-Street-Investment-Management_R-797835": {
+   "sig": "state street|product transformation coach, vp iii - state street investment management",
+   "t": "2026-12-30T05:50:50+00:00"
+  },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Relationship-Manager--Assistant-Vice-President---State-Street-Investment-Management_R-792845-1": {
    "sig": "state street|relationship manager, assistant vice president - state street investment management",
    "t": "2026-12-29T19:10:50+00:00"
@@ -11823,6 +11827,10 @@
    "sig": "state street|software engineer (intergration services) - full-time internship (jan - june 2027)",
    "t": "2026-12-29T17:10:54+00:00"
   },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Quincy-Massachusetts/State-Street-Alpha-Transaction-Management-Implementation-Lead--Vice-President_R-795734-1": {
+   "sig": "state street|state street alpha transaction management implementation lead, vice president",
+   "t": "2026-12-30T05:50:50+00:00"
+  },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Singapore-Singapore/Intermediary-Relationship-Manager--Southeast-Asia---Vice-President--State-Street-Investment-Management_R-800746": {
    "sig": "state street|intermediary relationship manager, southeast asia - vice president, state street investment management",
    "t": "2026-12-29T17:10:54+00:00"
@@ -11853,7 +11861,7 @@
   }
  },
  "source_failures": {
-  "bnp": 79,
+  "bnp": 80,
   "linkedin": 0,
   "talentsoft": 0,
   "workday": 0
