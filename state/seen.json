@@ -1407,6 +1407,10 @@
    "sig": "stellantis|stage : prix produit",
    "t": "2026-12-13T14:50:50+00:00"
   },
+  "li:4474058268": {
+   "sig": "stellantis|stage : assistant performance commerciale (leapmotor)",
+   "t": "2026-12-30T20:20:54+00:00"
+  },
   "li:4474083804": {
    "sig": "societe generale|analyste quantitatif - modelisation risque de credit et risques non financiers",
    "t": "2026-12-04T10:10:45+00:00"
@@ -12166,8 +12170,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 2
+  "workday": 3
  }
 }
