@@ -10563,6 +10563,10 @@
    "sig": "canal+ group|stage - ingenieur/ingenieure process et methode operation ftth - (f/h/x)",
    "t": "2026-12-27T05:31:10+00:00"
   },
+  "li:4506520015": {
+   "sig": "proximus luxembourg|alternant(e) charge(e) de fidelisation et contenu digital",
+   "t": "2026-12-30T10:40:50+00:00"
+  },
   "li:4506630816": {
    "sig": "nestle|stage business developer drive f/h",
    "t": "2026-12-27T15:40:49+00:00"
@@ -11977,9 +11981,9 @@
   }
  },
  "source_failures": {
-  "bnp": 108,
+  "bnp": 109,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 0
+  "workday": 1
  }
 }
