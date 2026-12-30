@@ -5607,6 +5607,10 @@
    "sig": "pericles group|stage - consultant strategie & organisation services financiers h/f",
    "t": "2026-12-03T18:01:09+00:00"
   },
+  "li:4495716543": {
+   "sig": "axa en france|responsable equipe solution epargne financiere & investissement (sefi) & partenariats f/h",
+   "t": "2026-12-30T11:20:53+00:00"
+  },
   "li:4495718501": {
    "sig": "societe generale|stage kyc officer - h/f",
    "t": "2026-12-03T18:20:41+00:00"
@@ -10207,6 +10211,10 @@
    "sig": "natixis corporate & investment banking|stage - 6 mois - market and counterparty risk static data f/h",
    "t": "2026-12-29T18:50:54+00:00"
   },
+  "li:4505330350": {
+   "sig": "caisse d'epargne ile-de-france|second d'agence - resp. cl. patrimoniale h/f - noisy le sec (93)",
+   "t": "2026-12-30T11:20:53+00:00"
+  },
   "li:4505340932": {
    "sig": "hetbuy|🌍 international internship * m&a origination / deal execution",
    "t": "2026-12-30T06:50:53+00:00"
@@ -11989,9 +11997,9 @@
   }
  },
  "source_failures": {
-  "bnp": 112,
+  "bnp": 113,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 2
+  "workday": 0
  }
 }
