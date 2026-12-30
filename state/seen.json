@@ -10835,6 +10835,10 @@
    "sig": "guerlain|stage - assistant marketing retail europe - juillet 2027",
    "t": "2026-12-30T00:40:51+00:00"
   },
+  "li:4507321355": {
+   "sig": "guerlain|stage - assistant business pricing analyst - juillet 2027",
+   "t": "2026-12-30T02:20:55+00:00"
+  },
   "li:4507322339": {
    "sig": "guerlain|stage - assistant reporting financier & consolidation - juillet 2027",
    "t": "2026-12-30T00:50:50+00:00"
@@ -11849,9 +11853,9 @@
   }
  },
  "source_failures": {
-  "bnp": 58,
+  "bnp": 59,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 1
+  "workday": 0
  }
 }
