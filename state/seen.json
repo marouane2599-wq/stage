@@ -10855,6 +10855,10 @@
    "sig": "guerlain|stage - assistant data analyst - juillet 2027",
    "t": "2026-12-30T00:40:51+00:00"
   },
+  "li:4507344456": {
+   "sig": "fairmont hotels & resorts|comptable h-f-x",
+   "t": "2026-12-30T06:31:08+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -11865,9 +11869,9 @@
   }
  },
  "source_failures": {
-  "bnp": 83,
+  "bnp": 84,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 1
+  "workday": 2
  }
 }
