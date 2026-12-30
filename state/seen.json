@@ -4983,6 +4983,10 @@
    "sig": "energieagence|stage de fin d’etudes en decarbonation – ingenieur ou master",
    "t": "2026-11-26T02:10:42+00:00"
   },
+  "li:4494790186": {
+   "sig": "ing luxembourg|senior private banker – french market",
+   "t": "2026-12-30T07:20:51+00:00"
+  },
   "li:4494793056": {
    "sig": "ing luxembourg|internship - hr operations",
    "t": "2026-11-25T06:40:41+00:00"
@@ -11877,9 +11881,9 @@
   }
  },
  "source_failures": {
-  "bnp": 88,
-  "linkedin": 1,
+  "bnp": 89,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 3
+  "workday": 4
  }
 }
