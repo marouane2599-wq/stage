@@ -6855,6 +6855,10 @@
    "sig": "fayat group|charge(e) de projet transformation & tresorerie",
    "t": "2026-12-16T09:20:43+00:00"
   },
+  "li:4497959536": {
+   "sig": "stellantis|stage : controle de gestion pieces & services",
+   "t": "2026-12-30T18:31:11+00:00"
+  },
   "li:4497961182": {
    "sig": "gp bullhound|investment banking internship - paris",
    "t": "2026-12-09T10:50:48+00:00"
@@ -11039,6 +11043,18 @@
    "sig": "galeries lafayette|stage assistant marketing & data - janvier 2027 - 6 mois f/h",
    "t": "2026-12-30T16:41:07+00:00"
   },
+  "li:4507399621": {
+   "sig": "celine|stage - assistant.e developpement flou (f/h/x) – juillet 2027",
+   "t": "2026-12-30T18:31:11+00:00"
+  },
+  "li:4507500507": {
+   "sig": "riverbank|lending operations intern",
+   "t": "2026-12-30T18:31:11+00:00"
+  },
+  "li:4507504516": {
+   "sig": "bank of china (europe) s.a. and bank of china luxembourg branch|intern in executive office (start date feb 1st)",
+   "t": "2026-12-30T18:31:11+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -12130,8 +12146,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 2
+  "workday": 3
  }
 }
