@@ -10303,6 +10303,10 @@
    "sig": "societe generale private banking - sgpb|assistant gerant d'actifs",
    "t": "2026-12-30T12:50:50+00:00"
   },
+  "li:4505372804": {
+   "sig": "keyrock|defi quant research intern (digital assets market making)",
+   "t": "2026-12-30T19:47:29+00:00"
+  },
   "li:4505372888": {
    "sig": "hetbuy|🌍 international internship /// fundraising and m&a origination / deal execution",
    "t": "2026-12-30T16:50:54+00:00"
@@ -10322,6 +10326,10 @@
   "li:4505389108": {
    "sig": "keyrock|innovation quant developer intern (defi/corporate development)",
    "t": "2026-12-30T15:31:13+00:00"
+  },
+  "li:4505389123": {
+   "sig": "keyrock|defi quant trader intern (digital assets market making) - brussels",
+   "t": "2026-12-30T19:47:29+00:00"
   },
   "li:4505408814": {
    "sig": "bnp paribas|stage - data analyst / chef de project cash management h/f",
@@ -12158,8 +12166,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 10
+  "workday": 11
  }
 }
