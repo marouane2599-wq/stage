@@ -11095,6 +11095,10 @@
    "sig": "bank of china (europe) s.a. and bank of china luxembourg branch|intern in executive office (start date feb 1st)",
    "t": "2026-12-30T18:31:11+00:00"
   },
+  "li:4507515560": {
+   "sig": "hetmos|stage international - m&a origination - business development",
+   "t": "2026-12-30T22:50:45+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -12200,6 +12204,6 @@
   "bnp": 118,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 3
+  "workday": 4
  }
 }
