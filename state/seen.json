@@ -10199,6 +10199,10 @@
    "sig": "hetbuy|🌍 international internship * m&a origination / deal execution",
    "t": "2026-12-30T06:50:53+00:00"
   },
+  "li:4505344992": {
+   "sig": "arendt investor services|intern - fund corporate secretary",
+   "t": "2026-12-30T08:50:54+00:00"
+  },
   "li:4505408814": {
    "sig": "bnp paribas|stage - data analyst / chef de project cash management h/f",
    "t": "2026-12-22T17:20:52+00:00"
@@ -11957,9 +11961,9 @@
   }
  },
  "source_failures": {
-  "bnp": 97,
+  "bnp": 98,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 1
+  "workday": 2
  }
 }
