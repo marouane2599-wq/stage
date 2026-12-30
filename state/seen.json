@@ -6515,6 +6515,10 @@
    "sig": "saint laurent|saint laurent stage assistant digital merchandiser leathergoods",
    "t": "2026-12-08T16:31:06+00:00"
   },
+  "li:4497472457": {
+   "sig": "caisse d'epargne ile-de-france|second d'agence - resp. cl. patrimoniale h/f - le vesinet centre 78",
+   "t": "2026-12-30T09:20:57+00:00"
+  },
   "li:4497477284": {
    "sig": "bdo luxembourg|junior aml/kyc officer",
    "t": "2026-12-08T19:01:12+00:00"
@@ -10875,6 +10879,10 @@
    "sig": "fairmont hotels & resorts|comptable h-f-x",
    "t": "2026-12-30T06:31:08+00:00"
   },
+  "li:4507347699": {
+   "sig": "banque internationale a luxembourg (bil)|senior relationship manager / developer - new resident desk (m/f)",
+   "t": "2026-12-30T09:20:57+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -11961,7 +11969,7 @@
   }
  },
  "source_failures": {
-  "bnp": 100,
+  "bnp": 101,
   "linkedin": 0,
   "talentsoft": 0,
   "workday": 0
