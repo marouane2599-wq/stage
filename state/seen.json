@@ -10823,6 +10823,14 @@
    "sig": "guerlain|stage - assistant audit & controle interne - juillet 2027",
    "t": "2026-12-30T00:11:10+00:00"
   },
+  "li:4507311993": {
+   "sig": "guerlain|stage - assistant marketing retail europe - juillet 2027",
+   "t": "2026-12-30T00:40:51+00:00"
+  },
+  "li:4507326218": {
+   "sig": "guerlain|stage - assistant data analyst - juillet 2027",
+   "t": "2026-12-30T00:40:51+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -11825,9 +11833,9 @@
   }
  },
  "source_failures": {
-  "bnp": 48,
+  "bnp": 49,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 0
+  "workday": 1
  }
 }
