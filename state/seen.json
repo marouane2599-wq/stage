@@ -8115,6 +8115,10 @@
    "sig": "sopra steria|stage - auditeur/auditrice interne groupe",
    "t": "2026-12-09T18:01:06+00:00"
   },
+  "li:4500431387": {
+   "sig": "l-acoustics|software development engineer, trainee",
+   "t": "2026-12-31T12:40:52+00:00"
+  },
   "li:4500438323": {
    "sig": "kpmg luxembourg|trainee - valuation - business enablers (m/f/d)",
    "t": "2026-12-09T18:50:42+00:00"
@@ -12300,6 +12304,6 @@
   "bnp": 118,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 1
+  "workday": 2
  }
 }
