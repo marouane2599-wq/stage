@@ -12063,6 +12063,10 @@
    "sig": "state street|relationship manager, assistant vice president - state street investment management",
    "t": "2026-12-29T19:10:50+00:00"
   },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Senior-AI-Product-Manager--AVP---State-Street-Investment-Management_R-799474": {
+   "sig": "state street|senior ai product manager, avp - state street investment management",
+   "t": "2026-12-31T05:50:47+00:00"
+  },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Senior-Data-Platform-Architect--Snowflake--Databricks--Open-Platforms---Data-Virtualization---AVP---State-Street-Investment-Management_R-793624-1": {
    "sig": "state street|senior data platform architect (snowflake, databricks, open platforms & data virtualization), vp i - state street investment management",
    "t": "2026-12-29T19:10:50+00:00"
@@ -12138,6 +12142,10 @@
   "wd:statestreet.wd1.myworkdayjobs.com:/job/JERSEY-CITY/Broker-Dealer-Margin-Manager--Vice-President_R-800981": {
    "sig": "state street|broker/dealer margin manager, vice president",
    "t": "2026-12-30T20:50:51+00:00"
+  },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Krakow-Poland/Business-Development--Assistant-Vice-President--State-Street-Investment-Management_R-798955": {
+   "sig": "state street|analytics engineer, assistant vice president, state street investment management",
+   "t": "2026-12-31T05:50:47+00:00"
   },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Krakow-Poland/Corporate-Audit-Assistant-Vice-President_R-801841": {
    "sig": "state street|corporate audit assistant vice president",
@@ -12250,8 +12258,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 1
+  "workday": 0
  }
 }
