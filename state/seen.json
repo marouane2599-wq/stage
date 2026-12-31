@@ -55,6 +55,10 @@
    "sig": "innoha|stage assistant achats marches publics",
    "t": "2026-11-24T20:30:53+00:00"
   },
+  "li:4251787399": {
+   "sig": "banque bcp|stage – charge de clientele particuliers en agence (h/f)",
+   "t": "2026-12-31T11:50:48+00:00"
+  },
   "li:4291303170": {
    "sig": "arendt & medernach|referendare, juristen nach dem 1. staatsexamen, rechtsanwalte",
    "t": "2026-11-23T13:40:39+00:00"
@@ -12278,8 +12282,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 3,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 0
+  "workday": 1
  }
 }
