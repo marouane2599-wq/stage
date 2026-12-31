@@ -3523,6 +3523,10 @@
    "sig": "christian dior couture|assistant merchandising visuel europe f/h - stage",
    "t": "2026-12-25T17:31:08+00:00"
   },
+  "li:4490361984": {
+   "sig": "euroapi|internship - portfolio & business analysis pmo",
+   "t": "2026-12-31T08:40:54+00:00"
+  },
   "li:4490368768": {
    "sig": "credit agricole leasing & factoring|stage audit interne h/f",
    "t": "2026-12-04T10:10:45+00:00"
@@ -12262,8 +12266,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 1
+  "workday": 2
  }
 }
