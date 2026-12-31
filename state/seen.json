@@ -2139,6 +2139,10 @@
    "sig": "cea|stage 6 mois ingenieur.e r&d etude effet taille d'eprouvette sur tenacite des alliages d'aluminium h/f",
    "t": "2026-12-25T17:41:01+00:00"
   },
+  "li:4481137160": {
+   "sig": "renault group|cs27 - bac+3 - preventeur sante securite - risques chimiques - h/f",
+   "t": "2026-12-31T19:10:48+00:00"
+  },
   "li:4481145824": {
    "sig": "coty|intern / r&d analytical chemist",
    "t": "2026-12-03T13:40:47+00:00"
@@ -12360,6 +12364,6 @@
   "bnp": 118,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 1
+  "workday": 0
  }
 }
