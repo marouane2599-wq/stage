@@ -10495,6 +10495,10 @@
    "sig": "racine|racine paris recherche un stagiaire en immobilier et construction de janvier a juin 2028 h/f",
    "t": "2026-12-31T04:40:55+00:00"
   },
+  "li:4505738452": {
+   "sig": "tercio rh|gestionnaire de paie confirme (h/f)",
+   "t": "2026-12-31T12:31:18+00:00"
+  },
   "li:4505800805": {
    "sig": "weefin|stagiaire esg data quality - mars 2027",
    "t": "2026-12-29T17:01:25+00:00"
@@ -11083,6 +11087,10 @@
    "sig": "syner'ia|stage assistant(e) administratif(ve), gestion administrative, formation et comptabilite",
    "t": "2026-12-30T10:31:11+00:00"
   },
+  "li:4507372865": {
+   "sig": "laurence bras|stage - assistant(e) production",
+   "t": "2026-12-31T12:31:18+00:00"
+  },
   "li:4507374579": {
    "sig": "gi group|gestionnaire de contrats d’assurance (h/f)",
    "t": "2026-12-30T14:20:54+00:00"
@@ -11106,6 +11114,14 @@
   "li:4507384927": {
    "sig": "opale gestion privee|consultant(e) en gestion de patrimoine",
    "t": "2026-12-31T05:20:53+00:00"
+  },
+  "li:4507385148": {
+   "sig": "hotel plaza athenee paris|stage en revenue management h/f",
+   "t": "2026-12-31T12:31:18+00:00"
+  },
+  "li:4507387541": {
+   "sig": "bonpoint|stage business analyst collection f/h",
+   "t": "2026-12-31T12:31:18+00:00"
   },
   "li:4507388923": {
    "sig": "riverbank|junior compliance officer",
@@ -12282,8 +12298,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 3,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 0
+  "workday": 1
  }
 }
