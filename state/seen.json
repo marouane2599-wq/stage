@@ -12031,6 +12031,10 @@
    "sig": "state street|head of multi asset and order management technology, md - state street investment management",
    "t": "2026-12-29T19:10:50+00:00"
   },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Portfolio-Solution-Trade-Processing-Officer_R-802569-1": {
+   "sig": "state street|portfolio solution trade processing officer",
+   "t": "2026-12-31T00:20:52+00:00"
+  },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Product-Transformation-Coach---VP-III---State-Street-Investment-Management_R-797835": {
    "sig": "state street|product transformation coach, vp iii - state street investment management",
    "t": "2026-12-30T05:50:50+00:00"
@@ -12202,8 +12206,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 0,
+  "linkedin": 1,
   "talentsoft": 0,
-  "workday": 7
+  "workday": 0
  }
 }
