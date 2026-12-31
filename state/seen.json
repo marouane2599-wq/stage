@@ -10471,6 +10471,10 @@
    "sig": "chanel|stage - assistant(e) chef de projet merchandising campagnes parfum – parfum beaute – juillet 2027 – h/f/x",
    "t": "2026-12-28T16:41:11+00:00"
   },
+  "li:4505700428": {
+   "sig": "racine|racine paris recherche un stagiaire en immobilier et construction de janvier a juin 2028 h/f",
+   "t": "2026-12-31T04:40:55+00:00"
+  },
   "li:4505800805": {
    "sig": "weefin|stagiaire esg data quality - mars 2027",
    "t": "2026-12-29T17:01:25+00:00"
@@ -11102,6 +11106,10 @@
   "li:4507515560": {
    "sig": "hetmos|stage international - m&a origination - business development",
    "t": "2026-12-30T22:50:45+00:00"
+  },
+  "li:4507545262": {
+   "sig": "guerlain|stage - assistant marketing operationnel parfums france- juillet 2027",
+   "t": "2026-12-31T04:40:55+00:00"
   },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
@@ -12212,6 +12220,6 @@
   "bnp": 118,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 0
+  "workday": 1
  }
 }
