@@ -8155,6 +8155,10 @@
    "sig": "moncler|emea allocation internship f/m",
    "t": "2026-12-09T17:30:59+00:00"
   },
+  "li:4500468522": {
+   "sig": "groupama assurances mutuelles|stage - assistant chef(fe) de projet transverses h/f",
+   "t": "2026-12-31T20:01:29+00:00"
+  },
   "li:4500480518": {
    "sig": "societe generale|assistant(e) produits d'investissement et services de gestion",
    "t": "2026-12-09T22:50:40+00:00"
@@ -12362,8 +12366,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 2
+  "workday": 3
  }
 }
