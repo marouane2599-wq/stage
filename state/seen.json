@@ -2403,6 +2403,10 @@
    "sig": "covea finance|stagiaire charge de performance (h/f)",
    "t": "2026-11-23T12:50:42+00:00"
   },
+  "li:4483672243": {
+   "sig": "deloitte|stage fiscalite patrimoniale f/h",
+   "t": "2026-12-31T13:20:53+00:00"
+  },
   "li:4483676248": {
    "sig": "credit mutuel|cheffe/chef de projet (f/h) - charge(e) de suivi des recommandations (stage)",
    "t": "2026-12-09T13:10:44+00:00"
@@ -9019,6 +9023,10 @@
    "sig": "abiomis luxembourg|comptable interne junior - projet odoo, faible turnover",
    "t": "2026-12-15T11:30:56+00:00"
   },
+  "li:4502607469": {
+   "sig": "bnp paribas|conseiller en gestion de patrimoine expert – f/h",
+   "t": "2026-12-31T13:20:53+00:00"
+  },
   "li:4502618780": {
    "sig": "cholet dupont oudart|stage - vie sociale des fonds (h/f)",
    "t": "2026-12-15T08:20:46+00:00"
@@ -11155,6 +11163,10 @@
    "sig": "guerlain|stage - assistant marketing operationnel parfums france- juillet 2027",
    "t": "2026-12-31T04:40:55+00:00"
   },
+  "li:4507593403": {
+   "sig": "uff - conseil en gestion de patrimoine|manager patrimonial h/f",
+   "t": "2026-12-31T13:20:53+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -12302,8 +12314,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 6
+  "workday": 7
  }
 }
