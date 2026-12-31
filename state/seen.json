@@ -10719,6 +10719,10 @@
    "sig": "losch luxembourg|praktikant backoffice/ finance (m/w/d) - kockelscheuer",
    "t": "2026-12-30T22:20:55+00:00"
   },
+  "li:4506559933": {
+   "sig": "centre hospitalier de luxembourg|stage administratif et financier m/f/x",
+   "t": "2026-12-31T04:31:11+00:00"
+  },
   "li:4506560421": {
    "sig": "waiv, formerly owkin dx|finance & ai operations - end-of-studies internship",
    "t": "2026-12-30T22:31:14+00:00"
@@ -12206,7 +12210,7 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0,
   "workday": 0
  }
