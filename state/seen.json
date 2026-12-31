@@ -11083,6 +11083,10 @@
    "sig": "coup de pates|charge de mission rse (f/h)",
    "t": "2026-12-30T15:10:52+00:00"
   },
+  "li:4507384927": {
+   "sig": "opale gestion privee|consultant(e) en gestion de patrimoine",
+   "t": "2026-12-31T05:20:53+00:00"
+  },
   "li:4507388923": {
    "sig": "riverbank|junior compliance officer",
    "t": "2026-12-30T19:10:54+00:00"
@@ -12220,6 +12224,6 @@
   "bnp": 118,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 2
+  "workday": 3
  }
 }
