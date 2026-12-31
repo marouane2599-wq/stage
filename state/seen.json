@@ -7691,6 +7691,10 @@
    "sig": "pictet group|internship - ia tax operations",
    "t": "2026-12-09T18:10:41+00:00"
   },
+  "li:4499384726": {
+   "sig": "goldman sachs|private wealth management, financial analyst, analyst, paris",
+   "t": "2026-12-31T17:20:47+00:00"
+  },
   "li:4499387220": {
    "sig": "laboratoires filorga|trainee international trade marketing",
    "t": "2026-12-09T18:40:47+00:00"
@@ -8146,6 +8150,10 @@
   "li:4500480518": {
    "sig": "societe generale|assistant(e) produits d'investissement et services de gestion",
    "t": "2026-12-09T22:50:40+00:00"
+  },
+  "li:4500489588": {
+   "sig": "natwest group|depositary services officer",
+   "t": "2026-12-31T17:20:47+00:00"
   },
   "li:4500507553": {
    "sig": "luxtrust s.a.|customer care lrao officer - cdd 12 months",
@@ -11191,6 +11199,10 @@
    "sig": "uff - conseil en gestion de patrimoine|manager patrimonial h/f",
    "t": "2026-12-31T13:20:53+00:00"
   },
+  "li:4507595961": {
+   "sig": "valmontis|conseiller(e) en investissements",
+   "t": "2026-12-31T17:20:47+00:00"
+  },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
    "t": "2026-11-23T10:06:22+00:00"
@@ -12338,8 +12350,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 5
+  "workday": 0
  }
 }
