@@ -8039,6 +8039,10 @@
    "sig": "milleis banque privee|stagiaire - analyste fonds cotes - h/f",
    "t": "2026-12-09T13:20:42+00:00"
   },
+  "li:4500297902": {
+   "sig": "mondelez international|stage de fin d'etudes - mondelez (lu, oreo, milka...) supply chain - coordinateur approvisionnement clients retail (h/f/x) - 6 mois – boulogne-billancourt – juillet 2027",
+   "t": "2026-12-31T16:31:24+00:00"
+  },
   "li:4500300681": {
    "sig": "edmond de rothschild|expert transactionnel titres (m/f)",
    "t": "2026-12-14T18:20:43+00:00"
@@ -11171,9 +11175,17 @@
    "sig": "guerlain|stage - assistant marketing operationnel parfums france- juillet 2027",
    "t": "2026-12-31T04:40:55+00:00"
   },
+  "li:4507548119": {
+   "sig": "celine|stage – assistant.e retail merchandising wrtw & textile accessories (f/h/x) - juillet 2027",
+   "t": "2026-12-31T16:31:24+00:00"
+  },
   "li:4507582204": {
    "sig": "tessero|gestionnaire de contrats d’assurance h/f",
    "t": "2026-12-31T16:20:49+00:00"
+  },
+  "li:4507587460": {
+   "sig": "groupe sos|stagiaire administratif h/f",
+   "t": "2026-12-31T16:31:24+00:00"
   },
   "li:4507593403": {
    "sig": "uff - conseil en gestion de patrimoine|manager patrimonial h/f",
@@ -12328,6 +12340,6 @@
   "bnp": 118,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 1
+  "workday": 2
  }
 }
