@@ -12151,6 +12151,10 @@
    "sig": "state street|product transformation coach, vp iii - state street investment management",
    "t": "2026-12-30T05:50:50+00:00"
   },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Project-Manager--Global-Funds-Management--Officer---State-Street-Investment-Management_R-799681": {
+   "sig": "state street|etf & mutual fund implementation, officer - state street investment management",
+   "t": "2026-12-31T18:20:54+00:00"
+  },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Relationship-Manager--Assistant-Vice-President---State-Street-Investment-Management_R-792845-1": {
    "sig": "state street|relationship manager, assistant vice president - state street investment management",
    "t": "2026-12-29T19:10:50+00:00"
@@ -12356,6 +12360,6 @@
   "bnp": 118,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 5
+  "workday": 0
  }
 }
