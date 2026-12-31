@@ -575,6 +575,10 @@
    "sig": "arlettie paris|stage - chef(fe) de projet crm",
    "t": "2026-12-07T14:40:41+00:00"
   },
+  "li:4457625625": {
+   "sig": "chanel|stage - assistant(e) controle de gestion horlogerie joaillerie (h/f) – janvier 2026",
+   "t": "2026-12-31T22:31:06+00:00"
+  },
   "li:4457757808": {
    "sig": "caceis|stage juriste contrats financiers h/f",
    "t": "2026-12-13T15:20:51+00:00"
@@ -10907,6 +10911,10 @@
    "sig": "sephora|stage - assistant(e) controle de gestion (f/h/x)",
    "t": "2026-12-28T06:31:08+00:00"
   },
+  "li:4506749605": {
+   "sig": "agence butler|stage operation manager - (h/f)",
+   "t": "2026-12-31T22:31:06+00:00"
+  },
   "li:4506802105": {
    "sig": "action logement|stage approvisionneur it h/f",
    "t": "2026-12-28T12:40:52+00:00"
@@ -11230,6 +11238,10 @@
   "li:4507595961": {
    "sig": "valmontis|conseiller(e) en investissements",
    "t": "2026-12-31T17:20:47+00:00"
+  },
+  "li:4507599612": {
+   "sig": "riviera diffusion monaco|assistant de direction",
+   "t": "2026-12-31T22:31:06+00:00"
   },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
@@ -12382,8 +12394,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 4
+  "workday": 5
  }
 }
