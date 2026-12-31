@@ -1411,6 +1411,10 @@
    "sig": "amazon|programme de stage « pathways » 2027 pour les etudiants en mba ou en master d'ingenierie",
    "t": "2026-12-06T13:20:40+00:00"
   },
+  "li:4474023655": {
+   "sig": "natixis corporate & investment banking|stage - 6 mois - developpeur d'outils econometriques (python/ia agentique) f/h",
+   "t": "2026-12-31T15:31:08+00:00"
+  },
   "li:4474054331": {
    "sig": "stellantis|stage : prix produit",
    "t": "2026-12-13T14:50:50+00:00"
@@ -12318,8 +12322,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 7,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 0
+  "workday": 1
  }
 }
