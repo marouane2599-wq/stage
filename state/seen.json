@@ -10239,6 +10239,10 @@
    "sig": "tercio rh|collaborateur comptable junior (h/f)",
    "t": "2026-12-29T13:31:10+00:00"
   },
+  "li:4505090976": {
+   "sig": "banque de france|charge comptable et gestion financiere : facturation, controle et deplacements professionnels (h/f)",
+   "t": "2026-12-31T20:31:14+00:00"
+  },
   "li:4505132032": {
    "sig": "vinci|stage – juriste conformite f/h",
    "t": "2026-12-22T01:10:51+00:00"
@@ -10803,6 +10807,10 @@
    "sig": "la martiniquaise-bardinet|stage 6 mois - assistant trade marketing et merchandising gms",
    "t": "2026-12-30T22:20:55+00:00"
   },
+  "li:4506582286": {
+   "sig": "groupe delineo|stage paie & sirh",
+   "t": "2026-12-31T20:31:14+00:00"
+  },
   "li:4506630816": {
    "sig": "nestle|stage business developer drive f/h",
    "t": "2026-12-27T15:40:49+00:00"
@@ -11190,6 +11198,10 @@
   "li:4507515560": {
    "sig": "hetmos|stage international - m&a origination - business development",
    "t": "2026-12-30T22:50:45+00:00"
+  },
+  "li:4507534569": {
+   "sig": "celine|stage – assistant.e retail merchandising shoes – juillet 2027",
+   "t": "2026-12-31T20:31:14+00:00"
   },
   "li:4507545262": {
    "sig": "guerlain|stage - assistant marketing operationnel parfums france- juillet 2027",
@@ -12368,6 +12380,6 @@
   "bnp": 118,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 6
+  "workday": 7
  }
 }
