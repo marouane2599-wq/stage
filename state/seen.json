@@ -923,6 +923,10 @@
    "sig": "lvmh|stage - fiscalite internationale- juillet 2027",
    "t": "2026-12-07T15:20:41+00:00"
   },
+  "li:4466119470": {
+   "sig": "deloitte|stage consultant scientifique financement de l'innovation secteurs chimie - biologie - agro f/h",
+   "t": "2027-01-01T16:50:47+00:00"
+  },
   "li:4466199712": {
    "sig": "arendt investor services|intern - transfer agency",
    "t": "2026-12-09T13:10:44+00:00"
@@ -1954,6 +1958,10 @@
   "li:4479288129": {
    "sig": "dz privatbank ag|werkstudent operations - kundenstammdaten (m/w/d)",
    "t": "2026-11-25T12:30:57+00:00"
+  },
+  "li:4479370794": {
+   "sig": "the estee lauder companies inc.|internship - corporate fp&a assistant",
+   "t": "2027-01-01T16:50:47+00:00"
   },
   "li:4479378176": {
    "sig": "chanel|stage - charge de supply chain regions & marches - parfums beaute - janvier 2027 - h/f/x",
@@ -12522,8 +12530,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 6
+  "workday": 0
  }
 }
