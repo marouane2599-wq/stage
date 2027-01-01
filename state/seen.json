@@ -10563,6 +10563,10 @@
    "sig": "banque raiffeisen|personal banker junior (m/f/x)- ref. 26-53",
    "t": "2027-01-01T05:20:50+00:00"
   },
+  "li:4505761897": {
+   "sig": "bdo luxembourg|manager - banking risk management consulting",
+   "t": "2027-01-01T07:01:24+00:00"
+  },
   "li:4505762822": {
    "sig": "nomura|trainee – collateral management",
    "t": "2027-01-01T02:10:50+00:00"
@@ -12452,6 +12456,6 @@
   "bnp": 118,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 1
+  "workday": 2
  }
 }
