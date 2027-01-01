@@ -935,6 +935,10 @@
    "sig": "christian dior couture|assistant supply & distribution planner souliers femme & homme - f/h - stage",
    "t": "2026-12-08T10:30:58+00:00"
   },
+  "li:4466551093": {
+   "sig": "hermes|stage - assistant controle de gestion (h/f)",
+   "t": "2027-01-01T15:10:47+00:00"
+  },
   "li:4466915649": {
    "sig": "atos|charge de missions immobilieres-stage f/h",
    "t": "2026-11-23T12:34:35+00:00"
@@ -10747,6 +10751,10 @@
    "sig": "julius baer|operateur sur marches financiers regular contract 100% (f/m/d)",
    "t": "2026-12-23T17:50:50+00:00"
   },
+  "li:4506000162": {
+   "sig": "foo seng|stagiaire assistant(e) qualite f/h - 6 mois",
+   "t": "2027-01-01T15:10:47+00:00"
+  },
   "li:4506159248": {
    "sig": "altarea|stage charge(e) de communication digitale & formation f/h.",
    "t": "2026-12-24T11:40:52+00:00"
@@ -12510,8 +12518,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 3,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 2
+  "workday": 3
  }
 }
