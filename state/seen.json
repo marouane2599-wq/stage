@@ -11295,6 +11295,10 @@
    "sig": "riviera diffusion monaco|assistant de direction",
    "t": "2026-12-31T22:31:06+00:00"
   },
+  "li:4507800662": {
+   "sig": "fiminco reim|asset manager junior",
+   "t": "2027-01-01T09:20:48+00:00"
+  },
   "li:4507858848": {
    "sig": "bnp paribas asset management|intern fund services luxembourg m/f (6 months)",
    "t": "2027-01-01T05:20:50+00:00"
@@ -12472,6 +12476,6 @@
   "bnp": 118,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 3
+  "workday": 4
  }
 }
