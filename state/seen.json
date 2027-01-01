@@ -10559,6 +10559,10 @@
    "sig": "tercio rh|gestionnaire de paie confirme (h/f)",
    "t": "2026-12-31T12:31:18+00:00"
   },
+  "li:4505759952": {
+   "sig": "banque raiffeisen|personal banker junior (m/f/x)- ref. 26-53",
+   "t": "2027-01-01T05:20:50+00:00"
+  },
   "li:4505762822": {
    "sig": "nomura|trainee – collateral management",
    "t": "2027-01-01T02:10:50+00:00"
@@ -10578,6 +10582,14 @@
   "li:4505769530": {
    "sig": "utmost group|asset oversight analyst - cdd 12 months",
    "t": "2027-01-01T05:10:49+00:00"
+  },
+  "li:4505769578": {
+   "sig": "utmost group|(senior) wealth planner finland - fixed term contract 12 months",
+   "t": "2027-01-01T05:20:50+00:00"
+  },
+  "li:4505778123": {
+   "sig": "banque raiffeisen|estate planner (m/f/x)- ref. 26-33",
+   "t": "2027-01-01T05:20:50+00:00"
   },
   "li:4505800805": {
    "sig": "weefin|stagiaire esg data quality - mars 2027",
@@ -11278,6 +11290,14 @@
   "li:4507599612": {
    "sig": "riviera diffusion monaco|assistant de direction",
    "t": "2026-12-31T22:31:06+00:00"
+  },
+  "li:4507858848": {
+   "sig": "bnp paribas asset management|intern fund services luxembourg m/f (6 months)",
+   "t": "2027-01-01T05:20:50+00:00"
+  },
+  "li:4507872134": {
+   "sig": "bnp paribas|intern fund services luxembourg m/f (6 months)",
+   "t": "2027-01-01T05:20:50+00:00"
   },
   "ts:jobs.amundi.com:100324": {
    "sig": "amundi|solution architect (m/f/d)",
@@ -12432,6 +12452,6 @@
   "bnp": 118,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 0
+  "workday": 1
  }
 }
