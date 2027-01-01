@@ -10563,6 +10563,10 @@
    "sig": "nomura|trainee – collateral management",
    "t": "2027-01-01T02:10:50+00:00"
   },
+  "li:4505766590": {
+   "sig": "sofitex talent recruitment|agent back-office settlement stl (m/f)",
+   "t": "2027-01-01T02:20:47+00:00"
+  },
   "li:4505769207": {
    "sig": "hetbuy|🌍 international internship - fundraising and m&a origination // deal execution",
    "t": "2027-01-01T00:50:46+00:00"
@@ -12420,6 +12424,6 @@
   "bnp": 118,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 3
+  "workday": 4
  }
 }
