@@ -2503,6 +2503,10 @@
    "sig": "ruinart|stage - chef de projet junior art & culture (h/f) ruinart",
    "t": "2026-12-13T14:40:40+00:00"
   },
+  "li:4484175320": {
+   "sig": "credit mutuel alliance federale|conseillere patrimoniale/conseiller patrimonial (f/h)",
+   "t": "2027-01-01T17:21:03+00:00"
+  },
   "li:4484228271": {
    "sig": "thales|stage - support documentaire et optimisation par ia - f / h",
    "t": "2026-12-10T16:31:11+00:00"
@@ -3958,6 +3962,10 @@
   "li:4492199006": {
    "sig": "mobilize financial services|stage - bac+5 - chef de projet satisfaction client junior (h/f)",
    "t": "2026-12-11T12:20:47+00:00"
+  },
+  "li:4492275344": {
+   "sig": "dz privatbank ag|mitarbeiter kundenmanagement endkunden (m|w|d)",
+   "t": "2027-01-01T17:21:03+00:00"
   },
   "li:4492276263": {
    "sig": "dz privatbank ag|mitarbeiter konditionenmanagement (m|w|d)",
@@ -12532,6 +12540,6 @@
   "bnp": 118,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 0
+  "workday": 1
  }
 }
