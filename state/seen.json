@@ -11231,6 +11231,10 @@
    "sig": "celine|stage – assistant.e retail merchandising wrtw & textile accessories (f/h/x) - juillet 2027",
    "t": "2026-12-31T16:31:24+00:00"
   },
+  "li:4507570774": {
+   "sig": "banque internationale a luxembourg (bil)|senior relationship manager - polish market (m/f)",
+   "t": "2027-01-01T01:25:32+00:00"
+  },
   "li:4507575692": {
    "sig": "sbm offshore n.v.|hr department manager",
    "t": "2027-01-01T00:40:54+00:00"
@@ -12410,7 +12414,7 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0,
   "workday": 0
  }
