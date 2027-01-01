@@ -10567,9 +10567,17 @@
    "sig": "sofitex talent recruitment|agent back-office settlement stl (m/f)",
    "t": "2027-01-01T02:20:47+00:00"
   },
+  "li:4505768603": {
+   "sig": "forvis mazars group|wirtschaftsprufungsassistent*in - januar 2027",
+   "t": "2027-01-01T05:10:49+00:00"
+  },
   "li:4505769207": {
    "sig": "hetbuy|🌍 international internship - fundraising and m&a origination // deal execution",
    "t": "2027-01-01T00:50:46+00:00"
+  },
+  "li:4505769530": {
+   "sig": "utmost group|asset oversight analyst - cdd 12 months",
+   "t": "2027-01-01T05:10:49+00:00"
   },
   "li:4505800805": {
    "sig": "weefin|stagiaire esg data quality - mars 2027",
@@ -12422,7 +12430,7 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 7,
+  "linkedin": 0,
   "talentsoft": 0,
   "workday": 0
  }
