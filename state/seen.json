@@ -1615,6 +1615,10 @@
    "sig": "ralph lauren|stage assistant relations presse et relations publiques (h/f)",
    "t": "2026-12-11T20:40:50+00:00"
   },
+  "li:4475817884": {
+   "sig": "celine|stage - assistant.e developpement maille (f/h/x) - mars 2027",
+   "t": "2027-01-01T00:31:07+00:00"
+  },
   "li:4475831592": {
    "sig": "pasqal|strategy & corporate development internship",
    "t": "2026-12-30T16:50:54+00:00"
@@ -12394,8 +12398,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 1
+  "workday": 2
  }
 }
