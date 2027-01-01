@@ -3999,6 +3999,10 @@
    "sig": "bny|internship program - 2027 - (paris, france)",
    "t": "2026-12-10T18:50:49+00:00"
   },
+  "li:4492464370": {
+   "sig": "societe des grands projets|charge·e de mission reporting et performance operationnelle",
+   "t": "2027-01-01T14:20:48+00:00"
+  },
   "li:4492464450": {
    "sig": "mbda|stage strategie : analyste marketing du marche international f/h",
    "t": "2026-12-20T13:40:48+00:00"
@@ -12502,8 +12506,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 2
+  "workday": 3
  }
 }
