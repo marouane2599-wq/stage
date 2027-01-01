@@ -4155,6 +4155,10 @@
    "sig": "air liquide medical systems|stage - developpement logiciel protocole de communication & cybersecurite h/f",
    "t": "2026-12-12T18:40:41+00:00"
   },
+  "li:4492910069": {
+   "sig": "socotec|[stage] ingenieur controleur btp h/f",
+   "t": "2027-01-01T16:20:48+00:00"
+  },
   "li:4492932142": {
    "sig": "figen ai|stagiaire service clients (cdi, h/f)",
    "t": "2026-11-23T12:34:35+00:00"
@@ -12520,6 +12524,6 @@
   "bnp": 118,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 3
+  "workday": 4
  }
 }
