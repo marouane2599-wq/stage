@@ -12443,6 +12443,10 @@
    "sig": "state street|international audit - audit manager, avp",
    "t": "2026-12-29T17:10:54+00:00"
   },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/London-England/UK-Equity-Algo-Trading--Vice-President---State-Street-Investment-Management_R-802126": {
+   "sig": "state street|uk equity algo trading, vice president - state street markets",
+   "t": "2027-01-01T18:40:46+00:00"
+  },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Luxembourg-Luxembourg/Benefits-Officer_R-795506-1": {
    "sig": "state street|benefits officer",
    "t": "2026-12-29T17:10:54+00:00"
@@ -12546,8 +12550,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 0,
+  "linkedin": 1,
   "talentsoft": 0,
-  "workday": 2
+  "workday": 0
  }
 }
