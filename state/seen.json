@@ -12203,6 +12203,14 @@
    "sig": "state street|senior equity research analyst – energy, metals & mining - assistant vice president",
    "t": "2026-12-31T05:31:09+00:00"
   },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/AI-Engineer---Agentic-Systems--Officer---State-Street-Investment-Management_R-801268": {
+   "sig": "state street|ai engineer – agentic systems, officer - state street investment management",
+   "t": "2027-01-01T07:20:51+00:00"
+  },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/AI-QA-Automation-Engineer--AVP---State-Street-Investment-Management_R-801077": {
+   "sig": "state street|ai qa automation engineer, avp - state street investment management",
+   "t": "2027-01-01T07:20:51+00:00"
+  },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Agentic-AI-Builder--Officer---State-Street-Investment-Management_R-794563": {
    "sig": "state street|agentic ai builder, officer - state street investment management",
    "t": "2026-12-29T19:10:50+00:00"
@@ -12238,6 +12246,10 @@
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Head-of-Multi-Asset-and-Order-Management-Technology--MD---State-Street-Investment-Management_R-800005": {
    "sig": "state street|head of multi asset and order management technology, md - state street investment management",
    "t": "2026-12-29T19:10:50+00:00"
+  },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Investments-Support-Lead--VP-II---State-Street-Investment-Management_R-800725": {
+   "sig": "state street|investments support lead, vp ii - state street investment management",
+   "t": "2027-01-01T07:20:51+00:00"
   },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Portfolio-Solution-Trade-Processing-Officer_R-802569-1": {
    "sig": "state street|portfolio solution trade processing officer",
@@ -12423,6 +12435,10 @@
    "sig": "state street|technology regulatory program manager",
    "t": "2026-12-31T05:31:09+00:00"
   },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Sacramento-California/Institutional-Sales-Consultant--VP-II---State-Street-Investment-Management_R-799869-1": {
+   "sig": "state street|institutional account executive, vp ii - state street investment management",
+   "t": "2027-01-01T07:20:51+00:00"
+  },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Singapore-Singapore/Intermediary-Relationship-Manager--Southeast-Asia---Vice-President--State-Street-Investment-Management_R-800746": {
    "sig": "state street|intermediary relationship manager, southeast asia - vice president, state street investment management",
    "t": "2026-12-29T17:10:54+00:00"
@@ -12454,8 +12470,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 3
+  "workday": 0
  }
 }
