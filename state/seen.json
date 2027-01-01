@@ -1855,6 +1855,10 @@
    "sig": "satispay|investment products operations specialist",
    "t": "2026-11-26T14:20:42+00:00"
   },
+  "li:4478115270": {
+   "sig": "the estee lauder companies inc.|business planning & market operations intern - make-up",
+   "t": "2027-01-01T20:40:51+00:00"
+  },
   "li:4478280105": {
    "sig": "naval group|stage - referent sste - h/f",
    "t": "2026-11-30T13:10:43+00:00"
@@ -2806,6 +2810,10 @@
   "li:4485970912": {
    "sig": "bnp paribas asset management|stage - analyste opci f/h",
    "t": "2026-11-27T18:20:41+00:00"
+  },
+  "li:4486073265": {
+   "sig": "the estee lauder companies inc.|crm offline retention specialist - intern",
+   "t": "2027-01-01T20:40:51+00:00"
   },
   "li:4486073536": {
    "sig": "prada group|engineering assistant intern - prada group",
@@ -8039,6 +8047,14 @@
    "sig": "sbm offshore|intern - it infrastructure architecture",
    "t": "2026-12-11T11:01:12+00:00"
   },
+  "li:4500138486": {
+   "sig": "coloplast|assistant(e) marketing & business performance france & benelux",
+   "t": "2027-01-01T20:40:51+00:00"
+  },
+  "li:4500143098": {
+   "sig": "coloplast|stage - assistant marketing & evenementiel h/f",
+   "t": "2027-01-01T20:40:51+00:00"
+  },
   "li:4500143637": {
    "sig": "soludec|stagiaire conducteur de travaux - cdi – h/f",
    "t": "2026-12-11T18:40:45+00:00"
@@ -12554,8 +12570,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 0
+  "workday": 1
  }
 }
