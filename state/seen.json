@@ -3907,6 +3907,10 @@
    "sig": "givaudan|pricing internship",
    "t": "2026-12-10T15:31:00+00:00"
   },
+  "li:4492078741": {
+   "sig": "allianz france|charge d'actifs financiers (h/f) - stage",
+   "t": "2027-01-01T09:40:48+00:00"
+  },
   "li:4492096593": {
    "sig": "deutsche borse group|intern - regulatory reporting (f/m/d)",
    "t": "2026-12-10T15:31:00+00:00"
@@ -12474,8 +12478,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 0
+  "workday": 1
  }
 }
