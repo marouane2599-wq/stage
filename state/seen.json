@@ -2427,6 +2427,10 @@
    "sig": "renault group|cs27 - stage - bac+5 - charge de veille reglementaire hse - h/f",
    "t": "2026-12-10T12:01:13+00:00"
   },
+  "li:4483638140": {
+   "sig": "renault group|cs27 - stage - bac+5 - charge de veille reglementaire environnement et energie - h/f",
+   "t": "2027-01-01T12:01:37+00:00"
+  },
   "li:4483653329": {
    "sig": "covea finance|stagiaire charge de performance (h/f)",
    "t": "2026-11-23T12:50:42+00:00"
@@ -12486,8 +12490,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 5,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 0
+  "workday": 1
  }
 }
