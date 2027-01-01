@@ -3723,6 +3723,10 @@
    "sig": "deutsche borse group|intern - relationship & account management support (f/m/d)",
    "t": "2026-12-05T14:30:53+00:00"
   },
+  "li:4490842732": {
+   "sig": "moody's corporation|ratings associate - banking (fig)",
+   "t": "2027-01-01T11:01:12+00:00"
+  },
   "li:4490905281": {
    "sig": "caceis|cdi - middle and back office - forex h/f",
    "t": "2026-12-08T19:20:54+00:00"
@@ -12482,8 +12486,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 3,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 1
+  "workday": 2
  }
 }
