@@ -1155,6 +1155,10 @@
    "sig": "secafi|stage - consultant en analyse financiere et diagnostic strategique - paris (h/f)",
    "t": "2026-12-07T10:50:42+00:00"
   },
+  "li:4471349312": {
+   "sig": "credit agricole d'ile-de-france|stage - finance durable (h/f)",
+   "t": "2027-01-02T12:01:18+00:00"
+  },
   "li:4471371675": {
    "sig": "arendt investor services|intern - financial analyst",
    "t": "2026-12-11T14:20:46+00:00"
@@ -12638,8 +12642,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 1
+  "workday": 0
  }
 }
