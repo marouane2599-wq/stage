@@ -12395,6 +12395,10 @@
    "sig": "state street|senior ai product manager, avp - state street investment management",
    "t": "2026-12-31T05:50:47+00:00"
   },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Senior-Analyst--Registration---Disclosures--AVP---State-Street-Investment-Management_R-802630": {
+   "sig": "state street|senior analyst, registration & disclosures, avp - state street investment management",
+   "t": "2027-01-02T09:10:46+00:00"
+  },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Senior-Data-Platform-Architect--Snowflake--Databricks--Open-Platforms---Data-Virtualization---AVP---State-Street-Investment-Management_R-793624-1": {
    "sig": "state street|senior data platform architect (snowflake, databricks, open platforms & data virtualization), vp i - state street investment management",
    "t": "2026-12-29T19:10:50+00:00"
@@ -12411,6 +12415,14 @@
    "sig": "state street|state street alpha - summer internship 2027",
    "t": "2026-12-29T19:10:50+00:00"
   },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Sub-Advisory-Account-Executive--VP-II---State-Street-Investment-Management_R-795365-1": {
+   "sig": "state street|sub advisory account executive, vp ii - state street investment management",
+   "t": "2027-01-02T09:10:46+00:00"
+  },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Boston-Massachusetts/Technical-Business-Program-Manager--Vice-President---SSIM_R-798933": {
+   "sig": "state street|technical/business program manager, vice president / state street investment management",
+   "t": "2027-01-02T09:10:46+00:00"
+  },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Burlington-Massachusetts/Automation-Engineer--Officer_R-791745": {
    "sig": "state street|automation engineer, officer",
    "t": "2026-12-29T19:10:50+00:00"
@@ -12426,6 +12438,10 @@
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Clifton-New-Jersey/Private-Equity--Fund-Accounting---Administration--Senior-Associate_R-799593": {
    "sig": "state street|private equity, fund accounting & administration, senior associate",
    "t": "2026-12-30T20:50:51+00:00"
+  },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Dublin-2-Ireland/EMEA-Governance-Manager--State-Street-Investment-Management--Assistant-Vice-President_R-801382": {
+   "sig": "state street|emea governance manager, state street investment management, assistant vice president",
+   "t": "2027-01-02T09:10:46+00:00"
   },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Frankfurt-Germany/Chief-Administration-Office-Manager--Assistant-Vice-President--m-f-n--1-year-Fix-Term-contract_R-800102": {
    "sig": "state street|chief administration office manager, assistant vice president",
@@ -12487,9 +12503,17 @@
    "sig": "state street|assistant vice president, information security officer",
    "t": "2026-12-31T08:20:55+00:00"
   },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/London-England/Global-Head-of-Client-Reporting--MD---State-Street-Investment-Management_R-801797": {
+   "sig": "state street|global head of client reporting, md - state street investment management",
+   "t": "2027-01-02T09:10:46+00:00"
+  },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/London-England/International-Audit---Audit-Manager--AVP_R-802487": {
    "sig": "state street|international audit - audit manager, avp",
    "t": "2026-12-29T17:10:54+00:00"
+  },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/London-England/Quantitative-Investment-Researcher--Assistant-Vice-President_R-802505": {
+   "sig": "state street|applied quantitative researcher – state street associates, assistant vice president",
+   "t": "2027-01-02T09:10:46+00:00"
   },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/London-England/UK-Equity-Algo-Trading--Vice-President---State-Street-Investment-Management_R-802126": {
    "sig": "state street|uk equity algo trading, vice president - state street markets",
@@ -12522,6 +12546,10 @@
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Montreal-Quebec/March-Privs---Comptabilit-et-administration-des-fonds--vice-prsident---Private-Markets---Fund-Accounting---Administration--VP_R-800618": {
    "sig": "state street|marche prives - comptabilite et administration des fonds, vice-president / private markets - fund accounting & administration, vp",
    "t": "2026-12-31T05:31:09+00:00"
+  },
+  "wd:statestreet.wd1.myworkdayjobs.com:/job/Mumbai-India/Bank-Loans---Assistant-Vice-President_R-798596": {
+   "sig": "state street|bank loans - assistant vice president",
+   "t": "2027-01-02T09:10:46+00:00"
   },
   "wd:statestreet.wd1.myworkdayjobs.com:/job/Mumbai/Financing-Solutions--Prime-Services---Senior-Associate_R-801703-1": {
    "sig": "state street|financing solutions, prime services - emerging lead",
@@ -12598,8 +12626,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 3
+  "workday": 0
  }
 }
