@@ -1,6 +1,6 @@
 {
  "consecutive_failures": 0,
- "last_heartbeat": "2027-01-01",
+ "last_heartbeat": "2027-01-02",
  "repo": "marouane2599-wq/stage",
  "seen": {
   "li:3817939650": {
@@ -942,6 +942,10 @@
   "li:4466551093": {
    "sig": "hermes|stage - assistant controle de gestion (h/f)",
    "t": "2027-01-01T15:10:47+00:00"
+  },
+  "li:4466800406": {
+   "sig": "philips|stagiaire strategic partnership analyst (h/f) (janvier 2027)",
+   "t": "2027-01-02T00:01:28+00:00"
   },
   "li:4466915649": {
    "sig": "atos|charge de missions immobilieres-stage f/h",
@@ -12582,8 +12586,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 1,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 0
+  "workday": 1
  }
 }
