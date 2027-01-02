@@ -947,6 +947,10 @@
    "sig": "philips|stagiaire strategic partnership analyst (h/f) (janvier 2027)",
    "t": "2027-01-02T00:01:28+00:00"
   },
+  "li:4466860978": {
+   "sig": "cea|stage - bac+4/+5 - calculs d'enthalpie libre de melange dans les alliages liquides - h/f",
+   "t": "2027-01-02T04:40:45+00:00"
+  },
   "li:4466915649": {
    "sig": "atos|charge de missions immobilieres-stage f/h",
    "t": "2026-11-23T12:34:35+00:00"
@@ -12596,6 +12600,6 @@
   "bnp": 118,
   "linkedin": 0,
   "talentsoft": 0,
-  "workday": 7
+  "workday": 8
  }
 }
