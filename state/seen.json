@@ -10823,6 +10823,10 @@
    "sig": "foo seng|stagiaire assistant(e) qualite f/h - 6 mois",
    "t": "2027-01-01T15:10:47+00:00"
   },
+  "li:4506010040": {
+   "sig": "utmost group|private markets analyst",
+   "t": "2027-01-02T11:20:48+00:00"
+  },
   "li:4506159248": {
    "sig": "altarea|stage charge(e) de communication digitale & formation f/h.",
    "t": "2026-12-24T11:40:52+00:00"
@@ -12630,8 +12634,8 @@
  },
  "source_failures": {
   "bnp": 118,
-  "linkedin": 2,
+  "linkedin": 0,
   "talentsoft": 0,
-  "workday": 0
+  "workday": 1
  }
 }
